@@ -1,14 +1,14 @@
 {
-  "asof": "2026-12-03",
-  "session": "close",
-  "fetched_at": "2026-12-04T10:43:02+00:00",
+  "asof": "13:33 ET",
+  "session": "intraday",
+  "fetched_at": "2026-12-04T18:33:55+00:00",
   "source": "Nasdaq screener",
   "note": "块的大小按市值，颜色按当日涨跌幅，行业按当日强弱从左到右排。行业涨跌是市值加权的：简单平均会让一堆微型股盖过苹果，得出「科技板块大跌」而指数其实在涨的结论。",
   "sectors": [
     {
       "name": "科技",
       "change_pct": 1.07,
-      "market_cap": 43177248957105.0,
+      "market_cap": 43173152028694.0,
       "tiles": [
         {
           "ticker": "AAPL",
@@ -99,7 +99,7 @@
     {
       "name": "可选消费",
       "change_pct": -0.33,
-      "market_cap": 14202013508094.0,
+      "market_cap": 14199837493060.0,
       "tiles": [
         {
           "ticker": "AMZN",
@@ -190,7 +190,7 @@
     {
       "name": "金融",
       "change_pct": -1.18,
-      "market_cap": 11300126094408.0,
+      "market_cap": 11293884344222.0,
       "tiles": [
         {
           "ticker": "JPM",
@@ -256,7 +256,7 @@
           "ticker": "TD",
           "name": "Toronto Dominion Bank (The)",
           "change_pct": -4.16,
-          "market_cap": 183621053178.0
+          "market_cap": 182555132612.0
         },
         {
           "ticker": "BLK",
@@ -281,7 +281,7 @@
     {
       "name": "医疗保健",
       "change_pct": -0.27,
-      "market_cap": 9848650039442.0,
+      "market_cap": 9844138483990.0,
       "tiles": [
         {
           "ticker": "LLY",
@@ -372,7 +372,7 @@
     {
       "name": "工业",
       "change_pct": 0.73,
-      "market_cap": 9257800118732.0,
+      "market_cap": 9259171156148.0,
       "tiles": [
         {
           "ticker": "TSLA",
@@ -554,7 +554,7 @@
     {
       "name": "公用事业",
       "change_pct": -0.02,
-      "market_cap": 3145913092159.0,
+      "market_cap": 3176720087593.0,
       "tiles": [
         {
           "ticker": "WMB",
@@ -645,7 +645,7 @@
     {
       "name": "必需消费",
       "change_pct": -0.19,
-      "market_cap": 2157648169818.0,
+      "market_cap": 2157648723053.0,
       "tiles": [
         {
           "ticker": "KO",
@@ -736,7 +736,7 @@
     {
       "name": "电信",
       "change_pct": 1.05,
-      "market_cap": 2110390341952.0,
+      "market_cap": 2110564074886.0,
       "tiles": [
         {
           "ticker": "CSCO",
@@ -826,8 +826,8 @@
     },
     {
       "name": "房地产",
-      "change_pct": 0.35,
-      "market_cap": 2084595182581.0,
+      "change_pct": 0.25,
+      "market_cap": 1986777951713.0,
       "tiles": [
         {
           "ticker": "WELL",
@@ -846,12 +846,6 @@
           "name": "Equinix Inc. Common Stock REIT",
           "change_pct": 0.64,
           "market_cap": 100629544312.0
-        },
-        {
-          "ticker": "BN",
-          "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
-          "change_pct": 2.3,
-          "market_cap": 98007885600.0
         },
         {
           "ticker": "BAM",
@@ -912,6 +906,12 @@
           "name": "Extra Space Storage Inc",
           "change_pct": 0.82,
           "market_cap": 33527710053.0
+        },
+        {
+          "ticker": "AGNCN",
+          "name": "AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock",
+          "change_pct": -0.95,
+          "market_cap": 31845141050.0
         }
       ]
     },
