@@ -4,8 +4,8 @@
   "edition": "Daily edition",
   "generated_at": "2026-12-04 06:40 PT",
   "scanned": 150,
-  "kept": 15,
-  "thesis": "霍尔木兹局势连续第三日推高油价，为下周二(12/9)的FOMC决议添上新的通胀变数；黄仁勋的国会听证还没等到结果，对英伟达出口管制的审查压力未退；博通靠谷歌定制芯片传闻单日大涨逾6%，延续「自研芯片挑战英伟达份额」的叙事。本轮扫描对12月2-4日的检索覆盖明显稀疏，多条数字因信源冲突标注了区间或低置信度。",
+  "kept": 16,
+  "thesis": "霍尔木兹局势持续升级，但油价涨跌方向在各信源之间自相矛盾，当天能源板块实际收跌；黄仁勋的国会听证已经举行，结果至今未见报道，对英伟达出口管制的审查压力未退；特斯拉股东大会确认Cybercab已有300多辆在奥斯汀运营，是商业化路径三个月来最具体的进展。本轮扫描对12月2-4日的检索覆盖明显稀疏，多条数字因信源冲突标注了区间或低置信度；一份查漏报里提到的几条「大新闻」经二次核实查无实据，未采用。",
   "tape": {
     "asof": "上一收盘 · 周二 12/1（12/2、12/3 收盘点位未检索到，如实空缺）",
     "rows": [
@@ -127,7 +127,7 @@
       "tickers": [
         "NVDA"
       ],
-      "body": "黄仁勋12月1日在众议院外交委员会与中国问题特别委员会的闭门会议上作证逾6小时，称Nvidia遵守出口管制与国家安全法律，否认知悉前Megaspeed高管Alice Huang向中国转移AI芯片，并否认认为对方是间谍。众院中国委员会主席Moolenaar要求「透明」，议长Johnson表示若疑问未解，黄仁勋可能需再次到国会。参议院银行委员会的公开听证原定于12月3日(周四)10:00 ET举行，主题是「保护美国AI优势：出口管制监督」，委员会主席Tim Scott促成了这次出席——这是黄仁勋今年6月拒绝沃伦同类邀请、提议改为参观总部之后的转折。本次扫描未能检索到12/3听证结束后的任何报道，无法确认黄仁勋具体说了什么、议员是否满意，这里如实标注「结果未知」而不是假设听证顺利或激烈。",
+      "body": "黄仁勋12月1日在众议院外交委员会与中国问题特别委员会的闭门会议上作证逾6小时，称Nvidia遵守出口管制与国家安全法律，否认知悉前Megaspeed高管Alice Huang向中国转移AI芯片，并否认认为对方是间谍。参议院银行委员会的公开听证原定于12月3日(周四)10:00 ET举行，主题是「保护美国AI优势：出口管制监督」——委员会主席Tim Scott促成了这次出席，并表示如果黄仁勋或商务部长Lutnick拒绝到场，不排除发出传票；商务部发言人回应称Lutnick「主动同意」出席，商务部副部长Jeffrey Kessler同样受邀。另据报道，Lutnick本人的听证实际被安排在12月10日，与黄仁勋12月3日这场是两场不同的听证。这是黄仁勋今年6月拒绝沃伦同类邀请、提议改为参观总部之后的转折。本次扫描（含独立复核）未能检索到12/3听证结束后的任何报道，无法确认黄仁勋具体说了什么、议员是否满意，这里如实标注「结果未知」，也没有采用一份未经独立验证就声称听证已给出戏剧性结果（如认罪、刑事转介、具体传票期限）的说法。",
       "why": "对华AI芯片出口合规的审查是悬在英伟达头上的监管不确定性，不论今天是否有新进展，这个风险因子本身就没有消退——而听证结果一旦披露，可能是下一个影响股价的催化剂。",
       "impact": "NVDA · 半导体出口管制 · 对华AI芯片贸易政策",
       "sources": [
@@ -150,6 +150,11 @@
           "name": "RealClearPolitics",
           "url": "https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03",
           "angle": "12/3当天的「正在直播」预告页，未覆盖听证后内容"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate",
+          "angle": "确认Tim Scott的传票威胁，以及Lutnick被单独安排在12/10作证"
         }
       ],
       "assets": [
@@ -182,6 +187,10 @@
           {
             "when": "12/3",
             "event": "原定出席参议院银行委员会公开听证，结果未检索到"
+          },
+          {
+            "when": "11/13",
+            "event": "参议院银行委员会正式传唤黄仁勋与Lutnick作证，Tim Scott威胁拒绝出席将发传票"
           }
         ]
       }
@@ -189,6 +198,55 @@
     {
       "rank": 3,
       "tier": "must-read",
+      "published": "2026-12-03",
+      "headline": "特斯拉年度股东大会12/3举行：董事会连任，Cybercab已有300多辆在奥斯汀运营",
+      "sectors": [
+        "电动车",
+        "自动驾驶",
+        "公司治理"
+      ],
+      "tickers": [
+        "TSLA"
+      ],
+      "body": "特斯拉12月3日(周四)在得州Giga Texas举行2026年度股东大会，股权登记日为10月13日。股东投票连任马斯克、Robyn Denholm、JB Straubel三名董事，并就一项高管薪酬咨询议案投票、批准普华永道(PwC)续任审计机构，董事会对三项议案均建议「赞成」。会议预期涉及Cybercab、FSD、Optimus与Semi的进展更新。据报道，Cybercab已经投入运营，奥斯汀地区已有300多辆在路上，达拉斯的载客服务预计很快推出。本次扫描（含独立复核）未能找到会议投票结果或马斯克具体发言的一手报道，这里只写已确认排定与方向性的信息。",
+      "why": "三名董事的连任结果本身通常是程序性的，但Cybercab从「发布会演示」到「300多辆在奥斯汀实际运营、即将扩展到达拉斯」是一个实质性的运营进展，比9月的那场发布会(当时只对受邀者开放、产能令人失望)更接近商业化验证。",
+      "impact": "TSLA · robotaxi商业化进度",
+      "sources": [
+        {
+          "name": "Not a Tesla App",
+          "url": "https://www.notateslaapp.com/news/4943/tesla-2026-shareholder-meeting-whats-on-the-ballot",
+          "angle": "列出三项议案与董事会的投票建议"
+        },
+        {
+          "name": "Tech Insider",
+          "url": "https://tech-insider.org/tesla-december-3-shareholder-vote-musk-board-2026/",
+          "angle": "确认会议时间、地点与股权登记日"
+        },
+        {
+          "name": "Tesla Hubs",
+          "url": "https://teslahubs.com/blogs/tips/tesla-s-2026-meeting-on-dec-3-to-re-elect-musk-denholm-straubel",
+          "angle": "提到Cybercab已有300多辆在奥斯汀运营、达拉斯服务将推出"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "none",
+          "conviction": "low",
+          "note": "本次未取到会后股价反应的一手数据，三项董事会议案本身预期为程序性通过。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "会前报道对会议时间、议案内容和Cybercab运营规模的描述基本一致，没有发现互相矛盾的数字。"
+      },
+      "history": {
+        "summary": "Cybercab的商业化路径此前并不顺利：9月的发布会只对受邀者开放、马斯克未出席，RBC等机构当时批评定价与量产时间表仍不明确，NHTSA同期还开启了针对自我认证的审计问询。三个月后的这次股东大会，Cybercab第一次有了「300多辆实际在路上运营」的具体规模数字。"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
       "published": "2026-12-02",
       "headline": "博通传闻获谷歌定制芯片更大份额，单日大涨约6%，但消息源未经独立确认",
       "sectors": [
@@ -230,7 +288,7 @@
       }
     },
     {
-      "rank": 4,
+      "rank": 5,
       "tier": "worth-knowing",
       "published": "2026-12-01",
       "headline": "AMD与Waymo签多年期合作，股价大涨；FINRA数据显示AMD空头仓位同期大幅加仓",
@@ -268,7 +326,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "tier": "worth-knowing",
       "published": "2026-12-01",
       "headline": "Marvell第三财季营收创纪录32亿美元，同比+52%，上调2028财年展望",
@@ -292,7 +350,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "tier": "worth-knowing",
       "published": "2026-12-01",
       "headline": "Rubrik三季度超预期但四季度指引走弱，股价跌约12%-20%",
@@ -325,7 +383,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "tier": "worth-knowing",
       "published": "2026-12-01",
       "headline": "AI数据基础设施公司Eon完成2.5亿美元E轮融资，估值70亿美元",
@@ -352,7 +410,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "tier": "worth-knowing",
       "published": "2026-12-01",
       "headline": "11月美股三大指数齐跌，纳指跌3.8%；美元逼近20个月高点，市场押注下周FOMC",
@@ -379,7 +437,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "tier": "worth-knowing",
       "published": "2026-12-02",
       "headline": "11月布伦特、WTI累计重挫近19%-21%，为6月以来首次月度下跌",
@@ -405,7 +463,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 11,
       "tier": "worth-knowing",
       "published": "2026-12-01",
       "headline": "俄罗斯乌拉尔原油折价11月扩大至约30美元，财政基准价59美元",
@@ -427,7 +485,7 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "tier": "worth-knowing",
       "published": "2026-12-03",
       "headline": "AI编程公司Cognition传闻融资超30亿美元、估值780亿美元，置信度低",
@@ -454,7 +512,7 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "tier": "noise",
       "published": "2026-12-01",
       "headline": "Palantir早盘涨约4.4%，未发现明确催化剂",
@@ -478,7 +536,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 14,
       "tier": "noise",
       "published": "2026-12-01",
       "headline": "苹果早盘跌至$350.63，同期大盘上涨",
@@ -497,7 +555,7 @@
       ]
     },
     {
-      "rank": 14,
+      "rank": 15,
       "tier": "noise",
       "published": "2026-12-02",
       "headline": "特斯拉涨约2.13%，测试20日阻力位",
@@ -517,7 +575,7 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 16,
       "tier": "noise",
       "published": "2026-12-01",
       "headline": "12月1日三大股指收高，纳指领涨",
