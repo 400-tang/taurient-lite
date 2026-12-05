@@ -1,10 +1,10 @@
 {
-  "scanned_at": "2026-12-05T02:59:00Z",
+  "scanned_at": "2026-12-05T18:32:30Z",
   "asof": "2026-12-04",
   "note": "由 GitHub Actions 扫描并提交，供云端定时任务读取。stage 只描述这只票走到这波的第几天，score 衡量的是「有多早」而不是「有多好」——回测显示本模块无法预测后续涨跌，它的用途是把观察窗口前移，不是给出买卖信号。",
-  "universe_size": 2559,
+  "universe_size": 2558,
   "evaluated": 2550,
-  "failed": 9,
+  "failed": 8,
   "stale": 0,
   "counts": {
     "ignition": 7,
