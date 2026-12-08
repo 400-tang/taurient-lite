@@ -1,14 +1,14 @@
 {
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "session": "close",
-  "fetched_at": "2026-12-08T07:10:56+00:00",
+  "fetched_at": "2026-12-08T21:38:49+00:00",
   "source": "Nasdaq screener",
   "note": "块的大小按市值，颜色按当日涨跌幅，行业按当日强弱从左到右排。行业涨跌是市值加权的：简单平均会让一堆微型股盖过苹果，得出「科技板块大跌」而指数其实在涨的结论。",
   "sectors": [
     {
       "name": "科技",
       "change_pct": -1.53,
-      "market_cap": 41139157790829.0,
+      "market_cap": 41138799122829.0,
       "tiles": [
         {
           "ticker": "AAPL",
@@ -99,7 +99,7 @@
     {
       "name": "可选消费",
       "change_pct": -0.12,
-      "market_cap": 14162798188212.0,
+      "market_cap": 14155780175856.0,
       "tiles": [
         {
           "ticker": "AMZN",
@@ -190,7 +190,7 @@
     {
       "name": "金融",
       "change_pct": -0.65,
-      "market_cap": 11148288029371.0,
+      "market_cap": 11148300397009.0,
       "tiles": [
         {
           "ticker": "JPM",
@@ -281,7 +281,7 @@
     {
       "name": "医疗保健",
       "change_pct": -0.29,
-      "market_cap": 9939715516417.0,
+      "market_cap": 9939717196556.0,
       "tiles": [
         {
           "ticker": "LLY",
@@ -372,7 +372,7 @@
     {
       "name": "工业",
       "change_pct": -3.0,
-      "market_cap": 8883613724168.0,
+      "market_cap": 8883546627444.0,
       "tiles": [
         {
           "ticker": "TSLA",
