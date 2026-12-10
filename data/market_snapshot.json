@@ -1,78 +1,78 @@
 {
-  "fetched_at": "2026-12-08T23:41:42Z",
+  "fetched_at": "2026-12-10T03:27:19Z",
   "note": "由 GitHub Actions 抓取并提交，供云端定时任务读取——那个沙箱连不了 FINRA。settlement_date 是数据源自己报的时点，不是抓取时刻。",
   "short_interest": [
     {
       "symbol": "NVDA",
       "issue_name": "NVIDIA Corporation Common Stoc",
-      "settlement_date": "2026-11-13",
-      "current_shares": 305326286,
-      "previous_shares": 279579505,
-      "change_percent": 9.21,
+      "settlement_date": "2026-11-30",
+      "current_shares": 333748482,
+      "previous_shares": 305326286,
+      "change_percent": 9.31,
       "days_to_cover": 1.0
     },
     {
       "symbol": "TSLA",
       "issue_name": "Tesla, Inc. Common Stock",
-      "settlement_date": "2026-11-13",
-      "current_shares": 63648572,
-      "previous_shares": 65956693,
-      "change_percent": -3.5,
-      "days_to_cover": 1.68
+      "settlement_date": "2026-11-30",
+      "current_shares": 63279086,
+      "previous_shares": 63648572,
+      "change_percent": -0.58,
+      "days_to_cover": 1.9
     },
     {
       "symbol": "AAPL",
       "issue_name": "Apple Inc. Common Stock",
-      "settlement_date": "2026-11-13",
-      "current_shares": 143471087,
-      "previous_shares": 144791472,
-      "change_percent": -0.91,
-      "days_to_cover": 2.8
+      "settlement_date": "2026-11-30",
+      "current_shares": 164838306,
+      "previous_shares": 143471087,
+      "change_percent": 14.89,
+      "days_to_cover": 3.48
     },
     {
       "symbol": "MSFT",
       "issue_name": "Microsoft Corporation Common S",
-      "settlement_date": "2026-11-13",
-      "current_shares": 66905913,
-      "previous_shares": 60941334,
-      "change_percent": 9.79,
-      "days_to_cover": 2.25
+      "settlement_date": "2026-11-30",
+      "current_shares": 80190741,
+      "previous_shares": 66905913,
+      "change_percent": 19.86,
+      "days_to_cover": 2.8
     },
     {
       "symbol": "AVGO",
       "issue_name": "Broadcom Inc. Common Stock",
-      "settlement_date": "2026-11-13",
-      "current_shares": 57820222,
-      "previous_shares": 51943604,
-      "change_percent": 11.31,
-      "days_to_cover": 1.84
+      "settlement_date": "2026-11-30",
+      "current_shares": 60409816,
+      "previous_shares": 57820222,
+      "change_percent": 4.48,
+      "days_to_cover": 1.9
     },
     {
       "symbol": "AMD",
       "issue_name": "Advanced Micro Devices, Inc. C",
-      "settlement_date": "2026-11-13",
-      "current_shares": 49011074,
-      "previous_shares": 38603935,
-      "change_percent": 26.96,
-      "days_to_cover": 1.03
+      "settlement_date": "2026-11-30",
+      "current_shares": 45076565,
+      "previous_shares": 49011074,
+      "change_percent": -8.03,
+      "days_to_cover": 1.01
     },
     {
       "symbol": "PLTR",
       "issue_name": "Palantir Technologies Inc. Cla",
-      "settlement_date": "2026-11-13",
-      "current_shares": 53902634,
-      "previous_shares": 55905800,
-      "change_percent": -3.58,
-      "days_to_cover": 1.92
+      "settlement_date": "2026-11-30",
+      "current_shares": 52661487,
+      "previous_shares": 53902634,
+      "change_percent": -2.3,
+      "days_to_cover": 2.35
     },
     {
       "symbol": "COIN",
       "issue_name": "Coinbase Global, Inc. Class A",
-      "settlement_date": "2026-11-13",
-      "current_shares": 24531708,
-      "previous_shares": 22834387,
-      "change_percent": 7.43,
-      "days_to_cover": 2.98
+      "settlement_date": "2026-11-30",
+      "current_shares": 27980900,
+      "previous_shares": 24531708,
+      "change_percent": 14.06,
+      "days_to_cover": 3.0
     }
   ],
   "failures": []
