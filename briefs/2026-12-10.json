@@ -1,0 +1,1693 @@
+{
+  "date": "2026-12-10",
+  "weekday": "Thursday",
+  "edition": "Daily edition",
+  "generated_at": "2026-12-10 06:40 PT",
+  "scanned": 75,
+  "kept": 15,
+  "thesis": "周三(12/9)美联储把联邦基金目标区间加到4.00%-4.25%，点阵图把2027年底中位数从4.1%上修到4.6%，暗示明年还有约两次加息——市场被这份前瞻指引震动程度超过加息本身。今天(12/10)美东8:30的11月CPI是加息后第一份通胀数据，同比3.7%、环比-0.1%基本符合预期，但核心同比升到2.9%，是去年11月停摆造成低基数以来的新高。同一天博通公布FY26Q4财报：AI半导体收入223亿美元同比+245%，超此前自己给的217亿指引，FY27Q1指引260亿，为AI资本开支叙事再添一张成绩单。本次扫描因沙箱网络工具(WebFetch)今天仍大面积无法访问外部站点(federalreserve.gov、SEC EDGAR、FINRA、各公司IR页等域名解析失败)，已就此向环境配置方申请放行名单但在无人值守的自动运行下未获批准，一手文件未能逐条打开核对，数字均来自多方搜索摘要的交叉印证，核实深度低于平时；地缘与大宗板块因搜索索引对12月8日之后内容覆盖稀疏，大部分候选仍停留在12月7日前后，请留意部分内容的时效已接近上限。",
+  "tape": {
+    "asof": "指数：收盘 · 周三 12/9；个股：收盘 · 周三 12/9（各搜索摘要互有出入，已取多数一致的数字）",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,258.07",
+        "change": "+0.01%（盘中一度跌约1.4%，发布会后回升）",
+        "dir": "flat"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,063.38",
+        "change": "+0.16%",
+        "dir": "up"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,735.17",
+        "change": "-0.01%",
+        "dir": "flat"
+      },
+      {
+        "name": "Russell 2000",
+        "value": "2,734.86",
+        "change": "+0.68%",
+        "dir": "up"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "约5.00%",
+        "change": "12/7读数5.026%，决议后最新读数未能核实",
+        "dir": "up"
+      },
+      {
+        "name": "US 2Y yield",
+        "value": "约4.81%",
+        "change": "12/7读数4.806%，决议后最新读数未能核实",
+        "dir": "up"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-09",
+      "headline": "美联储12月9日加息25个基点至4.00%-4.25%，点阵图转鹰，特朗普公开施压",
+      "sectors": [
+        "宏观",
+        "利率"
+      ],
+      "tickers": [],
+      "body": "美联储12月9日议息会议如市场预期加息25个基点，联邦基金目标区间从3.75%-4.00%升至4.00%-4.25%，多家报道称为全票通过（Fed新闻稿原文未能核实，该域名在本次扫描中无法访问）。真正触发波动的是经济预测摘要（SEP）：点阵图显示2027年底利率中位数从9月的4.1%上修到4.6%，暗示明年可能还有约两次加息，比加息本身更让市场意外。准备金利率4.15%、贴现率4.25%已于12月10日起生效，富国银行同步把优惠利率上调到7.25%。特朗普公开批评这次加息并要求降息，主席Warsh在记者会上回应称没有收到特朗普本人的邮件。标普500盘中一度跌约1.4%，记者会后收复失地，收平于7,258.07；纳指与罗素2000收涨，半导体板块的回升抵消了软件与大型科技股的回落。",
+      "why": "点阵图把明年的路径从「可能还有一次」改写成「大概率还有两次」，这是比当下这25个基点更大的变量——所有按「加息周期接近尾声」定价的资产都要按新的路径重新计算贴现率。",
+      "impact": "全市场 · 利率路径 · 美债与美元",
+      "sources": [
+        {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=real-estate",
+          "angle": "列出利率区间、投票结果与点阵图中位数"
+        },
+        {
+          "name": "Yahoo Finance 实时报道",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html",
+          "angle": "记者会要点与特朗普的批评、Warsh的回应"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/markets-react-to-fed-rate-hike-as-investors-await-november-cpi",
+          "angle": "强调市场更担心点阵图前瞻指引而非加息本身"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
+          "angle": "把加息与11月非农负增长(-6,000)放在一起解读为就业停滞下的加息"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美债",
+          "direction": "down",
+          "conviction": "high",
+          "note": "点阵图上修后，中短端收益率对再加息的定价进一步抬升，价格承压。"
+        },
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "盘中因鹰派指引一度重挫1.4%，记者会后半导体板块带动收复失地，指数层面方向不明。"
+        },
+        {
+          "asset_class": "美元",
+          "direction": "up",
+          "conviction": "low",
+          "note": "加息预期支撑美元，但决议后最新读数未能核实，此前美元指数已处于近两年高位附近。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "四家对加息幅度、新区间4.00%-4.25%和点阵图上修的框定一致；对加息前的区间表述有出入（3.75%-4.00%或3.50%-3.75%），已按10月议息会议的官方记录（3.75%-4.00%）校正。"
+      },
+      "history": {
+        "summary": "本轮加息周期：9月首次加息，10月28日以10比2暂停（两名反对票均主张继续加息），12月9日恢复加息并上修明年路径。",
+        "timeline": [
+          {
+            "when": "9月",
+            "event": "三年来首次加息"
+          },
+          {
+            "when": "10/28",
+            "event": "10比2维持不变，两名反对票主张加息"
+          },
+          {
+            "when": "12/9",
+            "event": "恢复加息25个基点至4.00%-4.25%，点阵图上修至4.6%"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-09",
+      "headline": "博通FY26第四季度：AI半导体收入223亿美元同比+245%，FY27Q1指引260亿超此前预告",
+      "sectors": [
+        "半导体",
+        "AI"
+      ],
+      "tickers": [
+        "AVGO"
+      ],
+      "body": "博通公布截至11月1日的2026财年第四季度业绩：AI半导体收入223亿美元，同比增长245%，高于公司9月在Q3财报时给出的约217亿美元指引；总营收354.42亿美元，同比增长97%；自由现金流133亿美元。CEO Hock Tan表示FY27第一季度AI半导体收入预计260亿美元。核心数字出自SEC 8-K业绩附件(Exhibit 99.1)被多篇报道引用的原文，但该文件本身在本次扫描中未能打开核对全文。",
+      "why": "实际数字超过了公司三个月前自己给的指引，说明AI芯片的订单可见度没有像市场担心的那样恶化，这是对「AI资本开支明年会不会降温」这个问题最硬的一组数据。",
+      "impact": "半导体 · AI资本开支链条 · AVGO",
+      "sources": [
+        {
+          "name": "SEC EDGAR（博通8-K附件99.1）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm",
+          "angle": "一手备案，含Q4实际数与Q1指引，全文未能打开"
+        },
+        {
+          "name": "Broadcom 官方新闻发布页",
+          "url": "https://broadcom.com/company/news/financial-releases/64671",
+          "angle": "公司自己的财报发布页"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "high",
+          "note": "AI半导体收入超此前指引且环比继续加速，验证AI资本开支尚未见顶。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "定制芯片与封测需求放量，利好亚洲代工与先进封装环节。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "single",
+        "summary": "核心数字来自同一份SEC备案被多处转引，尚未找到独立的第二家一手信源交叉核对，发布日期（12/9）依据预告日推定。"
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-10",
+      "headline": "11月CPI公布：同比3.7%符合预期，核心同比升至2.9%——加息后首份通胀考卷",
+      "sectors": [
+        "宏观",
+        "数据"
+      ],
+      "tickers": [],
+      "body": "11月CPI于今天(12/10)美东8:30公布，是昨天加息后的第一份通胀数据。多家媒体报道显示：整体CPI同比3.7%，与道琼斯调查的市场预期一致；环比下降0.1%，主要受能源价格下跌拖累；核心CPI（剔除食品能源）环比上升0.2%，同比升至2.9%，高于9月的2.6%（9月CPI于10月14日发布，同比也恰好是3.7%，经核实确认是两个不同月份的独立读数，非误用同一数字）。少数来源（Benzinga）给出环比3.1%的不同数字，与多数来源不一致，未采用。",
+      "why": "这是对昨天「上修到4.6%」的点阵图路径的第一次实际检验：同比读数符合预期意味着联储短期内没有被打脸，但核心同比的抬升也印证了联储继续加息的理由没有消失。",
+      "impact": "全市场 · 利率路径的下一步验证",
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/",
+          "angle": "头条同比3.7%，环比-0.1%，侧重汽油降价"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://foxbusiness.com/economy/cpi-inflation-november-2026",
+          "angle": "强调能源价格对消费者的冲击"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report",
+          "angle": "核心同比升至2.9%，核心环比放缓的细节"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://cbsnews.com/news/cpi-report-inflation-november-2026",
+          "angle": "整体通胀放缓的框定"
+        },
+        {
+          "name": "BLS（发布原文）",
+          "url": "https://www.bls.gov/news.release/pdf/cpi.pdf",
+          "angle": "一手数据，该域名在本次扫描中未能打开核对"
+        }
+      ],
+      "history": {
+        "summary": "10月CPI因去年停摆缺乏同期数据而没有公布同比，11月是停摆后第一个可比的同比读数，核心同比的跳升主要是基数效应而非环比加速。",
+        "timeline": [
+          {
+            "when": "10月",
+            "event": "核心CPI环比+0.3%，因去年停摆缺口未公布同比"
+          },
+          {
+            "when": "12/9",
+            "event": "美联储加息25个基点至4.00%-4.25%"
+          },
+          {
+            "when": "12/10",
+            "event": "11月CPI同比3.7%符合预期，核心同比升至2.9%（9月为2.6%）"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-09",
+      "headline": "美股期货12月10日早盘走弱，市场在加息后等待CPI结果",
+      "sectors": [
+        "宏观",
+        "市场机制"
+      ],
+      "tickers": [],
+      "body": "加息后的第二个交易日早盘，美股期货全面走弱，纳指100期货跌幅居前（不同快照给出-0.66%到-1.1%不等），市场在等待今天8:30公布的11月CPI，同时消化联储的鹰派指引与美元走强。",
+      "why": "这段早盘波动是加息和CPI两件事之间的真空期，期货的方向本身说明市场默认的基准情形是「偏鹰派」，CPI结果出来后这个预期需要重新校准。",
+      "impact": "全市场 · 短期波动率",
+      "sources": [
+        {
+          "name": "FinScans",
+          "url": "https://finscans.com/news/2026/12/10/us-stock-futures-slip-as-traders-await-cpi-data-after-fed",
+          "angle": "以CPI公布前的观望为主线"
+        },
+        {
+          "name": "StockTwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-dow-s-and-p-500-futures-slip-as-fed-delivers-rate-hike-cpi-looms/cN5ZpjUR9Dj",
+          "angle": "点名RIVN、ADBE、NOW、AVGO为盘前焦点"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-07",
+      "headline": "加息前的最后定价：10年期美债收益率约5.0%，美元指数回落但仍处近两年高位附近",
+      "sectors": [
+        "债券",
+        "外汇"
+      ],
+      "tickers": [],
+      "body": "12月7日，10年期美债收益率约5.004%-5.026%（不同信源的读数略有差异），2年期约4.81%，市场在议息会议前已基本按加息定价。美元指数12月7日报104.309，较12月4日创下的21个月高点104.90小幅回落。这些是加息决议公布前的最后快照，决议后的最新读数在本次扫描中未能核实。",
+      "why": "收益率和美元在决议前已经把加息「吃」进了价格里，这意味着昨天真正引发波动的不是加息这个结果，而是点阵图里更鹰派的明年路径。",
+      "impact": "债券 · 外汇 · 久期敏感资产",
+      "sources": [
+        {
+          "name": "Journal Arta",
+          "url": "https://journalarta.com/en/2026/12/07/treasury-yields-steady-ahead-of-fed-rate-decision/",
+          "angle": "议息前收益率平稳，按加息定价"
+        },
+        {
+          "name": "Equiti Market Insights",
+          "url": "https://www.equiti.com/jo-en/news/market-insights/gold-price-outlook-december-2026-fed-rate-hike-us-jobs-data/",
+          "angle": "美元指数12/4触及21个月高点后小幅回落"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-08",
+      "headline": "金价决议前承压：12月7日收于约3,778美元，注意力转向联储会议",
+      "sectors": [
+        "大宗商品"
+      ],
+      "tickers": [],
+      "body": "黄金12月7日收于约3,778.44美元/盎司，当日跌0.43%，此前一度触及3,822.83美元（11月18日以来最高）。分析指出，12月加息已被市场充分消化，真正的风险在于点阵图若上修明年的加息路径，会进一步推高收益率、增加持有黄金的机会成本——这一风险在12月9日的决议中兑现。",
+      "why": "黄金在决议前已经开始为「点阵图可能更鹰派」这个风险定价，这与昨天的实际结果（点阵图上修）方向一致，是少数提前反映了这次意外的资产。",
+      "impact": "大宗商品 · 避险资产定价",
+      "sources": [
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/business/gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus",
+          "angle": "金价从两周高点回落，聚焦联储决议"
+        },
+        {
+          "name": "StoneX",
+          "url": "https://www.stonex.com/en-gb/news-and-analysis/gold-defies-a-hawkish-fed-as-december-s-strongest-window-nears-2026-12-02/",
+          "angle": "点阵图上修风险对金价的机会成本传导"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-07",
+      "headline": "特斯拉与SpaceX终止合并磋商的市场影响仍在消化，无新增进展",
+      "sectors": [
+        "电动车",
+        "航天",
+        "并购"
+      ],
+      "tickers": [
+        "TSLA"
+      ],
+      "body": "特斯拉与SpaceX于12月7日向SEC提交备案确认终止合并磋商，原因是特别委员会在条款（主要是估值）上未能达成一致，特斯拉股价当日重挫（各家报道口径不一，区间8%-12%），并拖累12月8日英伟达与特斯拉延续弱势、纳指下跌。截至今天的扫描没有找到12月8日之后的新增进展，本条只做背景更新，不升级为必读。",
+      "why": "市场已经按约14%的并购溢价定价了这笔交易，意外落空的影响在本周已基本反映在股价里，后续需要看是否有重启磋商的信号。",
+      "impact": "TSLA/SpaceX · 并购预期回吐",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "angle": "把原因定性为估值分歧"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203",
+          "angle": "12/8美股收跌，特斯拉/SpaceX后续与英伟达延期并列为拖累"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-07",
+      "headline": "中东外交斡旋：美方与卡塔尔、阿联酋调解人会面，伊朗沙特外长在多哈会谈",
+      "sectors": [
+        "地缘"
+      ],
+      "tickers": [],
+      "body": "据12月7日综述，美方在白宫会见卡塔尔和阿联酋的调解人，伊朗与沙特外长同期在多哈会谈，六国外长呼吁加强外交以降温。细节较为笼统，尚未看到对油价产生明确影响。",
+      "why": "这是本周冲突持续升级背景下唯一的降温信号，如果外交渠道真的取得进展，会是油价风险溢价消退的前置条件。",
+      "impact": "地缘风险溢价 · 能源价格路径",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-today-december-7-2026-1.500774551"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-07",
+      "headline": "美军一架F-16在霍尔木兹附近损失，美伊双方说法不一致，未经独立核实",
+      "sectors": [
+        "地缘"
+      ],
+      "tickers": [],
+      "body": "有报道称美方承认在霍尔木兹附近损失一架F-16，伊朗军方则宣称是被其击落。两方说法均未经独立证实，原因仍待查明。",
+      "why": "如果属实，这是双方直接军事交火中较为罕见的被证实单一装备损失，升级风险的量级比之前的油轮/船只遇袭报道更高，但说法分歧本身也说明信息还不可靠。",
+      "impact": "地缘升级风险 · 油价尾部风险",
+      "sources": [
+        {
+          "name": "Dropsite News",
+          "url": "https://www.dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz",
+          "angle": "报道美方承认击落"
+        },
+        {
+          "name": "Al Jazeera（12月5日直播）",
+          "url": "https://aljazeera.com/amp/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+          "angle": "引伊朗军方说法，称是伊方击落"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "美方报道（Dropsite）倾向于美方承认击落的说法，伊朗官方渠道（经Al Jazeera转引）则称是己方击落，双方责任归属完全相反，原因尚待查明。"
+      }
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-07",
+      "headline": "布伦特原油12月7日早盘约94.40美元，此前连续三天走低后反弹",
+      "sectors": [
+        "大宗商品"
+      ],
+      "tickers": [],
+      "body": "布伦特12月7日美东8:15约94.40美元，较前一日同时段上涨0.84美元；此前12月3日结算92.94美元、12月4日结算91.63美元连续下跌，有报道将跌势归因于美国原油产量创纪录与商业库存增加，压过了对海湾航运风险的担忧。",
+      "why": "产量与库存数据压过地缘风险溢价，说明现阶段供给端的现实比冲突叙事对油价更有定价权，这与「海峡冲突=油价必涨」的直觉不一致。",
+      "impact": "能源价格 · 通胀路径",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-oil-12-07-2026/"
+        },
+        {
+          "name": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074244"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "noise",
+      "published": "2026-12-07",
+      "headline": "12月7日纳斯达克100指数跌约1.7%，报道把部分原因归于「AI增长前景担忧」，与特斯拉终止合并同日叠加",
+      "sectors": [
+        "科技",
+        "市场结构"
+      ],
+      "tickers": [
+        "NVDA",
+        "TSLA"
+      ],
+      "body": "12月7日纳斯达克100下跌，英伟达延续跌势，特斯拉跌幅居前。路透系报道把原因部分归为市场对AI增长前景的担忧，与同日特斯拉/SpaceX终止合并磋商的消息叠加，两者权重各家报道不一。",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+        },
+        {
+          "name": "Devdiscourse（转载路透）",
+          "url": "https://www.devdiscourse.com/article/international/4017828-us-stocks-nasdaq-sp-500-slip-as-ai-growth-worries-mount-tesla-tumbles"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-07",
+      "headline": "VIX恐慌指数12月7日跳涨9.09%至23.64",
+      "sectors": [
+        "市场机制"
+      ],
+      "tickers": [],
+      "body": "据Anadolu Agency报道，CBOE波动率指数(VIX)12月7日跳涨9.09%至23.64，同日道指收跌0.67%至50,420.61，市场在特斯拉/SpaceX合并告吹与英伟达延期申报的消息下趋于避险。",
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-08",
+      "headline": "12月8日(周二)美股收高，科技股反弹为次日的联储决议预热",
+      "sectors": [
+        "市场机制"
+      ],
+      "tickers": [],
+      "body": "据12月8日的收盘市场综述标题，当天美股收高，科技股反弹，市场为次日(12/9)的联储决议预热；具体涨跌点位在本次扫描中未能核实。（更正说明：此前一版曾引用一则标注「12月8日收跌」的搜索摘要，经交叉核对后发现该数字与本简报其他条目的点位无法同时成立，大概率是把12月7日的报道错配了日期，已删除并以这条经核对的信源替换。）",
+      "sources": [
+        {
+          "name": "Vistap Global（12月8日收盘综述）",
+          "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-07",
+      "headline": "乌克兰能源部：俄军上周对乌能源基础设施发动150次袭击，对国际油气价格传导有限",
+      "sectors": [
+        "地缘"
+      ],
+      "tickers": [],
+      "body": "乌克兰能源部12月7日通报称，俄罗斯上周对乌能源基础设施发动了150次袭击，主要影响乌克兰国内电力与供热，对国际油气价格的直接传导有限。",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launched-150-attacks-on-ukraines-energy-infrastructure-last-week-energy-ministry-says/"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-07",
+      "headline": "乌军无人机袭击俄罗斯秋明州炼油厂，单一信源，产量影响未披露",
+      "sectors": [
+        "地缘",
+        "大宗商品"
+      ],
+      "tickers": [],
+      "body": "据Meduza唯一一家报道，乌克兰无人机袭击了俄罗斯秋明州的炼油厂，一架坠于厂区围栏附近，员工被疏散；该厂7月曾因袭击停产。产量影响未见披露，仅此一家报道，未经其他信源佐证。",
+      "sources": [
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Fri 12/11",
+      "time": "收盘后",
+      "event": "纳斯达克100指数年度重新成分审议结果公布",
+      "weight": "mid",
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "news.bgov.com",
+          "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        }
+      ]
+    },
+    {
+      "when": "Mon 12/21",
+      "time": "开盘前",
+      "event": "Anthropic（ANT）正式纳入纳斯达克100指数，按快速纳入条款生效",
+      "weight": "mid",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": "news.bgov.com",
+          "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+        },
+        {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-anthropic-to-join-the-nasdaq-100-on-21-dec-nasdaq-says/"
+        }
+      ]
+    },
+    {
+      "when": "Fri 1/8",
+      "time": "08:30 ET",
+      "event": "12月非农就业报告",
+      "weight": "mid",
+      "date": "2027-01-08",
+      "sources": [
+        {
+          "name": "BLS 发布日程",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        }
+      ]
+    },
+    {
+      "when": "本月晚些",
+      "time": "",
+      "event": "下一次FOMC会议日期尚未查到官方确认，不编造日期",
+      "weight": "low",
+      "sources": []
+    }
+  ],
+  "market": {
+    "asof": "2026-12-09",
+    "session": "close",
+    "fetched_at": "2026-12-10T09:49:41+00:00",
+    "source": "Nasdaq screener",
+    "note": "块的大小按市值，颜色按当日涨跌幅，行业按当日强弱从左到右排。行业涨跌是市值加权的：简单平均会让一堆微型股盖过苹果，得出「科技板块大跌」而指数其实在涨的结论。",
+    "sectors": [
+      {
+        "name": "科技",
+        "change_pct": 0.54,
+        "market_cap": 41707950057670.0,
+        "tiles": [
+          {
+            "ticker": "AAPL",
+            "name": "Apple Inc.",
+            "change_pct": -0.44,
+            "market_cap": 5122594155000.0
+          },
+          {
+            "ticker": "GOOGL",
+            "name": "Alphabet Inc. Class A",
+            "change_pct": -0.67,
+            "market_cap": 3474776160000.0
+          },
+          {
+            "ticker": "GOOG",
+            "name": "Alphabet Inc. Class C Capital Stock",
+            "change_pct": -0.5,
+            "market_cap": 3425723100000.0
+          },
+          {
+            "ticker": "MSFT",
+            "name": "Microsoft Corporation",
+            "change_pct": -3.99,
+            "market_cap": 3400083175633.0
+          },
+          {
+            "ticker": "NVDA",
+            "name": "NVIDIA Corporation",
+            "change_pct": 2.35,
+            "market_cap": 3203131000000.0
+          },
+          {
+            "ticker": "SPCX",
+            "name": "Space Exploration Technologies Corp. Class A",
+            "change_pct": 2.14,
+            "market_cap": 1874458413116.0
+          },
+          {
+            "ticker": "TSM",
+            "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+            "change_pct": 1.05,
+            "market_cap": 1769635473245.0
+          },
+          {
+            "ticker": "META",
+            "name": "Meta Platforms Inc. Class A",
+            "change_pct": -1.42,
+            "market_cap": 1664777678429.0
+          },
+          {
+            "ticker": "ANT",
+            "name": "Anthropic PBC Class A",
+            "change_pct": 1.58,
+            "market_cap": 1568510556047.0
+          },
+          {
+            "ticker": "AVGO",
+            "name": "Broadcom Inc.",
+            "change_pct": 1.4,
+            "market_cap": 1510424225585.0
+          },
+          {
+            "ticker": "SKHY",
+            "name": "SK hynix Inc. American Depositary Shares",
+            "change_pct": 4.87,
+            "market_cap": 976461110350.0
+          },
+          {
+            "ticker": "MU",
+            "name": "Micron Technology Inc.",
+            "change_pct": 11.12,
+            "market_cap": 837214754858.0
+          },
+          {
+            "ticker": "AMD",
+            "name": "Advanced Micro Devices Inc.",
+            "change_pct": 4.54,
+            "market_cap": 725417379417.0
+          },
+          {
+            "ticker": "GOOGM",
+            "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
+            "change_pct": -0.66,
+            "market_cap": 515241540000.0
+          }
+        ]
+      },
+      {
+        "name": "可选消费",
+        "change_pct": 0.18,
+        "market_cap": 14239735918283.0,
+        "tiles": [
+          {
+            "ticker": "AMZN",
+            "name": "Amazon.com Inc.",
+            "change_pct": -0.68,
+            "market_cap": 2786221347307.0
+          },
+          {
+            "ticker": "WMT",
+            "name": "Walmart Inc.",
+            "change_pct": -0.07,
+            "market_cap": 999469270526.0
+          },
+          {
+            "ticker": "V",
+            "name": "Visa Inc.",
+            "change_pct": 0.53,
+            "market_cap": 792937906833.0
+          },
+          {
+            "ticker": "MA",
+            "name": "Mastercard Incorporated",
+            "change_pct": -0.09,
+            "market_cap": 589625061597.0
+          },
+          {
+            "ticker": "COST",
+            "name": "Costco Wholesale Corporation",
+            "change_pct": -0.42,
+            "market_cap": 479133608606.0
+          },
+          {
+            "ticker": "PG",
+            "name": "Procter & Gamble Company (The)",
+            "change_pct": -0.31,
+            "market_cap": 409158258234.0
+          },
+          {
+            "ticker": "HD",
+            "name": "Home Depot Inc. (The)",
+            "change_pct": 0.64,
+            "market_cap": 349906868933.0
+          },
+          {
+            "ticker": "NFLX",
+            "name": "Netflix Inc.",
+            "change_pct": 0.82,
+            "market_cap": 246174237885.0
+          },
+          {
+            "ticker": "DIS",
+            "name": "Walt Disney Company (The)",
+            "change_pct": 0.07,
+            "market_cap": 227441230591.0
+          },
+          {
+            "ticker": "BABA",
+            "name": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+            "change_pct": 0.7,
+            "market_cap": 212112875736.0
+          },
+          {
+            "ticker": "MCD",
+            "name": "McDonald's Corporation",
+            "change_pct": -0.37,
+            "market_cap": 199250091079.0
+          },
+          {
+            "ticker": "ACN",
+            "name": "Accenture plc Class A Ordinary Shares (Ireland)",
+            "change_pct": -3.24,
+            "market_cap": 163549977895.0
+          },
+          {
+            "ticker": "TJX",
+            "name": "TJX Companies Inc. (The)",
+            "change_pct": 0.56,
+            "market_cap": 150586920496.0
+          },
+          {
+            "ticker": "UL",
+            "name": "Unilever PLC American Depositary Shares (each representing One Ordinary Share)",
+            "change_pct": -0.28,
+            "market_cap": 143758263665.0
+          }
+        ]
+      },
+      {
+        "name": "金融",
+        "change_pct": -0.05,
+        "market_cap": 11167621467771.0,
+        "tiles": [
+          {
+            "ticker": "JPM",
+            "name": "JP Morgan Chase & Co.",
+            "change_pct": 0.37,
+            "market_cap": 830355981274.0
+          },
+          {
+            "ticker": "BAC",
+            "name": "Bank of America Corporation",
+            "change_pct": -0.24,
+            "market_cap": 320376704149.0
+          },
+          {
+            "ticker": "HSBC",
+            "name": "HSBC Holdings plc.",
+            "change_pct": 0.18,
+            "market_cap": 280847077603.0
+          },
+          {
+            "ticker": "MS",
+            "name": "Morgan Stanley",
+            "change_pct": -0.04,
+            "market_cap": 263592950000.0
+          },
+          {
+            "ticker": "RY",
+            "name": "Royal Bank Of Canada",
+            "change_pct": -1.13,
+            "market_cap": 259386767141.0
+          },
+          {
+            "ticker": "WFC",
+            "name": "Wells Fargo & Company",
+            "change_pct": -0.06,
+            "market_cap": 238196822654.0
+          },
+          {
+            "ticker": "GS",
+            "name": "Goldman Sachs Group Inc. (The)",
+            "change_pct": 1.27,
+            "market_cap": 235498183982.0
+          },
+          {
+            "ticker": "MUFG",
+            "name": "Mitsubishi UFJ Financial Group Inc.",
+            "change_pct": -1.73,
+            "market_cap": 224560639354.0
+          },
+          {
+            "ticker": "AXP",
+            "name": "American Express Company",
+            "change_pct": 0.58,
+            "market_cap": 208997652970.0
+          },
+          {
+            "ticker": "C",
+            "name": "Citigroup Inc.",
+            "change_pct": -0.74,
+            "market_cap": 186243104000.0
+          },
+          {
+            "ticker": "TD",
+            "name": "Toronto Dominion Bank (The)",
+            "change_pct": -0.75,
+            "market_cap": 182709379399.0
+          },
+          {
+            "ticker": "BLK",
+            "name": "BlackRock Inc.",
+            "change_pct": 0.36,
+            "market_cap": 175909895798.0
+          },
+          {
+            "ticker": "SAN",
+            "name": "Banco Santander S.A. Sponsored ADR (Spain)",
+            "change_pct": 0.39,
+            "market_cap": 168702726810.0
+          },
+          {
+            "ticker": "SCHW",
+            "name": "Charles Schwab Corporation (The)",
+            "change_pct": -0.81,
+            "market_cap": 161226379724.0
+          }
+        ]
+      },
+      {
+        "name": "医疗保健",
+        "change_pct": -0.23,
+        "market_cap": 9871436858927.0,
+        "tiles": [
+          {
+            "ticker": "LLY",
+            "name": "Eli Lilly and Company",
+            "change_pct": -1.14,
+            "market_cap": 1324416038506.0
+          },
+          {
+            "ticker": "JNJ",
+            "name": "Johnson & Johnson",
+            "change_pct": -0.47,
+            "market_cap": 641740770710.0
+          },
+          {
+            "ticker": "ABBV",
+            "name": "AbbVie Inc.",
+            "change_pct": 0.2,
+            "market_cap": 515224800873.0
+          },
+          {
+            "ticker": "MRK",
+            "name": "Merck & Company Inc. Common Stock (new)",
+            "change_pct": -1.33,
+            "market_cap": 349892320498.0
+          },
+          {
+            "ticker": "UNH",
+            "name": "UnitedHealth Group Incorporated Common Stock (DE)",
+            "change_pct": -0.5,
+            "market_cap": 322353094533.0
+          },
+          {
+            "ticker": "NVS",
+            "name": "Novartis AG",
+            "change_pct": 0.2,
+            "market_cap": 298759308381.0
+          },
+          {
+            "ticker": "AZN",
+            "name": "AstraZeneca PLC",
+            "change_pct": 0.18,
+            "market_cap": 292375797175.0
+          },
+          {
+            "ticker": "PM",
+            "name": "Philip Morris International Inc",
+            "change_pct": -0.56,
+            "market_cap": 292341449775.0
+          },
+          {
+            "ticker": "AMGN",
+            "name": "Amgen Inc.",
+            "change_pct": 0.17,
+            "market_cap": 260676065261.0
+          },
+          {
+            "ticker": "GILD",
+            "name": "Gilead Sciences Inc.",
+            "change_pct": -0.09,
+            "market_cap": 212792492618.0
+          },
+          {
+            "ticker": "NVO",
+            "name": "Novo Nordisk A/S",
+            "change_pct": 1.96,
+            "market_cap": 183936233801.0
+          },
+          {
+            "ticker": "ABT",
+            "name": "Abbott Laboratories",
+            "change_pct": -2.38,
+            "market_cap": 182044381681.0
+          },
+          {
+            "ticker": "PFE",
+            "name": "Pfizer Inc.",
+            "change_pct": -1.24,
+            "market_cap": 161733349674.0
+          },
+          {
+            "ticker": "ISRG",
+            "name": "Intuitive Surgical Inc.",
+            "change_pct": -2.45,
+            "market_cap": 143097993228.0
+          }
+        ]
+      },
+      {
+        "name": "工业",
+        "change_pct": -0.03,
+        "market_cap": 8844007109422.0,
+        "tiles": [
+          {
+            "ticker": "TSLA",
+            "name": "Tesla Inc.",
+            "change_pct": -4.3,
+            "market_cap": 1379591578313.0
+          },
+          {
+            "ticker": "RTX",
+            "name": "RTX Corporation",
+            "change_pct": 0.98,
+            "market_cap": 277417987858.0
+          },
+          {
+            "ticker": "TM",
+            "name": "Toyota Motor Corporation",
+            "change_pct": -1.17,
+            "market_cap": 272383110309.0
+          },
+          {
+            "ticker": "CAT",
+            "name": "Caterpillar Inc.",
+            "change_pct": 2.05,
+            "market_cap": 263100634254.0
+          },
+          {
+            "ticker": "TMO",
+            "name": "Thermo Fisher Scientific Inc",
+            "change_pct": -2.5,
+            "market_cap": 257979083412.0
+          },
+          {
+            "ticker": "DE",
+            "name": "Deere & Company",
+            "change_pct": 1.73,
+            "market_cap": 179028577314.0
+          },
+          {
+            "ticker": "UNP",
+            "name": "Union Pacific Corporation",
+            "change_pct": -0.32,
+            "market_cap": 174145084409.0
+          },
+          {
+            "ticker": "DHR",
+            "name": "Danaher Corporation",
+            "change_pct": -2.08,
+            "market_cap": 162311594329.0
+          },
+          {
+            "ticker": "LMT",
+            "name": "Lockheed Martin Corporation",
+            "change_pct": -0.19,
+            "market_cap": 143638685152.0
+          },
+          {
+            "ticker": "BA",
+            "name": "Boeing Company (The)",
+            "change_pct": -0.95,
+            "market_cap": 128662172258.0
+          },
+          {
+            "ticker": "PH",
+            "name": "Parker-Hannifin Corporation",
+            "change_pct": 2.08,
+            "market_cap": 121747716540.0
+          },
+          {
+            "ticker": "GD",
+            "name": "General Dynamics Corporation",
+            "change_pct": 0.67,
+            "market_cap": 102536386380.0
+          },
+          {
+            "ticker": "UPS",
+            "name": "United Parcel Service Inc.",
+            "change_pct": -0.66,
+            "market_cap": 96897214534.0
+          },
+          {
+            "ticker": "RACE",
+            "name": "Ferrari N.V.",
+            "change_pct": 0.77,
+            "market_cap": 96712670356.0
+          }
+        ]
+      },
+      {
+        "name": "能源",
+        "change_pct": 0.51,
+        "market_cap": 4077005739852.0,
+        "tiles": [
+          {
+            "ticker": "XOM",
+            "name": "ExxonMobil Holdings Corporation",
+            "change_pct": 0.34,
+            "market_cap": 666096232881.0
+          },
+          {
+            "ticker": "CVX",
+            "name": "Chevron Corporation",
+            "change_pct": -0.04,
+            "market_cap": 417386776347.0
+          },
+          {
+            "ticker": "SHEL",
+            "name": "Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares)",
+            "change_pct": 0.19,
+            "market_cap": 281687812500.0
+          },
+          {
+            "ticker": "BHP",
+            "name": "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares)",
+            "change_pct": 1.43,
+            "market_cap": 196554491971.0
+          },
+          {
+            "ticker": "TTE",
+            "name": "TotalEnergies SE",
+            "change_pct": -0.46,
+            "market_cap": 190956545086.0
+          },
+          {
+            "ticker": "COP",
+            "name": "ConocoPhillips",
+            "change_pct": -0.44,
+            "market_cap": 160974918011.0
+          },
+          {
+            "ticker": "BP",
+            "name": "BP p.l.c.",
+            "change_pct": 0.58,
+            "market_cap": 117492716397.0
+          },
+          {
+            "ticker": "ENB",
+            "name": "Enbridge Inc",
+            "change_pct": -0.26,
+            "market_cap": 108290527755.0
+          },
+          {
+            "ticker": "PBR",
+            "name": "Petroleo Brasileiro S.A. Petrobras ADS",
+            "change_pct": 2.97,
+            "market_cap": 105784274144.0
+          },
+          {
+            "ticker": "MPC",
+            "name": "Marathon Petroleum Corporation",
+            "change_pct": 1.07,
+            "market_cap": 99647146012.0
+          },
+          {
+            "ticker": "EQNR",
+            "name": "Equinor ASA",
+            "change_pct": -0.05,
+            "market_cap": 99335768022.0
+          },
+          {
+            "ticker": "CNQ",
+            "name": "Canadian Natural Resources Limited",
+            "change_pct": 0.82,
+            "market_cap": 97551039560.0
+          },
+          {
+            "ticker": "PSX",
+            "name": "Phillips 66",
+            "change_pct": 1.04,
+            "market_cap": 97389366621.0
+          },
+          {
+            "ticker": "VLO",
+            "name": "Valero Energy Corporation",
+            "change_pct": 0.41,
+            "market_cap": 96943006284.0
+          }
+        ]
+      },
+      {
+        "name": "公用事业",
+        "change_pct": 0.01,
+        "market_cap": 3136535393655.0,
+        "tiles": [
+          {
+            "ticker": "WMB",
+            "name": "Williams Companies Inc. (The)",
+            "change_pct": -0.35,
+            "market_cap": 186100403053.0
+          },
+          {
+            "ticker": "NEE",
+            "name": "NextEra Energy Inc.",
+            "change_pct": -0.55,
+            "market_cap": 178103229681.0
+          },
+          {
+            "ticker": "SO",
+            "name": "Southern Company (The)",
+            "change_pct": -0.81,
+            "market_cap": 110063416377.0
+          },
+          {
+            "ticker": "DUK",
+            "name": "Duke Energy Corporation (Holding Company)",
+            "change_pct": -0.72,
+            "market_cap": 101151557370.0
+          },
+          {
+            "ticker": "WM",
+            "name": "Waste Management Inc.",
+            "change_pct": 0.24,
+            "market_cap": 97070635694.0
+          },
+          {
+            "ticker": "CEG",
+            "name": "Constellation Energy Corporation",
+            "change_pct": 0.88,
+            "market_cap": 85173995617.0
+          },
+          {
+            "ticker": "NGG",
+            "name": "National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares",
+            "change_pct": -0.42,
+            "market_cap": 82753911329.0
+          },
+          {
+            "ticker": "EPD",
+            "name": "Enterprise Products Partners L.P.",
+            "change_pct": -1.03,
+            "market_cap": 79718898576.0
+          },
+          {
+            "ticker": "RSG",
+            "name": "Republic Services Inc.",
+            "change_pct": -0.2,
+            "market_cap": 75993884639.0
+          },
+          {
+            "ticker": "KMI",
+            "name": "Kinder Morgan Inc.",
+            "change_pct": -1.02,
+            "market_cap": 73358662491.0
+          },
+          {
+            "ticker": "AEP",
+            "name": "American Electric Power Company Inc.",
+            "change_pct": 1.18,
+            "market_cap": 69525121814.0
+          },
+          {
+            "ticker": "TRGP",
+            "name": "Targa Resources Inc.",
+            "change_pct": -0.63,
+            "market_cap": 67078165999.0
+          },
+          {
+            "ticker": "TRP",
+            "name": "TC Energy Corporation",
+            "change_pct": -0.13,
+            "market_cap": 66850000000.0
+          },
+          {
+            "ticker": "LNG",
+            "name": "Cheniere Energy Inc.",
+            "change_pct": -0.74,
+            "market_cap": 66037503748.0
+          }
+        ]
+      },
+      {
+        "name": "电信",
+        "change_pct": 0.61,
+        "market_cap": 2161086594354.0,
+        "tiles": [
+          {
+            "ticker": "CSCO",
+            "name": "Cisco Systems Inc. Common Stock (DE)",
+            "change_pct": 3.15,
+            "market_cap": 475814071327.0
+          },
+          {
+            "ticker": "ANET",
+            "name": "Arista Networks Inc.",
+            "change_pct": 0.7,
+            "market_cap": 246338187278.0
+          },
+          {
+            "ticker": "CCZ",
+            "name": "Comcast Holdings ZONES",
+            "change_pct": -1.12,
+            "market_cap": 218812300161.0
+          },
+          {
+            "ticker": "VZ",
+            "name": "Verizon Communications Inc.",
+            "change_pct": -1.32,
+            "market_cap": 200536390487.0
+          },
+          {
+            "ticker": "TMUS",
+            "name": "T-Mobile US Inc.",
+            "change_pct": -1.33,
+            "market_cap": 172809727233.0
+          },
+          {
+            "ticker": "T",
+            "name": "AT&T Inc.",
+            "change_pct": -2.49,
+            "market_cap": 150358087025.0
+          },
+          {
+            "ticker": "TBB",
+            "name": "AT&T Inc. 5.350% Global Notes due 2066",
+            "change_pct": 0.85,
+            "market_cap": 127491373108.0
+          },
+          {
+            "ticker": "CMCSA",
+            "name": "Comcast Corporation Class A",
+            "change_pct": -0.55,
+            "market_cap": 96445332059.0
+          },
+          {
+            "ticker": "AMX",
+            "name": "America Movil S.A.B. de C.V. American Depositary Shares (each representing the right to receive twenty (20) Series B Shares",
+            "change_pct": 2.85,
+            "market_cap": 76552991250.0
+          },
+          {
+            "ticker": "LITE",
+            "name": "Lumentum Holdings Inc.",
+            "change_pct": 4.61,
+            "market_cap": 52869030000.0
+          },
+          {
+            "ticker": "CHT",
+            "name": "Chunghwa Telecom Co. Ltd.",
+            "change_pct": 0.85,
+            "market_cap": 39570734801.0
+          },
+          {
+            "ticker": "VOD",
+            "name": "Vodafone Group Plc American Depositary Shares",
+            "change_pct": 1.16,
+            "market_cap": 33237365000.0
+          },
+          {
+            "ticker": "FFIV",
+            "name": "F5 Inc.",
+            "change_pct": -2.72,
+            "market_cap": 22849591639.0
+          },
+          {
+            "ticker": "CHTR",
+            "name": "Charter Communications Inc. Class A Common Stock New",
+            "change_pct": 2.06,
+            "market_cap": 20838680200.0
+          }
+        ]
+      },
+      {
+        "name": "必需消费",
+        "change_pct": -0.66,
+        "market_cap": 2149543019029.0,
+        "tiles": [
+          {
+            "ticker": "KO",
+            "name": "Coca-Cola Company (The)",
+            "change_pct": -0.99,
+            "market_cap": 413348285858.0
+          },
+          {
+            "ticker": "KOF",
+            "name": "Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares)",
+            "change_pct": -0.98,
+            "market_cap": 194385807585.0
+          },
+          {
+            "ticker": "PEP",
+            "name": "PepsiCo Inc.",
+            "change_pct": -0.47,
+            "market_cap": 188090343032.0
+          },
+          {
+            "ticker": "BUD",
+            "name": "Anheuser-Busch Inbev SA Sponsored ADR (Belgium)",
+            "change_pct": -0.49,
+            "market_cap": 154911051392.0
+          },
+          {
+            "ticker": "SONY",
+            "name": "Sony Group Corporation American Depositary Shares",
+            "change_pct": 0.37,
+            "market_cap": 153267886141.0
+          },
+          {
+            "ticker": "CVS",
+            "name": "CVS Health Corporation",
+            "change_pct": 0.52,
+            "market_cap": 107149565874.0
+          },
+          {
+            "ticker": "MNST",
+            "name": "Monster Beverage Corporation",
+            "change_pct": 0.43,
+            "market_cap": 86326275760.0
+          },
+          {
+            "ticker": "MDLZ",
+            "name": "Mondelez International Inc. Class A",
+            "change_pct": -0.76,
+            "market_cap": 84178252204.0
+          },
+          {
+            "ticker": "DEO",
+            "name": "Diageo plc",
+            "change_pct": -0.58,
+            "market_cap": 63710561670.0
+          },
+          {
+            "ticker": "CCEP",
+            "name": "Coca-Cola Europacific Partners plc",
+            "change_pct": -0.47,
+            "market_cap": 53411528855.0
+          },
+          {
+            "ticker": "KDP",
+            "name": "Keurig Dr Pepper Inc.",
+            "change_pct": -1.19,
+            "market_cap": 48795881281.0
+          },
+          {
+            "ticker": "VYLR",
+            "name": "Vylor Inc.",
+            "change_pct": 1.09,
+            "market_cap": 47124939979.0
+          },
+          {
+            "ticker": "ABEV",
+            "name": "Ambev S.A. American Depositary Shares (Each representing 1 Common Share)",
+            "change_pct": -1.6,
+            "market_cap": 43738547548.0
+          },
+          {
+            "ticker": "FMX",
+            "name": "Fomento Economico Mexicano S.A.B. de C.V.",
+            "change_pct": -0.9,
+            "market_cap": 42919051339.0
+          }
+        ]
+      },
+      {
+        "name": "房地产",
+        "change_pct": 0.27,
+        "market_cap": 2063088956137.0,
+        "tiles": [
+          {
+            "ticker": "WELL",
+            "name": "Welltower Inc.",
+            "change_pct": -0.78,
+            "market_cap": 185174133569.0
+          },
+          {
+            "ticker": "PLD",
+            "name": "Prologis Inc.",
+            "change_pct": -0.62,
+            "market_cap": 120986047205.0
+          },
+          {
+            "ticker": "EQIX",
+            "name": "Equinix Inc. Common Stock REIT",
+            "change_pct": 2.26,
+            "market_cap": 100572131088.0
+          },
+          {
+            "ticker": "AMT",
+            "name": "American Tower Corporation (REIT)",
+            "change_pct": 2.1,
+            "market_cap": 88430434667.0
+          },
+          {
+            "ticker": "BAM",
+            "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
+            "change_pct": -0.8,
+            "market_cap": 85374632012.0
+          },
+          {
+            "ticker": "SPG",
+            "name": "Simon Property Group Inc.",
+            "change_pct": 0.37,
+            "market_cap": 74763106069.0
+          },
+          {
+            "ticker": "BN",
+            "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
+            "change_pct": 0.04,
+            "market_cap": 74317574521.0
+          },
+          {
+            "ticker": "DLR",
+            "name": "Digital Realty Trust Inc.",
+            "change_pct": 2.42,
+            "market_cap": 64561300159.0
+          },
+          {
+            "ticker": "PSA",
+            "name": "Public Storage",
+            "change_pct": -0.38,
+            "market_cap": 62783135733.0
+          },
+          {
+            "ticker": "O",
+            "name": "Realty Income Corporation",
+            "change_pct": 0.07,
+            "market_cap": 56394124946.0
+          },
+          {
+            "ticker": "VMRK",
+            "name": "Vivmark Residential Common Shares of Beneficial Interest",
+            "change_pct": -0.22,
+            "market_cap": 50760926676.0
+          },
+          {
+            "ticker": "VTR",
+            "name": "Ventas Inc.",
+            "change_pct": -0.93,
+            "market_cap": 46959216000.0
+          },
+          {
+            "ticker": "CCI",
+            "name": "Crown Castle Inc.",
+            "change_pct": 2.5,
+            "market_cap": 37137912841.0
+          },
+          {
+            "ticker": "EXR",
+            "name": "Extra Space Storage Inc",
+            "change_pct": -0.76,
+            "market_cap": 33345080201.0
+          }
+        ]
+      },
+      {
+        "name": "基础材料",
+        "change_pct": 2.07,
+        "market_cap": 1466529720718.0,
+        "tiles": [
+          {
+            "ticker": "LIN",
+            "name": "Linde plc",
+            "change_pct": 0.49,
+            "market_cap": 238705201729.0
+          },
+          {
+            "ticker": "SCCO",
+            "name": "Southern Copper Corporation",
+            "change_pct": 2.41,
+            "market_cap": 128340176432.0
+          },
+          {
+            "ticker": "NEM",
+            "name": "Newmont Corporation",
+            "change_pct": 2.92,
+            "market_cap": 119101930933.0
+          },
+          {
+            "ticker": "RIO",
+            "name": "Rio Tinto Plc",
+            "change_pct": 1.7,
+            "market_cap": 102254101123.0
+          },
+          {
+            "ticker": "AEM",
+            "name": "Agnico Eagle Mines Limited",
+            "change_pct": 3.03,
+            "market_cap": 93697984789.0
+          },
+          {
+            "ticker": "FCX",
+            "name": "Freeport-McMoRan Inc.",
+            "change_pct": 2.06,
+            "market_cap": 77335877552.0
+          },
+          {
+            "ticker": "APD",
+            "name": "Air Products and Chemicals Inc.",
+            "change_pct": -0.48,
+            "market_cap": 68827851920.0
+          },
+          {
+            "ticker": "WPM",
+            "name": "Wheaton Precious Metals Corp Common Shares (Canada)",
+            "change_pct": 3.73,
+            "market_cap": 65262413530.0
+          },
+          {
+            "ticker": "B",
+            "name": "Barrick Mining Corporation",
+            "change_pct": 2.25,
+            "market_cap": 59982541973.0
+          },
+          {
+            "ticker": "FNV",
+            "name": "Franco-Nevada Corporation",
+            "change_pct": 2.04,
+            "market_cap": 52424778701.0
+          },
+          {
+            "ticker": "VALE",
+            "name": "VALE S.A.  American Depositary Shares Each Representing one common share",
+            "change_pct": 0.44,
+            "market_cap": 43783869690.0
+          },
+          {
+            "ticker": "AU",
+            "name": "AngloGold Ashanti PLC",
+            "change_pct": 3.81,
+            "market_cap": 42449213656.0
+          },
+          {
+            "ticker": "GFI",
+            "name": "Gold Fields Limited American Depositary Shares",
+            "change_pct": 4.53,
+            "market_cap": 35944173760.0
+          },
+          {
+            "ticker": "CCJ",
+            "name": "Cameco Corporation",
+            "change_pct": 0.8,
+            "market_cap": 28701666803.0
+          }
+        ]
+      }
+    ]
+  },
+  "momentum": {
+    "asof": "2026-12-09",
+    "scanned": 2560,
+    "note": "",
+    "candidates": [
+      {
+        "ticker": "VAC",
+        "date": "2026-12-09",
+        "stage": "ignition",
+        "close": 120.66,
+        "change_pct": 10.5,
+        "rvol": 3.63,
+        "breakout_age": 0,
+        "ext_ma20": 0.0744,
+        "run_from_base": 0.2465,
+        "note": "今日首次突破基底，单日+10.5%，放量3.63倍，自基底已上涨约24.7%，偏离20日均线7.4%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "OC",
+        "date": "2026-12-09",
+        "stage": "ignition",
+        "close": 136.99,
+        "change_pct": 4.4,
+        "rvol": 3.01,
+        "breakout_age": 1,
+        "ext_ma20": 0.1467,
+        "run_from_base": 0.257,
+        "note": "突破基底后的第1个交易日，单日+4.4%，放量3.01倍，自基底已上涨约25.7%，偏离20日均线14.7%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "QNST",
+        "date": "2026-12-09",
+        "stage": "ignition",
+        "close": 22.45,
+        "change_pct": 1.58,
+        "rvol": 2.96,
+        "breakout_age": 1,
+        "ext_ma20": 0.1604,
+        "run_from_base": 0.6082,
+        "note": "突破基底后的第1个交易日，单日+1.58%，放量2.96倍，自基底已上涨约60.8%，偏离20日均线16.0%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "CHWY",
+        "date": "2026-12-09",
+        "stage": "ignition",
+        "close": 26.38,
+        "change_pct": 28.25,
+        "rvol": 6.56,
+        "breakout_age": 0,
+        "ext_ma20": 0.2619,
+        "run_from_base": 0.5006,
+        "note": "今日首次突破基底，单日+28.25%，放量6.56倍为本榜最高，自基底已上涨约50.1%，偏离20日均线26.2%。当天(12/9)有一篇收盘市场综述的标题把Chewy列为焦点股之一，但正文未能打开核实具体原因。"
+      },
+      {
+        "ticker": "NAVN",
+        "date": "2026-12-09",
+        "stage": "ignition",
+        "close": 33.84,
+        "change_pct": 17.7,
+        "rvol": 4.84,
+        "breakout_age": 0,
+        "ext_ma20": 0.2306,
+        "run_from_base": 0.8087,
+        "note": "今日首次突破基底，单日+17.7%，放量4.84倍，自基底已上涨约80.9%，偏离20日均线23.1%，是本榜距基底涨幅最大的一只。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "CRTO",
+        "date": "2026-12-09",
+        "stage": "ignition",
+        "close": 25.02,
+        "change_pct": 2.96,
+        "rvol": 2.64,
+        "breakout_age": 2,
+        "ext_ma20": 0.2716,
+        "run_from_base": 0.7935,
+        "note": "突破基底后的第2个交易日，单日+2.96%，放量2.64倍，自基底已上涨约79.4%，偏离20日均线27.2%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "AMG",
+        "date": "2026-12-09",
+        "stage": "continuation",
+        "close": 413.65,
+        "change_pct": 2.14,
+        "rvol": 1.21,
+        "breakout_age": 0,
+        "ext_ma20": 0.0656,
+        "run_from_base": 0.2171,
+        "note": "延续档，今日放量1.21倍，上涨2.14%，自基底已上涨约21.7%，偏离20日均线6.6%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "CASY",
+        "date": "2026-12-09",
+        "stage": "continuation",
+        "close": 737.91,
+        "change_pct": 2.42,
+        "rvol": 2.3,
+        "breakout_age": 0,
+        "ext_ma20": 0.0464,
+        "run_from_base": 0.2831,
+        "note": "延续档，今日放量2.3倍，上涨2.42%，自基底已上涨约28.3%，偏离20日均线4.6%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "FLOC",
+        "date": "2026-12-09",
+        "stage": "continuation",
+        "close": 22.56,
+        "change_pct": 1.53,
+        "rvol": 0.91,
+        "breakout_age": 0,
+        "ext_ma20": 0.0671,
+        "run_from_base": 0.2921,
+        "note": "延续档，今日量能平淡(0.91倍，低于近期均量)，上涨1.53%，自基底已上涨约29.2%，偏离20日均线6.7%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "GE",
+        "date": "2026-12-09",
+        "stage": "continuation",
+        "close": 346.12,
+        "change_pct": 3.41,
+        "rvol": 1.14,
+        "breakout_age": 0,
+        "ext_ma20": 0.0504,
+        "run_from_base": 0.2434,
+        "note": "延续档，今日放量1.14倍，上涨3.41%，自基底已上涨约24.3%，偏离20日均线5.0%。常规扫描中未撞上相关报道。"
+      }
+    ]
+  }
+}
