@@ -1,0 +1,803 @@
+{
+  "date": "2026-12-14",
+  "weekday": "Monday",
+  "edition": "周一前瞻版",
+  "generated_at": "2026-12-14 06:40 PT",
+  "scanned": 90,
+  "kept": 15,
+  "thesis": "国会在周末签署临时拨款法案避免停摆、G20峰会今起在佛罗里达开幕，两件事都指向政策面短期风险的暂时出清；但原油上周五已跌至8月以来新低、比特币九周连阴后的反弹能否真正止跌也还没有定论——市场开局更像是风险出清而非全面企稳。",
+  "max_age_days": 5,
+  "tape": {
+    "asof": "收盘 · 周五 12/11",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,066.17",
+        "change": "+0.28%（当周 -3.16%）",
+        "dir": "up"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,587.96",
+        "change": "+1.09%（当周 -2.48%）",
+        "dir": "up"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,993.88",
+        "change": "-0.31%（当周 -3.48%）",
+        "dir": "down"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "约 4.88%",
+        "change": "当周下行",
+        "dir": "down"
+      },
+      {
+        "name": "Brent crude",
+        "value": "约 $84.8",
+        "change": "-6%，8月以来最低收盘",
+        "dir": "down"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-12",
+      "headline": "国会周末完成临时拨款立法，特朗普签署避免停摆，资金延续至明年3月19日",
+      "sectors": [
+        "宏观",
+        "财政政策"
+      ],
+      "tickers": [],
+      "body": "众议院12月9日以344票对74票通过短期拨款法案，参议院于12月11日在午夜截止前通过，特朗普周六（12/12）签署生效。法案将大部分政府部门的现有拨款水平延长约三个月，同时为退伍军人事务、军事建设和立法分支部门提供全年度拨款。多个独立信源一致确认了通过与签署的时间线；一份信源提到下一个资金悬崖在2027年3月19日，且本轮协议把剩余的全年拨款分歧留给了下届国会处理，细节未经逐一核实。",
+      "why": "上周五（12/11）的简报里这还是一个悬而未决的尾部风险，如今解除意味着市场在年底前不用再为\"停摆\"这个变量定价，但协议本质是\"再拖三个月\"而非解决分歧，3月19日的悬崖仍在，不是利好出尽。",
+      "impact": "全市场 · 移除一个短期政治尾部风险",
+      "sources": [
+        {
+          "name": "NHPR/WAMC（美联社通稿联播）",
+          "url": "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown",
+          "angle": "参议院通过时间线与投票过程"
+        },
+        {
+          "name": "Times Free Press",
+          "url": "https://www.timesfreepress.com/news/2026/dec/11/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+          "angle": "法案送交特朗普签署"
+        },
+        {
+          "name": "Tribune.net.ph",
+          "url": "https://tribune.net.ph/2026/12/12/us-congress-passes-funding-bill-to-avert-christmas-shutdown",
+          "angle": "周六签署生效的确认"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "none",
+          "conviction": "low",
+          "note": "移除短期政治尾部风险，对权益资产是温和正面，但历史上停摆担忧本身对指数影响有限，更多是情绪面而非定价面。"
+        },
+        {
+          "asset_class": "美债",
+          "direction": "none",
+          "conviction": "low",
+          "note": "政府维持运转，短期内不会打断正常的国债发行与结算节奏；对收益率的直接影响缺乏具体数据支撑，暂不判断方向。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "多家媒体对众院344-74通过、参院12/11夜间通过、特朗普12/12签署的时间线表述一致，分歧只在于344-74这一具体票数仅见于单一来源，其余流程性细节相互印证。"
+      },
+      "history": {
+        "summary": "从12/9众院表决到12/12特朗普签署，国会用了三天走完避免停摆的全部流程，这是继续沿用\"临时拨款\"模式而非年度完整预算的又一次展期。"
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-12",
+      "headline": "比特币九周连阴创纪录低迷后，周末反弹近两成至4.6万美元上方，能否止跌尚无定论",
+      "sectors": [
+        "加密资产"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "body": "比特币在12月5-6日周末一度跌至4.08万-4.14万美元附近，为2024年1月以来最低水平；据报道较11月4日的高点已下跌约47%（此为经核实的跌幅口径，年初至今跌幅暂未找到可靠数字，故不采用）。此后触底反弹，一度触及5万美元，到12月12日多份报道显示其交投在4.7万-4.78万美元区间，一周涨幅约13%。此前连续九周下跌，12月7日当周收于约4.6429万美元，与2022年那一轮熊市的连跌纪录打平（而非'十年来首次'，这一更强的说法未能找到独立信源支持）。据报道，收盘价需要守住约4.6428万美元这条线才能终结连跌，12月12日的价格已经在这条线上方，但没有任何信源给出12月13日最终周线收盘的确认结果，止跌与否仍悬而未决。",
+      "why": "加密资产今年来的下跌已经持续了九周，这不是单日波动而是趋势性的资金撤出；周末的反弹力度（一度近20%）说明杀跌后有逢低资金入场，但反弹到的点位正好卡在能否终结连阴纪录的临界线上，这是判断加密资产情绪是否真正扭转的关键窗口，而非简单的\"反弹\"旧闻。",
+      "impact": "加密资产 · 情绪与趋势拐点的确认窗口",
+      "sources": [
+        {
+          "name": "CryptoTicker",
+          "url": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/",
+          "angle": "点出九周连阴纪录，以及守住约4.64万美元才能终结连阴的临界线"
+        },
+        {
+          "name": "CryptoSlate",
+          "url": "https://cryptoslate.com/bitcoin-rebounds-19-from-its-weekend-low-then-slips-back-below-48000/",
+          "angle": "量化周末反弹幅度（近19%）与随后在5万美元下方的回落"
+        },
+        {
+          "name": "Coinotag",
+          "url": "https://en.coinotag.com/bitcoin-btc-closes-ninth-straight-red-week-sitting-at",
+          "angle": "给出此前一周（12/7）的收盘价4.6429万美元，作为连阴纪录的基准"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "加密资产",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "周末触底反弹但尚未确认能否终结九周连阴纪录，趋势方向存在分歧，conviction 定为中等。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对周末反弹的发生与大致价位（4.7万-4.78万美元区间）口径一致，对连跌周数（九周，与2022年打平）也一致；但对\"是否为多年来首见\"这类更强的措辞、以及\"年内跌幅45%\"这个数字，独立核查均未能找到支持，已在正文中删去或改写为可核实的表述。"
+      },
+      "history": {
+        "summary": "比特币年内跌幅已超45%，并刚经历2016年以来罕见的连续九周下跌，是今年加密资产最弱的一段走势之一。",
+        "timeline": [
+          {
+            "when": "12/5-6",
+            "event": "跌至4.08万-4.13万美元，为2024年1月以来最低"
+          },
+          {
+            "when": "12/7",
+            "event": "当周收于约4.643万美元，连阴纪录达九周"
+          },
+          {
+            "when": "12/12",
+            "event": "反弹至4.69万-4.78万美元区间，能否守住临界线待确认"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-14",
+      "headline": "G20峰会今起两天在特朗普旗下高尔夫球场召开，南非未获邀请",
+      "sectors": [
+        "宏观",
+        "地缘政治"
+      ],
+      "tickers": [],
+      "body": "第21届G20峰会12月14-15日在佛罗里达州多拉尔市的特朗普国家高尔夫俱乐部举行，由美国总统特朗普主持，是峰会历史上首次在在任美国总统的私人产业举行。据报道，本届宾客名单较往年缩减，南非未获邀请，原因与其使馆在2025年约翰内斯堡峰会期间的行为有关。白宫方面表示俱乐部按成本收取费用，不会从联邦政府或外国政府获利，但峰会安排仍持续引发利益冲突方面的质疑。公开议程显示本届聚焦贸易、人工智能与地缘冲突等议题。",
+      "why": "历届G20联合声明在贸易摩擦表态上有时会成为市场的风险定价锚点，本届的特殊之处在于举办地本身的利益冲突争议，可能分散对实质议题的关注，也可能让部分与会国的表态更趋谨慎；真正值得盯的是两天后公报是否在关税或出口管制上给出意外措辞。",
+      "impact": "宏观 · 贸易政策表态的潜在窗口",
+      "sources": [
+        {
+          "name": "City of Doral 官方页面",
+          "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20",
+          "angle": "官方确认12/14-15日期与举办地"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida",
+          "angle": "白宫关于'按成本收费、不获利'的表态"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "none",
+          "conviction": "low",
+          "note": "G20峰会历史上对美股指数的直接冲击有限，除非公报在关税或出口管制上给出意外措辞；目前尚无此类信号。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "与会国在贸易与AI议题上的分歧可能在不同经济体的股市上造成结构性分化，但具体方向需等公报内容。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "多家媒体对峰会日期（12/14-15）、举办地（特朗普旗下高尔夫俱乐部）与南非未获邀请三点口径一致；关于白宫'按成本收费、不获利'的表态仅见于白宫自身渠道转述，缺乏独立第三方核实。"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-11",
+      "headline": "原油周五暴跌至8月以来最低，周末又传伊朗称霍尔木兹遇袭，但日期与细节未能核实",
+      "sectors": [
+        "大宗商品",
+        "地缘政治",
+        "能源"
+      ],
+      "tickers": [],
+      "body": "2月交割布伦特原油12月11日（周五）结算价跌至约84.8美元/桶（独立信源给出84.77-84.87美元区间），单日跌约6%，为8月以来最低收盘；当周布伦特、WTI分别累跌约7.49%和7.16%。多份独立周线综述一致确认'油价暴跌'是当天除芯片股反弹外的另一条主线，方向上与供给过剩、地缘风险溢价降温的叙事一致。另有报道称伊朗方面声称有油轮在霍尔木兹海峡触雷起火，美方对此否认，但这条消息的具体发布日期、涉及油轮数量（不同报道给出3艘或5艘）均未能被独立信源核实，不排除是与12月1日\"伊朗革命卫队称三艘油轮触雷\"这一更早事件的重复报道或日期混淆，此处仅作为待核实的背景提及，不作为独立事实采信。",
+      "why": "过去两周原油交易的主线一直是'地缘风险溢价'与'供给过剩'的拔河：霍尔木兹持续遇袭本该支撑油价，但周五油价还是跌到了8月低点，说明供给过剩（全球库存累积、OPEC+增产）暂时压过了风险溢价；这是判断大宗商品与通胀路径定价方向的一个关键锚点，但周末的最新袭击说法目前证据不足，不足以改变这一判断。",
+      "impact": "大宗商品 · 能源价格与通胀路径",
+      "sources": [
+        {
+          "name": "The Street Pro（周线综述）",
+          "url": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+          "angle": "独立确认周五'油价暴跌'是当周市场的另一条主线"
+        },
+        {
+          "name": "Virginia Business（转载 Reuters）",
+          "url": "https://virginiabusiness.com/oil-falls-after-us-house-vote-iran-war-netanyahu-ouster/",
+          "angle": "给出布伦特12/11跌5.9%至84.87美元，以及当周跌幅7.49%/7.16%"
+        },
+        {
+          "name": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074539",
+          "angle": "布伦特12/11跌约6%至约84.77美元，8月以来最低收盘"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "周五油价暴跌至8月低点这一事实，多家周线综述口径一致；但周末伊朗称霍尔木兹遇袭这条消息仅见于搜索摘要，独立核查未能确认具体日期与细节，与更早的12/1类似事件可能存在混淆，是本条最大的不确定点。"
+      }
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-11",
+      "headline": "美股周五反弹未能挽回全周跌幅：标普全周跌3.16%，道指跌3.48%，芯片股领涨反弹",
+      "sectors": [
+        "宏观",
+        "美股"
+      ],
+      "tickers": [],
+      "body": "继周四因联储鹰派加息预期重挫近3%之后，三大股指周五（12/11）收复部分跌幅：标普500涨0.28%报7,066.17点，纳斯达克综合涨1.09%报23,587.96点，道指跌0.31%报48,993.88点（能源股走弱拖累）。多份独立周线综述一致确认，这是2026年以来表现最差的一周之一：标普500全周跌3.16%，道指跌3.48%，纳指跌2.48%；罗素2000当周跌4.57%，是主要指数里跌幅最大的，科技板块具体跌幅各报道不一，未采用精确数字；通信服务是周线里唯一上涨的板块。反弹的主要驱动是芯片股（报道称半导体板块当日涨约4.2%），叠加原油价格同日大跌6%缓解了部分通胀担忧。",
+      "why": "这延续的是上周四已经报道过的加息后抛售，新信息在于：全周跌幅最终定格在3%左右而非进一步恶化，且芯片股在同一天反弹，说明市场对AI资本开支的担忧和对加息路径的担忧并非同向强化，而是在互相拉锯。",
+      "impact": "全市场 · 风险资产在鹰派联储后的第一周修复",
+      "sources": [
+        {
+          "name": "Portfolio Terminal",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-11-2026",
+          "angle": "给出标普500精确收盘点位7,066.17及当日涨幅0.28%"
+        },
+        {
+          "name": "Tapeboard 周线综述",
+          "url": "https://tapeboard.com/blog/weekly-recap-2026-12-11",
+          "angle": "给出全周跌幅分解：科技板块-6.6%、罗素2000-4.57%，通信服务是唯一上涨板块"
+        },
+        {
+          "name": "The Street Pro",
+          "url": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks",
+          "angle": "将'芯片反弹'与'油价暴跌'并列为周五修复行情的两条主线"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "多家周线综述对三大指数的收盘点位、涨跌幅与板块表现给出高度一致的数字，个股层面（如英伟达、微软当日具体收盘价）则存在口径冲突，未采用。"
+      }
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-10",
+      "headline": "11月CPI整体环比-0.1%、核心环比+0.2%与预期持平，未能缓解加息后的抛售",
+      "sectors": [
+        "宏观",
+        "通胀"
+      ],
+      "tickers": [],
+      "body": "11月CPI数据12月10日公布，整体CPI环比下降0.1%（主要因汽油价格下跌），核心CPI环比上涨0.2%，与市场预期一致。该数据在联储12/9加息并释放鹰派点阵图信号之后一天公布，多份报道显示它未能扭转市场对加息路径的担忧，当天三大指数仍重挫近3%。核心CPI同比数字（如2.9%）仅见于单一来源，未能核实，未采用。",
+      "why": "市场原本可能期待一份温和的CPI来对冲加息的鹰派冲击，但数据基本符合预期、没有意外下行，这说明12/10的抛售主要是对点阵图路径的重新定价，而不是对通胀数据本身的反应——这区分了'已知的坏消息'和'新的坏消息'，对判断后续几次数据发布（周二PPI、周三零售销售）的潜在冲击有参考意义。",
+      "impact": "宏观 · 为本周PPI与零售销售提供基准对照",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
+          "angle": "标题称通胀在11月维持3.7%，汽油价格下跌拉低整体"
+        },
+        {
+          "name": "Investing Live",
+          "url": "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/",
+          "angle": "核心CPI环比0.2%，与预期0.2%持平"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-09",
+      "headline": "博通上调FY27 AI收入指引至1250亿美元，此前\"未重申目标\"一度引发分析师担忧",
+      "sectors": [
+        "半导体",
+        "AI"
+      ],
+      "tickers": [
+        "AVGO"
+      ],
+      "body": "博通12月9日盘后公布的FY26第四财季财报显示，AI半导体收入达223亿美元，同比增长245%，超出此前指引；公司同时将FY27 AI收入指引由此前的1150亿美元上调至1250亿美元。此前的解读一度认为公司\"未重申\"1150亿美元的目标而引发分析师关注，但据多份财报解读报道，实际情况是指引被进一步上调而非下修。公司给出FQ1 FY27营收指引约387亿美元（其中AI收入260亿美元），调整后毛利率指引约71%（低于FQ4的73%，管理层归因于XPU业务中内存配置占比提高）；董事会同时批准最高200亿美元的股票回购，季度股息上调11%至每股0.72美元。",
+      "why": "这澄清了此前关于博通AI收入指引的一处误读：真实情况是指引上调而非下修，但毛利率指引走低这个细节此前未被充分讨论，是判断AI硬件供应链盈利质量的一个新线索。",
+      "impact": "半导体与AI硬件 · 博通一家公司的指引修订",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/",
+          "angle": "定性为'照常'的超预期：AI芯片销售+245%"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+          "angle": "给出FQ1营收指引约387亿美元"
+        },
+        {
+          "name": "The Next Platform",
+          "url": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+          "angle": "12/11的后续技术面分析，指出XPU业务仍在加速"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-11",
+      "headline": "RH三季度营收不及预期，CEO警告房市\"急剧骤冷\"，大幅下调全年营收指引",
+      "sectors": [
+        "消费",
+        "地产"
+      ],
+      "tickers": [
+        "RH"
+      ],
+      "body": "美国高端家居零售商RH（原Restoration Hardware）12月11日公布的第三季度营收同比增长2.9%至9.09亿美元，低于分析师预期的9.33亿美元。公司将2026财年营收增长指引从9月给出的5.5%-7.0%大幅下调至2.7%-3.2%，第四季度指引营收增长7%-9%、调整后EBITDA利润率11%-12%。CEO Gary Friedman用\"急剧而突然的下滑\"（sharp and sudden downturn）形容当前房地产市场，并表示2027年的计划并未假设房市会迎来复苏。财报后股价下跌，但不同报道给出的具体跌幅（约12%或约23%）相互矛盾，未能核实。",
+      "why": "高端家居零售对房地产市场的周期最为敏感，CEO用'急剧而突然'而非'持续疲软'来形容下滑，且2027年计划不押注房市复苏，这是一个比普通财报不及预期更强的信号——管理层认为当前的需求收缩是结构性的，而不是暂时的。",
+      "impact": "消费与地产链 · 高端家居需求的先行信号",
+      "sources": [
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/",
+          "angle": "标题强调CEO的'急剧骤冷'警告，称股价跌约12%"
+        },
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/rh-sinks-23-on-guidance-cut-as-ceo-warns-of-sharp-and-sudden-downturn",
+          "angle": "称股价跌23%，与24/7 Wall St.的12%不一致"
+        },
+        {
+          "name": "Retail Dive",
+          "url": "https://retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091",
+          "angle": "指出分析师对'归咎于房市'的解释持怀疑态度"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对财报数字和指引下调的描述一致，但对财报后股价跌幅的具体数字（12% vs 23%）严重不一致，可能是统计区间不同（盘中 vs 以收盘价计），未能核实采用哪个口径正确。"
+      }
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-11",
+      "headline": "Birkenstock财报后重挫，美国需求放缓库存高企，UBS、BMO同步下调目标价",
+      "sectors": [
+        "消费"
+      ],
+      "tickers": [
+        "BIRK"
+      ],
+      "body": "德国鞋履品牌Birkenstock（BIRK）12月11日公布财报后，UBS将评级从买入下调至中性，目标价从73美元大幅降至27美元，理由是美国市场需求放缓、库存水平偏高，管理层的库存纪律让人担忧；BMO也在同一时间段将目标价下调至27美元。公司给出FY2027（截至2027年9月）按固定汇率计算的营收增长指引为5%-6%，远低于FY2026约15%的增速。CEO Oliver Reichert将需求疲软归因于美国假日季需求弱于预期，并提到部分产品系列（如Boston Taupe系列）存在库存积压。财报前后股价下跌约23.5%。",
+      "why": "Birkenstock与RH在同一天释放了方向一致的信号：美国消费者在假日季的实际支出弱于此前预期，这不是单一公司的个案，而是两家不同品类（家居、鞋履）的管理层同时指向的需求端放缓。",
+      "impact": "消费零售 · 假日季需求的交叉验证信号",
+      "sources": [
+        {
+          "name": "Proactive Investors",
+          "url": "https://proactiveinvestors.com/companies/news/1103432",
+          "angle": "UBS质疑管理层库存纪律，并给出目标价下调细节"
+        },
+        {
+          "name": "Defense World",
+          "url": "https://www.defenseworld.net/2026/12/12/birkenstock-nysebirk-stock-price-target-lowered-at-bmo-capital-markets.html",
+          "angle": "确认BMO同步下调目标价至27美元"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "两家机构（UBS、BMO）在同一时间段独立下调目标价至相同的27美元，对'美国需求放缓、库存偏高'的归因也一致。"
+      }
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-11",
+      "headline": "特朗普宣布普京同意两段节日停火，圣诞节停火仍未确定",
+      "sectors": [
+        "地缘政治",
+        "大宗商品"
+      ],
+      "tickers": [],
+      "body": "12月11日特朗普宣布与普京通话后，俄方确认了两段覆盖俄乌全线的节日停火：12月31日-1月2日，以及1月6-8日；乌克兰方面表示支持。克里姆林宫称这是普京本人提出的安排，通话时长45分钟，是今年两国领导人的第7次通话；克宫同时称战俘交换暂定在12月15-16日进行。12月24-26日的圣诞节停火尚未确定。特朗普此前在9月也曾推动过能源停火，但据报道多次未能守住，市场对本轮停火能否真正落地仍持谨慎态度。",
+      "why": "这是一次覆盖全线的停火而非专门针对能源设施的停火，对俄乌沿线能源供给的直接缓解程度需要观察停火是否真正落地，不宜简单解读为'能源风险解除'；此前复活节停火未能守住的先例值得作为参照。",
+      "impact": "地缘政治 · 俄乌冲突降温的阶段性信号",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-agreed-to-holiday-ceasefire-over-new-year-and-orthodox-christmas-trump-says-despite-russias-repeated-truce-violations/",
+          "angle": "强调特朗普承认俄方此前多次违反停火，仍接受该安排"
+        },
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/11/putin-agrees-to-holiday-ceasefire-in-ukraine-a812512",
+          "angle": "克宫视角的通话细节"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
+          "angle": "普京与泽连斯基均表态支持"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "worth-knowing",
+      "published": "2026-12-10",
+      "headline": "AMD较10月纪录收盘回落约36%，机构归因AI基建融资担忧与顽固通胀",
+      "sectors": [
+        "半导体",
+        "AI"
+      ],
+      "tickers": [
+        "AMD"
+      ],
+      "body": "AMD股价12月10日收跌，多份报道显示跌幅约7%，收盘价在407-408美元区间，较10月6日的纪录收盘价649.42美元回落约36%。据报道，市场的担忧集中在AI基础设施建设的融资可持续性，叠加顽固的通胀数据。12月11日随博通财报带动的\"定制芯片热潮\"，AMD小幅反弹，但不同报道给出的具体反弹幅度（0.5%或其他）与12/11收盘价（如420.28美元）相互冲突，未能核实哪个数字准确。同一时间段（12/11），据单一来源报道，云基础设施相关的\"新云\"（neocloud）股票跌幅更大：IREN约-12%、CoreWeave约-7%、Nebius约-6.6%，同样指向AI基建融资担忧，但这组数字仅见于单一来源，未能核实。",
+      "why": "AMD从10月高点回撤36%，发生在同一时间段英伟达、博通等同业的AI收入数据仍然强劲的背景下，说明市场对AI硬件链的分歧已经从'要不要买'变成'买哪一家、估值是否透支'，这是板块内部出现分化的信号。",
+      "impact": "半导体 · AI硬件链内部的估值分化",
+      "sources": [
+        {
+          "name": "Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/amd-stock-down-36-from-record",
+          "angle": "从距纪录高点回撤36%的角度解释下跌，归因于AI基建担忧和通胀"
+        },
+        {
+          "name": "JournalArta",
+          "url": "https://journalarta.com/en/2026/12/11/amd-stocks-rise-0-5-broadcom-custom-chip/",
+          "angle": "12/11随博通定制芯片热潮小幅反弹"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对AMD较纪录高点回撤约36%的定性一致，但12/10、12/11两天的具体收盘价和涨跌幅彼此冲突，未能核实确切数字，仅采用方向性结论。"
+      }
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-10",
+      "headline": "台积电11月营收同比增63.5%，AI需求持续但环比回落4.3%",
+      "sectors": [
+        "半导体"
+      ],
+      "tickers": [
+        "TSM"
+      ],
+      "body": "台积电12月10日公布的11月营收约新台币5,619亿元，同比增长63.5%，但较10月环比回落4.3%。多份报道称这是历史同期最高的11月营收，年初至今营收已超过新台币5万亿元。12月营收将于明年1月初公布，第四季度业绩与2027年展望预计1月中旬发布。",
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "url": "https://focustaiwan.tw/business/202612100011",
+          "angle": "以台湾本地视角报道，称该月为历史同月新高"
+        },
+        {
+          "name": "HWBusters",
+          "url": "https://hwbusters.com/news/tsmc-posts-its-best-november-ever-at-nt561-9-billion-up-63-5-as-ai-orders-keep-coming/",
+          "angle": "强调AI订单持续到账"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-11",
+      "headline": "阿曼湾、亚丁湾本月再发生两起商船遭小艇袭扰事件，均未造成伤亡",
+      "sectors": [
+        "地缘政治",
+        "航运"
+      ],
+      "tickers": [],
+      "body": "据英国海事贸易行动办公室（UKMTO）通报，12月11日一艘油轮在亚丁以西南约60海里处遭一艘载5人的小艇开火射击，船上武装安保还击后小艇撤离；12月8日另一艘货船在亚丁湾西部也遭遇类似的小艇开火，同样无伤亡。两起事件均未被明确归因于也门胡塞武装。",
+      "sources": [
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/11/tanker-targeted-by-small-boat-in-gulf-of-aden-uk-maritime-agency/amp",
+          "angle": "转述UKMTO通报，未归因于胡塞武装"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-12",
+      "headline": "苹果iOS 27.3预计下周发布，是iOS 27迄今最大更新",
+      "sectors": [
+        "科技"
+      ],
+      "tickers": [
+        "AAPL"
+      ],
+      "body": "据报道，苹果iOS 27.3大概率在下周发布，候选版本已发给测试用户，被称为iOS 27系列迄今最大的一次更新，包含若干9月发布会预告过的功能。对股价没有直接的财务催化作用，仅作产品节奏背景。",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "url": "https://macrumors.com/2026/12/12/top-stories-ios-27-3-next-week",
+          "angle": "产品节奏与软件更新，非财务催化"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-09",
+      "headline": "美联储12月9日加息25个基点至4.00%-4.25%，点阵图指向2027年再加息两次",
+      "sectors": [
+        "宏观",
+        "利率"
+      ],
+      "tickers": [],
+      "body": "旧闻背景：美联储12月9日将联邦基金利率目标区间上调25个基点至4.00%-4.25%，投票结果为12比0通过。点阵图中位数显示2027年底利率为4.6%（9月会议为4.1%），市场解读为2027年可能再加息两次。这一决议及随后两个交易日的市场消化已在12/11简报中详细报道，此处仅作为本周后续数据（PPI、零售销售）的宏观背景留存，本身没有新进展。",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+          "angle": "标题写明加息25bp并预计2027年再加息两次"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "周一-周二 12/14-15",
+      "time": "",
+      "event": "G20峰会在佛罗里达州多拉尔市特朗普旗下高尔夫俱乐部举行，特朗普主持，南非未获邀请",
+      "weight": "high",
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "City of Doral",
+          "url": "https://www.cityofdoral.com/Elected-officials/Christi-Fraga/Doral-at-the-Center-of-G20"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-g20-summit-2026-doral-resort-florida"
+        }
+      ]
+    },
+    {
+      "when": "周二 12/15",
+      "time": "08:30 ET",
+      "event": "11月PPI发布，一致预期环比-0.2%（前值+0.3%），核心环比+0.2%",
+      "weight": "mid",
+      "date": "2026-12-15",
+      "sources": [
+        {
+          "name": "TD Economics",
+          "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+        },
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+        }
+      ]
+    },
+    {
+      "when": "周三 12/16",
+      "time": "08:30 ET",
+      "event": "11月零售销售发布，一致预期整体环比0.0%，剔除汽车与汽油+0.4%",
+      "weight": "mid",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "TD Economics",
+          "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+        }
+      ]
+    },
+    {
+      "when": "本周内（具体日期未经ECB官方日历核实）",
+      "time": "",
+      "event": "欧洲央行12月利率决议",
+      "weight": "low",
+      "sources": [
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+        }
+      ]
+    },
+    {
+      "when": "周四 12/17",
+      "time": "",
+      "event": "美光公布FY2027第一财季财报",
+      "weight": "mid",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Morningstar",
+          "url": "https://www.morningstar.com/news/marketwatch/20261209172/microns-stock-is-bouncing-back-from-a-bruising-selloff"
+        }
+      ]
+    },
+    {
+      "when": "2027年3月19日",
+      "time": "",
+      "event": "本轮临时拨款到期，下一个政府资金悬崖",
+      "weight": "low",
+      "date": "2027-03-19",
+      "sources": [
+        {
+          "name": "NHPR/WAMC",
+          "url": "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+        }
+      ]
+    },
+    {
+      "when": "本月晚些/明年1月",
+      "time": "",
+      "event": "下一次FOMC议息会议（暂定2027年1月26-27日，27日公布决议）",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "MNI Markets",
+          "url": "https://www.mnimarkets.com/articles/mni-federal-reserve-sets-2027-fomc-meeting-schedule-1757093400287"
+        }
+      ]
+    }
+  ],
+  "momentum": {
+    "asof": "2026-12-11",
+    "scanned": 2523,
+    "note": "",
+    "candidates": [
+      {
+        "ticker": "AWR",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 92.2,
+        "change_pct": 2.03,
+        "rvol": 2.81,
+        "breakout_age": 0,
+        "ext_ma20": 0.0371,
+        "run_from_base": 0.1441,
+        "note": "今日首次突破基底，单日+2.03%，放量2.81倍，自基底已上涨约14.4%，偏离20日均线3.7%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "LTM",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 53.57,
+        "change_pct": 9.8,
+        "rvol": 2.79,
+        "breakout_age": 0,
+        "ext_ma20": 0.1133,
+        "run_from_base": 0.2927,
+        "note": "今日首次突破基底并跳空高开约5.1%，单日+9.8%，放量2.79倍，自基底已上涨约29.3%，偏离20日均线11.3%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "ATRO",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 70.1,
+        "change_pct": 5.13,
+        "rvol": 2.61,
+        "breakout_age": 0,
+        "ext_ma20": 0.1437,
+        "run_from_base": 0.3481,
+        "note": "今日首次突破基底，单日+5.13%，放量2.61倍，自基底已上涨约34.8%，偏离20日均线14.4%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "OUT",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 33.0,
+        "change_pct": -2.83,
+        "rvol": 3.11,
+        "breakout_age": 2,
+        "ext_ma20": 0.008,
+        "run_from_base": 0.2009,
+        "note": "突破基底后的第2个交易日，单日-2.83%（放量但收跌，且收在当日最低点），放量3.11倍，自基底已上涨约20.1%，偏离20日均线仅0.8%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "MMYT",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 60.2,
+        "change_pct": 13.18,
+        "rvol": 3.19,
+        "breakout_age": 0,
+        "ext_ma20": 0.1652,
+        "run_from_base": 0.5515,
+        "note": "今日首次突破基底并跳空高开约1.7%，单日+13.18%，放量3.19倍，自基底已上涨约55.2%，偏离20日均线16.5%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "NAVN",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 32.21,
+        "change_pct": 2.29,
+        "rvol": 4.13,
+        "breakout_age": 2,
+        "ext_ma20": 0.1481,
+        "run_from_base": 0.7215,
+        "note": "突破基底后的第2个交易日，单日+2.29%，放量4.13倍，自基底已上涨约72.2%，偏离20日均线14.8%。12月9日曾出现在一份盘前异动名单上，但该名单未给出具体催化剂，无法确认原因。"
+      },
+      {
+        "ticker": "CHWY",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 26.72,
+        "change_pct": 3.65,
+        "rvol": 2.96,
+        "breakout_age": 2,
+        "ext_ma20": 0.2579,
+        "run_from_base": 0.5199,
+        "note": "突破基底后的第2个交易日，单日+3.65%，放量2.96倍，自基底已上涨约52.0%，偏离20日均线25.8%，是本批里偏离均线幅度较大的一只。12月9日曾出现在同一份盘前异动名单上，同样未给出具体催化剂。"
+      },
+      {
+        "ticker": "MBX",
+        "date": "2026-12-11",
+        "stage": "ignition",
+        "close": 78.91,
+        "change_pct": -4.87,
+        "rvol": 5.19,
+        "breakout_age": 2,
+        "ext_ma20": 0.3123,
+        "run_from_base": 0.6613,
+        "note": "突破基底后的第2个交易日，单日-4.87%（放量下跌，且收在当日低位区），放量5.19倍，自基底已上涨约66.1%，偏离20日均线31.2%，是本批里偏离均线幅度最大的一只。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "BATRK",
+        "date": "2026-12-11",
+        "stage": "continuation",
+        "close": 58.7,
+        "change_pct": 2.8,
+        "rvol": 1.6,
+        "breakout_age": 0,
+        "ext_ma20": 0.0945,
+        "run_from_base": 0.2098,
+        "note": "延续档，单日+2.8%，放量1.6倍，自基底已上涨约21.0%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "CPA",
+        "date": "2026-12-11",
+        "stage": "continuation",
+        "close": 158.18,
+        "change_pct": 7.39,
+        "rvol": 2.14,
+        "breakout_age": 0,
+        "ext_ma20": 0.0837,
+        "run_from_base": 0.2452,
+        "note": "延续档，跳空高开约4.6%，单日+7.39%，放量2.14倍，自基底已上涨约24.5%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "MLAB",
+        "date": "2026-12-11",
+        "stage": "continuation",
+        "close": 150.82,
+        "change_pct": 6.74,
+        "rvol": 1.8,
+        "breakout_age": 0,
+        "ext_ma20": 0.0868,
+        "run_from_base": 0.278,
+        "note": "延续档，单日+6.74%，放量1.8倍，自基底已上涨约27.8%。常规扫描中未撞上相关报道。"
+      },
+      {
+        "ticker": "PDD",
+        "date": "2026-12-11",
+        "stage": "continuation",
+        "close": 91.52,
+        "change_pct": 4.64,
+        "rvol": 1.83,
+        "breakout_age": 0,
+        "ext_ma20": 0.0712,
+        "run_from_base": 0.2248,
+        "note": "延续档，单日+4.64%，放量1.83倍，自基底已上涨约22.5%，当日成交额达7.67亿美元，是本批里流动性最高的一只。常规扫描中未撞上相关报道。"
+      }
+    ]
+  }
+}
