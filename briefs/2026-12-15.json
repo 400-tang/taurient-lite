@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-15",
+  "weekday": "Tuesday",
+  "edition": "Daily edition",
+  "generated_at": "2026-12-15 06:40 PT",
+  "scanned": 68,
+  "kept": 10,
+  "thesis": "11月PPI核心环比意外转热但年化读数续降，叠加周一银行股领跌、原油周一崩跌6%，市场在加息周期尾声与AI资本开支乐观情绪之间反复拉扯；甲骨文财报超预期暂时托住了科技股情绪。本期因云端沙箱当前只能访问搜索引擎摘要、无法用WebFetch核实SEC/联储/BLS等一手网页（与12/1-2同样的已知限制），加上12/12-15这个窗口本身可检索的新内容偏少，最终只收了10条，低于15条的目标下限，具体缺口见本期备注。",
+  "tape": {
+    "asof": "收盘 · 周一 12/14",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "6,984.58",
+        "change": "-1.2%",
+        "dir": "down"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "23,308.75",
+        "change": "-1.2%",
+        "dir": "down"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,499.55",
+        "change": "-1.0%",
+        "dir": "down"
+      },
+      {
+        "name": "Russell 2000",
+        "value": "2,620.58",
+        "change": "-1.0%",
+        "dir": "down"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "约 4.88%（12/11收盘）",
+        "change": "当周高位，12/14当日水平未能核实",
+        "dir": "up"
+      },
+      {
+        "name": "Brent crude",
+        "value": "$84.77",
+        "change": "-6%，8月以来最低",
+        "dir": "down"
+      },
+      {
+        "name": "WTI crude",
+        "value": "$77.20",
+        "change": "-5.75%，8月以来最低",
+        "dir": "down"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-15",
+      "headline": "11月PPI：整体环比-0.1%降幅不及预期、年同比降至5.7%，但核心环比+0.4%意外转热",
+      "sectors": ["宏观", "利率"],
+      "tickers": [],
+      "body": "美国11月PPI（最终需求）环比下降0.1%，降幅小于市场预期的-0.2%；同比+5.7%，低于预期的5.9%，较10月的6.5%明显回落，主要受能源价格下跌拖累。但核心PPI（剔除食品与能源）环比+0.4%，高于预期的+0.2%，同比4.9%，较10月的5.0%略降但仍处高位。数据公布前，CME FedWatch显示市场对下次FOMC再加息25个基点的定价约在八成左右。",
+      "why": "核心环比意外加速和整体同比降温同时出现，说明这轮通胀的能源分项正在退烧，但服务与核心商品的粘性还在——这正是联储上周加息后一直在强调的风险，市场很难把这份数据读成「可以放心停止加息」。",
+      "impact": "利率与跨资产定价 · 对加息路径的判断是本周焦点",
+      "sources": [
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335",
+          "angle": "聚焦整体同比低于预期、核心环比超预期的分化"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/u-s-producer-prices-are-expected-to-drop-0-2-today-while-core-inflation-rises-to-5-1",
+          "angle": "发布前的市场一致预期，用于对照实际数与预期的差距"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美债",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "整体同比降温支持收益率下行，但核心环比转热又给加息押注留了空间，方向尚不明朗。"
+        },
+        {
+          "asset_class": "美元",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "核心数据偏热对美元是支撑，整体数据偏软则相反，两股力量互相抵消。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "FXStreet强调整体同比低于预期、通胀降温的一面；TipRanks发布前的预览则把核心环比+0.2%的预期设得更低，实际+0.4%的超预期幅度在对比之下更突出。两者角度不同，但没有互相矛盾的数字。"
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-14",
+      "headline": "霍尔木兹海峡袭扰未歇，原油周一暴跌6%至8月以来新低",
+      "sectors": ["地缘", "能源", "宏观"],
+      "tickers": [],
+      "body": "布伦特原油周一（12/14）结算84.77美元/桶，下跌5.41美元（约6%）；WTI跌至77.20美元/桶，跌约5.75%，两者均为8月以来最低，且有望连续第二周下跌。报道称市场在消化伊朗战争降温的预期。但与此同时，伊朗伊斯兰革命卫队12月以来多次宣称油轮在霍尔木兹海峡起火或触雷（12/5称五艘起火，12/11-12又称一艘触雷），一艘油轮12/11前后在阿曼穆桑达姆半岛附近遭不明飞射物击中、船员安全；这些说法均未获航运机构独立证实。UKMTO数据显示，截至12/9当周海峡通行量仍较开战前水平低约八成。",
+      "why": "油价大跌和海峡通行量仍处深度萎缩同时存在，说明市场在交易「风险降温」的预期，但实地的袭扰与通行受限这个结构性事实并未真正解除——一旦降温预期被证伪，油价有快速反扑的空间。",
+      "impact": "能源与通胀路径 · 航运、保险成本仍受抑制",
+      "sources": [
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/amp/story/business%2Fenergy%2Foil-crashes-up-to-6-as-peace-hopes-shifting-politics-shake-energy-markets-1.500782535",
+          "angle": "把跌幅归因于美以政局变化带来的伊朗战争降温预期"
+        },
+        {
+          "name": "IBTimes",
+          "url": "https://www.ibtimes.com/irgc-claims-tankers-hit-mines-strait-hormuz-3810825",
+          "angle": "引用UKMTO通行量统计，同时报道伊朗革命卫队的触雷声明"
+        },
+        {
+          "name": "Gulf News（阿曼报道）",
+          "url": "https://gulfnews.com/world/gulf/oman/tanker-hit-by-unknown-projectile-near-oman-in-latest-hormuz-attack-1.500752860",
+          "angle": "转述UKMTO通报，船员安全、未指认攻击方"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "大宗商品",
+          "direction": "down",
+          "conviction": "high",
+          "note": "布伦特、WTI周一同步暴跌逾5%，均创8月以来新低。"
+        },
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "油价下跌缓解通胀担忧对指数是利好，但能源板块本身承压，方向不统一。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "油价报道强调降温预期，伊朗单方面的触雷/起火声明与UKMTO的通行量数据之间存在明显张力：前者渲染冲突仍在升级，后者的量化数据虽然显示通行量仍深度萎缩，但没有独立信源证实伊方的具体袭击说法。"
+      },
+      "history": {
+        "summary": "伊朗革命卫队12月以来已多次单方面宣称袭击事件，但截至目前均未获航运机构独立证实；与此同时，海峡通行量较开战前基准下降约八成的量化数据相对稳定。",
+        "timeline": [
+          {"when": "12/5", "event": "IRGC称五艘油轮在霍尔木兹海峡起火"},
+          {"when": "12/9", "event": "UKMTO：当周海峡通行量较战前基准低约80%"},
+          {"when": "12/11", "event": "一艘油轮在阿曼穆桑达姆半岛附近遭不明飞射物击中，船员安全"},
+          {"when": "12/12", "event": "IRGC再称一艘油轮在南部航线触雷，未获独立证实"},
+          {"when": "12/14", "event": "布伦特、WTI单日跌约6%，至8月以来新低"}
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-14",
+      "headline": "甲骨文(ORCL)财季业绩超预期，提振AI基建支出信心，周二盘前科技股期货走高",
+      "sectors": ["科技", "AI", "财报"],
+      "tickers": ["ORCL"],
+      "body": "甲骨文12月14日盘后公布的财季业绩好于市场预期，CNBC等多家财经媒体报道称消息带动美股期货盘前回升，缓解了此前市场对AI基础设施资本开支的担忧情绪；报道中引用的财报前一致预期为每股收益0.36美元、营收约111亿美元，但具体实际数字未在可核实的公开报道中进一步确认。周二（12/15）盘前，甲骨文股价较周一收盘上涨约1.4%。",
+      "why": "甲骨文是云计算与AI基础设施资本开支链条上的风向标之一，其业绩好于预期，部分抵消了近期围绕AI资本开支泡沫化的担忧，是周二盘前市场情绪回暖的直接触发因素之一。",
+      "impact": "科技与AI板块情绪 · 云计算资本开支链条",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+          "angle": "直播页标题称科技股因甲骨文业绩超预期反弹，盘前涨约5%"
+        },
+        {
+          "name": "swissinfo (Markets Wrap)",
+          "url": "https://swissinfo.ch/eng/us-futures-bounce-as-oracle-beat-eases-ai-jitters:-markets-wrap/92541958",
+          "angle": "把业绩超预期与缓解AI资本开支担忧情绪联系起来"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "科技股期货盘前走高，带动大盘情绪回暖，但未能完全抵消周一的跌幅。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "CNBC与swissinfo对业绩超预期、情绪回暖的判断一致，差异主要在盘前涨幅的具体数字（CNBC提及约5%，与12/15盘前约1.4%的实际涨幅存在差异，可能是不同时间点快照），已在正文中注明未能完全核实具体财务数字。"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-14",
+      "headline": "周一美股普跌，银行股领跌：加息后收益率曲线平坦化挤压净息差",
+      "sectors": ["宏观", "金融"],
+      "tickers": [],
+      "body": "标普500周一（12/14）收跌1.2%至6,984.58点，道指跌1.0%至48,499.55点，纳指跌1.2%至23,308.75点，罗素2000跌1.0%至2,620.58点，早盘反弹未能延续，银行股是主要拖累。背景是：联储12/9加息25个基点后点阵图暗示2027年或再加息两次，10年期与2年期美债收益率利差收窄至近两年最窄水平，压缩银行净息差；KBW银行指数与KBW地区银行指数在12/11当周双双技术性进入熊市（分别较各自高点回落约22%和21%）。",
+      "why": "银行股对收益率曲线形状高度敏感，曲线走平直接侵蚀放贷利差，这轮加息周期尾声的「好消息未必是好消息」正在金融股上体现得最明显。",
+      "impact": "金融板块 · 利率敏感资产",
+      "sources": [
+        {
+          "name": "Tickmill",
+          "url": "https://www.tickmill.com/blog/daily-market-outlook-december-15-2026",
+          "angle": "总结周一收盘数据与银行、科技股领跌的背景"
+        },
+        {
+          "name": "247wallst",
+          "url": "https://247wallst.com/investing/2026/12/09/regional-bank-stocks-just-fell-7-days-in-a-row-heading-into-the-fed-decision/",
+          "angle": "报道KBW银行指数、地区银行指数技术性进入熊市及收益率曲线收窄的具体数字"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "down",
+          "conviction": "high",
+          "note": "三大指数与罗素2000同步收跌约1%，银行股领跌。"
+        },
+        {
+          "asset_class": "美债",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "收益率曲线平坦化本身是加息预期与远期增长担忧交织的结果，方向不单一。"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-14",
+      "headline": "特斯拉(TSLA)FSD v15扩展至中国与拉美、Cybercab推广，股价周一反弹3.8%",
+      "sectors": ["科技", "汽车", "AI"],
+      "tickers": ["TSLA"],
+      "body": "特斯拉股价周一（12/14）从上周五收盘的349.17美元上涨13.40美元至362.57美元，涨幅约3.8%。多家媒体报道称，上涨与FSD（完全自动驾驶）v15软件扩展至中国与拉美市场、以及Cybercab推广进展有关。此次反弹发生在12/7特斯拉与SpaceX合并谈判告吹引发股价大跌之后，分析认为属于情绪修复。",
+      "why": "特斯拉近期股价波动很大程度上取决于自动驾驶与机器人出租车业务的进展叙事，而非传统车辆销量，这次反弹延续了这一模式。",
+      "impact": "特斯拉个股 · 自动驾驶叙事",
+      "sources": [
+        {
+          "name": "Invezz",
+          "url": "https://invezz.com/nz/news/2026/12/14/why-tesla-shares-are-up-5percent-on-monday/",
+          "angle": "报道FSD v15扩展与Cybercab推广带动股价上涨"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "low",
+          "note": "个股层面反弹，对大盘指数影响有限，当日大盘指数仍整体收跌。"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-14",
+      "headline": "Cloudflare(NET)与匿名美国AI公司签署7年超86亿美元CPU基础设施合同",
+      "sectors": ["科技", "AI", "云计算"],
+      "tickers": [],
+      "body": "Cloudflare向SEC提交的8-K文件披露，公司与一家未具名的美国AI公司达成为期7年、总额超过86亿美元的协议：其中约79亿美元为CPU计算基础设施合同，另有超过7.5亿美元通过「资金池」协议用于扩展该客户的云服务承诺。公告称预计五年内AI代理的在线数量将以1000:1的比例超过人类用户，以此论证CPU算力需求上升的逻辑。",
+      "why": "这笔合同把「AI基础设施资本开支」的叙事从GPU扩展到了CPU计算层，说明云厂商与AI公司之间的算力采购合同仍在持续签订，与同期关于AI资本开支是否过热的担忧形成对照。",
+      "impact": "云计算与AI基础设施板块",
+      "sources": [
+        {
+          "name": "Cloudflare 8-K（SEC EDGAR）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+          "angle": "公司原始披露，给出合同金额与期限的具体数字"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "low",
+          "note": "对云计算与AI基础设施板块情绪是正面信号，但单笔合同对大盘影响有限。"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-12",
+      "headline": "AI抛售行情阶段性喘息：资金从科技股轮动至价值与防御板块",
+      "sectors": ["宏观", "板块轮动"],
+      "tickers": [],
+      "body": "据Advisor Perspectives与Morningstar的评论文章，2026年以来资金已从科技与AI主导的成长股转向价值与防御型板块：能源板块年内至今表现约为板块最佳（Morningstar数据为约+19.9%），科技板块则是表现最差的板块之一（约-4.4%）。两篇文章对11月通胀同比数据的引用不一致（Advisor Perspectives写3.8%，与其他来源报道的11月CPI同比3.7%不符），正文未采用该数字。",
+      "why": "板块轮动的方向（防御、价值跑赢成长、AI）本身就是对「AI资本开支是否过热」这一担忧的市场定价，是判断后续风险偏好的背景指标。",
+      "impact": "板块轮动 · 风险偏好",
+      "sources": [
+        {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/commentaries/2026/12/12/ai-selloff-steady-economy-end-tina?topic=energy",
+          "angle": "把轮动解读为TINA（别无选择）逻辑终结，转向价值与防御"
+        },
+        {
+          "name": "Morningstar",
+          "url": "https://www.morningstar.com/stocks/energy-industrials-stocks-take-lead-market-rotation-continues",
+          "angle": "给出板块年内表现的具体数字（能源领先、科技垫底）"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "科技与成长股承压，能源与防御板块相对占优，指数层面涨跌互现。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "两篇文章对板块轮动方向的判断一致，但对通胀数字的引用不一致（3.8% vs 3.7%），已在正文标注未采用存疑数字。"
+      }
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-12",
+      "headline": "Coinbase(COIN)推进比特币等资产的抗量子钱包迁移",
+      "sectors": ["加密资产", "科技"],
+      "tickers": ["COIN"],
+      "body": "据Briefs与Stocktwits报道，Coinbase正把托管的比特币从可重复使用地址迁移到一次性地址，以降低公钥在链上暴露于未来量子计算破解的风险。比特币迁移12/4启动，下一轮排在12/16；BCH、DASH、DOGE、LTC、ZEC等资产的钱包升级从12/14起开始；比特币迁移的目标完成时间，Briefs报道为2027年1月19日前，Stocktwits标题则称全部资产的目标时点是2027年底，两者口径不一致，均未能打开原文核实。",
+      "why": "这是加密托管行业应对量子计算长期风险的具体技术动作，COIN作为最大的受监管加密托管方之一，其迁移进度具有行业参考意义。",
+      "impact": "加密资产托管安全",
+      "sources": [
+        {
+          "name": "Briefs",
+          "url": "https://www.briefs.co/news/coinbase-sets-jan-19-2027-deadline-to-harden-bitcoin-cold-st/",
+          "angle": "侧重比特币迁移时间表与2027年1月19日截止日"
+        },
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-sets-january-deadline-to-make-bitcoin-holdings-resistant-to-quantum-attacks-sets-year-end-2027-target-for-all-assets/cN5NeIgR9xH",
+          "angle": "标题给出全部资产2027年底的目标时点，与Briefs的表述不完全一致"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "加密资产",
+          "direction": "none",
+          "conviction": "low",
+          "note": "技术性安全升级，对币价短期无直接影响。"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "noise",
+      "published": "2026-12-15",
+      "headline": "戴夫巴斯特(PLAY)三季度营收微增0.4%，调整后每股亏损扩大，盘前仍涨约15%",
+      "sectors": ["消费", "财报"],
+      "tickers": [],
+      "body": "戴夫巴斯特娱乐公司向SEC提交的8-K显示，截至11月3日的财季营收4.494亿美元，同比增长0.4%；调整后净亏损5100万美元（每股摊薄亏损1.46美元），上年同期为每股亏损1.15美元；调整后EBITDA从5890万美元降至4610万美元。尽管业绩整体偏弱，据Benzinga报道，股价周二盘前仍上涨约15%。",
+      "why": "",
+      "impact": "消费板块个股",
+      "sources": [
+        {
+          "name": "Dave & Buster's 8-K（SEC EDGAR）",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001525769/000152576926000052/play-2026q3er8kxexx991.htm",
+          "angle": "公司原始财报披露"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64151246/why-dave-here-are-20-stocks-moving-premarket-2",
+          "angle": "报道盘前涨幅"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "noise",
+      "published": "2026-12-15",
+      "headline": "运动户外用品商Sportsman's Warehouse(SPWH)获现金收购，股价盘前翻倍",
+      "sectors": ["消费", "并购"],
+      "tickers": [],
+      "body": "据Benzinga等报道，Sportsman's Warehouse同意被Great American Outdoors Group以每股3.05美元现金收购，消息公布后公司股价周二盘前上涨约100%。",
+      "why": "",
+      "impact": "小市值消费零售个股",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64151246/why-dave-here-are-20-stocks-moving-premarket-2",
+          "angle": "盘前异动报道，列出收购价格"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "周三 12/16",
+      "time": "08:30 ET",
+      "event": "11月零售销售发布",
+      "weight": "mid",
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "TD Economics",
+          "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-11/upcoming.htm"
+        }
+      ]
+    },
+    {
+      "when": "本周内",
+      "time": "",
+      "event": "欧洲央行（ECB）、英国央行（BOE）、日本央行（BOJ）12月利率决议（具体日期未经各自官方日历核实）",
+      "weight": "low",
+      "sources": [
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+        }
+      ]
+    },
+    {
+      "when": "周四 12/17",
+      "time": "",
+      "event": "美光(MU)公布FY2027第一财季财报",
+      "weight": "mid",
+      "date": "2026-12-17",
+      "sources": [
+        {
+          "name": "Morningstar",
+          "url": "https://www.morningstar.com/news/marketwatch/20261209172/microns-stock-is-bouncing-back-from-a-bruising-selloff"
+        }
+      ]
+    },
+    {
+      "when": "周五 12/18",
+      "time": "10:00 ET",
+      "event": "12月密歇根大学消费者信心指数终值（初值55.7，为10个月来最高）",
+      "weight": "low",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "InvestingLive",
+          "url": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/"
+        }
+      ]
+    },
+    {
+      "when": "2027年3月19日",
+      "time": "",
+      "event": "本轮临时拨款到期，下一个政府资金悬崖",
+      "weight": "low",
+      "date": "2027-03-19",
+      "sources": [
+        {
+          "name": "NHPR/WAMC",
+          "url": "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+        }
+      ]
+    },
+    {
+      "when": "本月晚些/明年1月",
+      "time": "",
+      "event": "下一次FOMC议息会议（暂定2027年1月26-27日，27日公布决议）",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "MNI Markets",
+          "url": "https://www.mnimarkets.com/articles/mni-federal-reserve-sets-2027-fomc-meeting-schedule-1757093400287"
+        }
+      ]
+    }
+  ]
+}
