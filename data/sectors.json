@@ -1,663 +1,663 @@
 {
-  "asof": "10:31 ET",
-  "session": "intraday",
-  "fetched_at": "2026-12-15T15:31:19+00:00",
+  "asof": "2026-12-15",
+  "session": "close",
+  "fetched_at": "2026-12-16T04:36:33+00:00",
   "source": "Nasdaq screener",
   "note": "块的大小按市值，颜色按当日涨跌幅，行业按当日强弱从左到右排。行业涨跌是市值加权的：简单平均会让一堆微型股盖过苹果，得出「科技板块大跌」而指数其实在涨的结论。",
   "sectors": [
     {
       "name": "科技",
-      "change_pct": -1.52,
-      "market_cap": 40101046567797.0,
+      "change_pct": -0.67,
+      "market_cap": 39814718697573.0,
       "tiles": [
         {
           "ticker": "AAPL",
           "name": "Apple Inc.",
-          "change_pct": -1.78,
-          "market_cap": 4833839698660.0
+          "change_pct": -1.51,
+          "market_cap": 4761178788660.0
         },
         {
           "ticker": "GOOGL",
           "name": "Alphabet Inc. Class A",
-          "change_pct": -0.84,
-          "market_cap": 3277580400000.0
+          "change_pct": -1.57,
+          "market_cap": 3225945600000.0
         },
         {
           "ticker": "GOOG",
           "name": "Alphabet Inc. Class C Capital Stock",
-          "change_pct": -0.68,
-          "market_cap": 3233322000000.0
+          "change_pct": -1.57,
+          "market_cap": 3183162480000.0
         },
         {
           "ticker": "MSFT",
           "name": "Microsoft Corporation",
-          "change_pct": -2.67,
-          "market_cap": 3179724962072.0
+          "change_pct": -1.37,
+          "market_cap": 3136156221255.0
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA Corporation",
-          "change_pct": -3.12,
-          "market_cap": 2965200000000.0
+          "change_pct": -3.63,
+          "market_cap": 2859120000000.0
         },
         {
           "ticker": "SPCX",
           "name": "Space Exploration Technologies Corp. Class A",
-          "change_pct": 1.45,
-          "market_cap": 1994515016304.0
-        },
-        {
-          "ticker": "META",
-          "name": "Meta Platforms Inc. Class A",
-          "change_pct": -4.04,
-          "market_cap": 1684741922615.0
-        },
-        {
-          "ticker": "TSM",
-          "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
-          "change_pct": -2.38,
-          "market_cap": 1675759734482.0
-        },
-        {
-          "ticker": "AVGO",
-          "name": "Broadcom Inc.",
-          "change_pct": -0.77,
-          "market_cap": 1661748292305.0
+          "change_pct": 1.56,
+          "market_cap": 2026837947931.0
         },
         {
           "ticker": "ANT",
           "name": "Anthropic PBC Class A",
-          "change_pct": 1.2,
-          "market_cap": 1627337964176.0
+          "change_pct": 4.88,
+          "market_cap": 1708242174905.0
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms Inc. Class A",
+          "change_pct": -0.2,
+          "market_cap": 1681546621048.0
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "change_pct": 0.51,
+          "market_cap": 1670197617166.0
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+          "change_pct": -1.78,
+          "market_cap": 1646404116726.0
         },
         {
           "ticker": "SKHY",
           "name": "SK hynix Inc. American Depositary Shares",
-          "change_pct": -3.69,
-          "market_cap": 904522085500.0
+          "change_pct": -5.39,
+          "market_cap": 856052529750.0
         },
         {
           "ticker": "MU",
           "name": "Micron Technology Inc.",
-          "change_pct": -2.35,
-          "market_cap": 837067497493.0
+          "change_pct": 0.55,
+          "market_cap": 842482037513.0
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices Inc.",
-          "change_pct": -2.82,
-          "market_cap": 676498041788.0
+          "change_pct": 1.73,
+          "market_cap": 688282740865.0
         },
         {
-          "ticker": "GOOGM",
-          "name": "Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock",
-          "change_pct": -0.59,
-          "market_cap": 493481160000.0
+          "ticker": "ASML",
+          "name": "ASML Holding N.V. New York Registry Shares",
+          "change_pct": 0.03,
+          "market_cap": 490212728114.0
         }
       ]
     },
     {
       "name": "可选消费",
-      "change_pct": -0.86,
-      "market_cap": 13854956116350.0,
+      "change_pct": -1.76,
+      "market_cap": 13607139518047.0,
       "tiles": [
         {
           "ticker": "AMZN",
           "name": "Amazon.com Inc.",
-          "change_pct": 0.35,
-          "market_cap": 2738643538761.0
+          "change_pct": -0.95,
+          "market_cap": 2712583875443.0
         },
         {
           "ticker": "WMT",
           "name": "Walmart Inc.",
-          "change_pct": -1.26,
-          "market_cap": 970883594194.0
+          "change_pct": -1.83,
+          "market_cap": 952987852224.0
         },
         {
           "ticker": "V",
           "name": "Visa Inc.",
-          "change_pct": -0.14,
-          "market_cap": 773113557646.0
+          "change_pct": -2.72,
+          "market_cap": 751936933616.0
         },
         {
           "ticker": "MA",
           "name": "Mastercard Incorporated",
-          "change_pct": -0.73,
-          "market_cap": 571900983558.0
+          "change_pct": -2.51,
+          "market_cap": 557687745258.0
         },
         {
           "ticker": "COST",
           "name": "Costco Wholesale Corporation",
-          "change_pct": -1.18,
-          "market_cap": 460037771903.0
+          "change_pct": -2.39,
+          "market_cap": 449022357939.0
         },
         {
           "ticker": "PG",
           "name": "Procter & Gamble Company (The)",
-          "change_pct": -0.21,
-          "market_cap": 400281148796.0
+          "change_pct": -0.49,
+          "market_cap": 398380566619.0
         },
         {
           "ticker": "HD",
           "name": "Home Depot Inc. (The)",
-          "change_pct": -1.86,
-          "market_cap": 338860644559.0
+          "change_pct": -2.74,
+          "market_cap": 329620532752.0
         },
         {
           "ticker": "NFLX",
           "name": "Netflix Inc.",
-          "change_pct": -4.06,
-          "market_cap": 243833632120.0
+          "change_pct": -1.45,
+          "market_cap": 240425381621.0
         },
         {
           "ticker": "DIS",
           "name": "Walt Disney Company (The)",
-          "change_pct": 0.37,
-          "market_cap": 225784441813.0
+          "change_pct": -1.89,
+          "market_cap": 221548528236.0
         },
         {
           "ticker": "BABA",
           "name": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
-          "change_pct": -2.14,
-          "market_cap": 206759181636.0
+          "change_pct": -2.89,
+          "market_cap": 200775641172.0
         },
         {
           "ticker": "MCD",
           "name": "McDonald's Corporation",
-          "change_pct": 1.32,
-          "market_cap": 202927229595.0
+          "change_pct": -1.66,
+          "market_cap": 199553578519.0
         },
         {
           "ticker": "ACN",
           "name": "Accenture plc Class A Ordinary Shares (Ireland)",
-          "change_pct": -2.08,
-          "market_cap": 156955112513.0
+          "change_pct": -2.65,
+          "market_cap": 152795583992.0
         },
         {
           "ticker": "TJX",
           "name": "TJX Companies Inc. (The)",
-          "change_pct": 2.42,
-          "market_cap": 151440352146.0
+          "change_pct": -1.51,
+          "market_cap": 149137180834.0
         },
         {
           "ticker": "UL",
           "name": "Unilever PLC American Depositary Shares (each representing One Ordinary Share)",
-          "change_pct": 0.55,
-          "market_cap": 142056345063.0
+          "change_pct": -1.02,
+          "market_cap": 140612945743.0
         }
       ]
     },
     {
       "name": "金融",
-      "change_pct": -1.4,
-      "market_cap": 10581308405486.0,
+      "change_pct": -1.43,
+      "market_cap": 10430663473972.0,
       "tiles": [
         {
           "ticker": "JPM",
           "name": "JP Morgan Chase & Co.",
-          "change_pct": -2.91,
-          "market_cap": 780988200502.0
+          "change_pct": -1.22,
+          "market_cap": 771428006269.0
         },
         {
           "ticker": "BAC",
           "name": "Bank of America Corporation",
-          "change_pct": -2.37,
-          "market_cap": 305368749561.0
+          "change_pct": -0.12,
+          "market_cap": 305023739110.0
         },
         {
           "ticker": "HSBC",
           "name": "HSBC Holdings plc.",
-          "change_pct": -1.17,
-          "market_cap": 266186722818.0
+          "change_pct": -2.73,
+          "market_cap": 258856545426.0
         },
         {
           "ticker": "MS",
           "name": "Morgan Stanley",
-          "change_pct": -1.08,
-          "market_cap": 251026000000.0
+          "change_pct": -1.33,
+          "market_cap": 247723850000.0
         },
         {
           "ticker": "RY",
           "name": "Royal Bank Of Canada",
-          "change_pct": -2.23,
-          "market_cap": 246629246543.0
+          "change_pct": -0.34,
+          "market_cap": 245750133620.0
         },
         {
           "ticker": "GS",
           "name": "Goldman Sachs Group Inc. (The)",
-          "change_pct": -1.79,
-          "market_cap": 224508826370.0
+          "change_pct": -0.56,
+          "market_cap": 223245482896.0
         },
         {
           "ticker": "WFC",
           "name": "Wells Fargo & Company",
-          "change_pct": -2.22,
-          "market_cap": 221937600597.0
+          "change_pct": -0.96,
+          "market_cap": 219825498714.0
         },
         {
           "ticker": "MUFG",
           "name": "Mitsubishi UFJ Financial Group Inc.",
-          "change_pct": -2.18,
-          "market_cap": 209841822963.0
+          "change_pct": -2.74,
+          "market_cap": 204033247912.0
         },
         {
           "ticker": "AXP",
           "name": "American Express Company",
-          "change_pct": -0.13,
-          "market_cap": 201246071642.0
+          "change_pct": -3.5,
+          "market_cap": 194191797358.0
         },
         {
           "ticker": "C",
           "name": "Citigroup Inc.",
-          "change_pct": -1.29,
-          "market_cap": 175931208000.0
+          "change_pct": -1.89,
+          "market_cap": 172653912000.0
         },
         {
           "ticker": "TD",
           "name": "Toronto Dominion Bank (The)",
-          "change_pct": -2.21,
-          "market_cap": 172382962862.0
+          "change_pct": 0.09,
+          "market_cap": 172561564406.0
         },
         {
           "ticker": "BLK",
           "name": "BlackRock Inc.",
-          "change_pct": -1.39,
-          "market_cap": 165541907312.0
+          "change_pct": -1.03,
+          "market_cap": 163878767068.0
         },
         {
           "ticker": "SAN",
           "name": "Banco Santander S.A. Sponsored ADR (Spain)",
-          "change_pct": -1.27,
-          "market_cap": 157919069026.0
+          "change_pct": -1.51,
+          "market_cap": 155675489218.0
         },
         {
           "ticker": "SCHW",
           "name": "Charles Schwab Corporation (The)",
-          "change_pct": 0.77,
-          "market_cap": 157161631579.0
+          "change_pct": -2.1,
+          "market_cap": 153830436708.0
         }
       ]
     },
     {
       "name": "医疗保健",
-      "change_pct": -0.47,
-      "market_cap": 9578990166050.0,
+      "change_pct": -1.12,
+      "market_cap": 9465611705870.0,
       "tiles": [
         {
           "ticker": "LLY",
           "name": "Eli Lilly and Company",
-          "change_pct": -0.89,
-          "market_cap": 1281840364340.0
+          "change_pct": -1.18,
+          "market_cap": 1267414039290.0
         },
         {
           "ticker": "JNJ",
           "name": "Johnson & Johnson",
-          "change_pct": 0.41,
-          "market_cap": 624817379540.0
+          "change_pct": -1.48,
+          "market_cap": 615573308119.0
         },
         {
           "ticker": "ABBV",
           "name": "AbbVie Inc.",
-          "change_pct": -1.46,
-          "market_cap": 506510452484.0
+          "change_pct": -2.11,
+          "market_cap": 495869402322.0
         },
         {
           "ticker": "MRK",
           "name": "Merck & Company Inc. Common Stock (new)",
-          "change_pct": -0.11,
-          "market_cap": 342718455546.0
+          "change_pct": -1.55,
+          "market_cap": 335187129969.0
         },
         {
           "ticker": "UNH",
           "name": "UnitedHealth Group Incorporated Common Stock (DE)",
-          "change_pct": -0.54,
-          "market_cap": 304522244574.0
+          "change_pct": -0.61,
+          "market_cap": 302618196526.0
         },
         {
           "ticker": "NVS",
           "name": "Novartis AG",
-          "change_pct": -1.46,
-          "market_cap": 285249594494.0
+          "change_pct": -0.05,
+          "market_cap": 285173268427.0
         },
         {
           "ticker": "PM",
           "name": "Philip Morris International Inc",
-          "change_pct": 1.44,
-          "market_cap": 283737670703.0
+          "change_pct": -0.79,
+          "market_cap": 281415273816.0
         },
         {
           "ticker": "AZN",
           "name": "AstraZeneca PLC",
-          "change_pct": -2.28,
-          "market_cap": 279944009300.0
+          "change_pct": -1.66,
+          "market_cap": 275329590220.0
         },
         {
           "ticker": "AMGN",
           "name": "Amgen Inc.",
-          "change_pct": 0.55,
-          "market_cap": 256884275716.0
+          "change_pct": -2.28,
+          "market_cap": 250977522245.0
         },
         {
           "ticker": "GILD",
           "name": "Gilead Sciences Inc.",
-          "change_pct": -3.96,
-          "market_cap": 198006416000.0
+          "change_pct": -2.78,
+          "market_cap": 191495878615.0
         },
         {
           "ticker": "ABT",
           "name": "Abbott Laboratories",
-          "change_pct": -0.4,
-          "market_cap": 179567705192.0
+          "change_pct": -0.22,
+          "market_cap": 179152039207.0
         },
         {
           "ticker": "NVO",
           "name": "Novo Nordisk A/S",
-          "change_pct": -2.87,
-          "market_cap": 174925395193.0
+          "change_pct": 0.95,
+          "market_cap": 176608008790.0
         },
         {
           "ticker": "PFE",
           "name": "Pfizer Inc.",
-          "change_pct": 0.43,
-          "market_cap": 159253913300.0
+          "change_pct": -4.86,
+          "market_cap": 151616109298.0
         },
         {
           "ticker": "ISRG",
           "name": "Intuitive Surgical Inc.",
-          "change_pct": 1.91,
-          "market_cap": 142245249681.0
+          "change_pct": -2.12,
+          "market_cap": 139225982898.0
         }
       ]
     },
     {
       "name": "工业",
-      "change_pct": 0.02,
-      "market_cap": 8634875750884.0,
+      "change_pct": -0.97,
+      "market_cap": 8549293213000.0,
       "tiles": [
         {
           "ticker": "TSLA",
           "name": "Tesla Inc.",
-          "change_pct": 3.8,
-          "market_cap": 1432598062369.0
-        },
-        {
-          "ticker": "RTX",
-          "name": "RTX Corporation",
-          "change_pct": -0.44,
-          "market_cap": 276803992409.0
+          "change_pct": 1.01,
+          "market_cap": 1447658070143.0
         },
         {
           "ticker": "TM",
           "name": "Toyota Motor Corporation",
-          "change_pct": 0.29,
-          "market_cap": 273764707098.0
+          "change_pct": -0.47,
+          "market_cap": 272448279969.0
+        },
+        {
+          "ticker": "RTX",
+          "name": "RTX Corporation",
+          "change_pct": -2.69,
+          "market_cap": 269361827786.0
         },
         {
           "ticker": "TMO",
           "name": "Thermo Fisher Scientific Inc",
-          "change_pct": 0.15,
-          "market_cap": 249120049008.0
+          "change_pct": -1.35,
+          "market_cap": 245602000842.0
         },
         {
           "ticker": "CAT",
           "name": "Caterpillar Inc.",
-          "change_pct": 0.44,
-          "market_cap": 243591106645.0
+          "change_pct": -0.63,
+          "market_cap": 242007830803.0
         },
         {
           "ticker": "UNP",
           "name": "Union Pacific Corporation",
-          "change_pct": -0.81,
-          "market_cap": 168927565756.0
+          "change_pct": -1.64,
+          "market_cap": 166113790037.0
         },
         {
           "ticker": "DE",
           "name": "Deere & Company",
-          "change_pct": -0.46,
-          "market_cap": 168879876806.0
+          "change_pct": -2.24,
+          "market_cap": 165040410939.0
         },
         {
           "ticker": "DHR",
           "name": "Danaher Corporation",
-          "change_pct": 0.61,
-          "market_cap": 157400949240.0
+          "change_pct": -0.76,
+          "market_cap": 156106452540.0
         },
         {
           "ticker": "LMT",
           "name": "Lockheed Martin Corporation",
-          "change_pct": -0.01,
-          "market_cap": 140972891606.0
+          "change_pct": -3.65,
+          "market_cap": 135839968506.0
         },
         {
           "ticker": "BA",
           "name": "Boeing Company (The)",
-          "change_pct": -5.44,
-          "market_cap": 119794657430.0
+          "change_pct": -0.67,
+          "market_cap": 118994282990.0
         },
         {
           "ticker": "PH",
           "name": "Parker-Hannifin Corporation",
-          "change_pct": -0.25,
-          "market_cap": 117679833934.0
+          "change_pct": -2.43,
+          "market_cap": 114851482822.0
         },
         {
           "ticker": "GD",
           "name": "General Dynamics Corporation",
-          "change_pct": 0.16,
-          "market_cap": 100747505426.0
+          "change_pct": -2.46,
+          "market_cap": 98280362963.0
         },
         {
           "ticker": "HWM",
           "name": "Howmet Aerospace Inc.",
-          "change_pct": 1.45,
-          "market_cap": 94512962810.0
+          "change_pct": -1.04,
+          "market_cap": 93505887619.0
         },
         {
-          "ticker": "UPS",
-          "name": "United Parcel Service Inc.",
-          "change_pct": -0.95,
-          "market_cap": 92461059105.0
+          "ticker": "RACE",
+          "name": "Ferrari N.V.",
+          "change_pct": 0.3,
+          "market_cap": 92012724668.0
         }
       ]
     },
     {
       "name": "能源",
-      "change_pct": -0.99,
-      "market_cap": 3776787852974.0,
+      "change_pct": -2.27,
+      "market_cap": 3688494504195.0,
       "tiles": [
         {
           "ticker": "XOM",
           "name": "ExxonMobil Holdings Corporation",
-          "change_pct": -0.87,
-          "market_cap": 616819225757.0
+          "change_pct": -3.02,
+          "market_cap": 598258763637.0
         },
         {
           "ticker": "CVX",
           "name": "Chevron Corporation",
-          "change_pct": -0.81,
-          "market_cap": 386922740214.0
+          "change_pct": -2.75,
+          "market_cap": 376309463110.0
         },
         {
           "ticker": "SHEL",
           "name": "Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares)",
-          "change_pct": -0.31,
-          "market_cap": 260634500000.0
+          "change_pct": -2.61,
+          "market_cap": 253882750000.0
         },
         {
           "ticker": "BHP",
           "name": "BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares)",
-          "change_pct": -4.36,
-          "market_cap": 179738558650.0
+          "change_pct": 0.11,
+          "market_cap": 179954636402.0
         },
         {
           "ticker": "TTE",
           "name": "TotalEnergies SE",
-          "change_pct": -0.54,
-          "market_cap": 177603550846.0
+          "change_pct": -2.58,
+          "market_cap": 172847092113.0
         },
         {
           "ticker": "COP",
           "name": "ConocoPhillips",
-          "change_pct": -2.43,
-          "market_cap": 148093377565.0
+          "change_pct": -1.77,
+          "market_cap": 145486328764.0
         },
         {
           "ticker": "BP",
           "name": "BP p.l.c.",
-          "change_pct": 0.36,
-          "market_cap": 109769821714.0
+          "change_pct": -3.79,
+          "market_cap": 105633491680.0
         },
         {
           "ticker": "ENB",
           "name": "Enbridge Inc",
-          "change_pct": -0.45,
-          "market_cap": 103621007211.0
+          "change_pct": -1.41,
+          "market_cap": 102138796633.0
         },
         {
           "ticker": "PBR",
           "name": "Petroleo Brasileiro S.A. Petrobras ADS",
-          "change_pct": -0.9,
-          "market_cap": 99372129595.0
+          "change_pct": -1.69,
+          "market_cap": 97696594336.0
         },
         {
           "ticker": "MPC",
           "name": "Marathon Petroleum Corporation",
-          "change_pct": -1.01,
-          "market_cap": 93716837953.0
+          "change_pct": -2.54,
+          "market_cap": 91337090826.0
         },
         {
           "ticker": "VLO",
           "name": "Valero Energy Corporation",
-          "change_pct": -0.43,
-          "market_cap": 92316314088.0
+          "change_pct": -1.17,
+          "market_cap": 91252370102.0
         },
         {
           "ticker": "PSX",
           "name": "Phillips 66",
-          "change_pct": -0.9,
-          "market_cap": 91390053693.0
+          "change_pct": -1.88,
+          "market_cap": 89689338195.0
         },
         {
           "ticker": "EQNR",
           "name": "Equinor ASA",
-          "change_pct": -0.75,
-          "market_cap": 91047369557.0
+          "change_pct": -2.03,
+          "market_cap": 89209670350.0
         },
         {
           "ticker": "CNQ",
           "name": "Canadian Natural Resources Limited",
-          "change_pct": -0.29,
-          "market_cap": 90268974120.0
+          "change_pct": -2.84,
+          "market_cap": 86842721420.0
         }
       ]
     },
     {
       "name": "公用事业",
-      "change_pct": 0.69,
-      "market_cap": 3035777869651.0,
+      "change_pct": -0.92,
+      "market_cap": 3006537275558.0,
       "tiles": [
         {
           "ticker": "WMB",
           "name": "Williams Companies Inc. (The)",
-          "change_pct": 1.41,
-          "market_cap": 176779509444.0
+          "change_pct": -2.1,
+          "market_cap": 173058771260.0
         },
         {
           "ticker": "NEE",
           "name": "NextEra Energy Inc.",
-          "change_pct": 0.3,
-          "market_cap": 168371729614.0
+          "change_pct": -1.34,
+          "market_cap": 166106639081.0
         },
         {
           "ticker": "SO",
           "name": "Southern Company (The)",
-          "change_pct": -0.09,
-          "market_cap": 107566076469.0
+          "change_pct": -0.96,
+          "market_cap": 106541526764.0
         },
         {
           "ticker": "DUK",
           "name": "Duke Energy Corporation (Holding Company)",
-          "change_pct": -0.17,
-          "market_cap": 98734539620.0
+          "change_pct": -0.99,
+          "market_cap": 97775420444.0
         },
         {
           "ticker": "WM",
           "name": "Waste Management Inc.",
-          "change_pct": -0.58,
-          "market_cap": 95084449289.0
+          "change_pct": -1.13,
+          "market_cap": 93992941444.0
         },
         {
           "ticker": "CEG",
           "name": "Constellation Energy Corporation",
-          "change_pct": 4.33,
-          "market_cap": 82881156563.0
+          "change_pct": 2.8,
+          "market_cap": 85198256604.0
         },
         {
           "ticker": "NGG",
           "name": "National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares",
-          "change_pct": -0.56,
-          "market_cap": 80461614915.0
+          "change_pct": -0.47,
+          "market_cap": 80059457649.0
         },
         {
           "ticker": "EPD",
           "name": "Enterprise Products Partners L.P.",
-          "change_pct": 0.51,
-          "market_cap": 78079878884.0
+          "change_pct": -2.28,
+          "market_cap": 76289896852.0
         },
         {
           "ticker": "RSG",
           "name": "Republic Services Inc.",
-          "change_pct": -0.53,
-          "market_cap": 74488964753.0
+          "change_pct": -1.5,
+          "market_cap": 73351135649.0
         },
         {
           "ticker": "KMI",
           "name": "Kinder Morgan Inc.",
-          "change_pct": 0.02,
-          "market_cap": 69137142132.0
+          "change_pct": -0.63,
+          "market_cap": 68691599086.0
         },
         {
           "ticker": "AEP",
           "name": "American Electric Power Company Inc.",
-          "change_pct": 1.33,
-          "market_cap": 66856942797.0
+          "change_pct": -1.46,
+          "market_cap": 65898576457.0
         },
         {
           "ticker": "TRP",
           "name": "TC Energy Corporation",
-          "change_pct": 0.47,
-          "market_cap": 64450000000.0
-        },
-        {
-          "ticker": "LNG",
-          "name": "Cheniere Energy Inc.",
-          "change_pct": 1.52,
-          "market_cap": 64103692683.0
+          "change_pct": -1.16,
+          "market_cap": 63715000000.0
         },
         {
           "ticker": "TRGP",
           "name": "Targa Resources Inc.",
-          "change_pct": 1.45,
-          "market_cap": 63299869865.0
+          "change_pct": -1.45,
+          "market_cap": 62368705458.0
+        },
+        {
+          "ticker": "LNG",
+          "name": "Cheniere Energy Inc.",
+          "change_pct": -3.15,
+          "market_cap": 62100452287.0
         }
       ]
     },
     {
       "name": "电信",
-      "change_pct": 0.45,
-      "market_cap": 2134486412880.0,
+      "change_pct": -0.57,
+      "market_cap": 2122033800255.0,
       "tiles": [
         {
           "ticker": "CSCO",
           "name": "Cisco Systems Inc. Common Stock (DE)",
-          "change_pct": 1.22,
-          "market_cap": 469210470619.0
+          "change_pct": -0.48,
+          "market_cap": 466923850672.0
         },
         {
           "ticker": "ANET",
           "name": "Arista Networks Inc.",
-          "change_pct": -0.21,
-          "market_cap": 238997819712.0
+          "change_pct": 0.65,
+          "market_cap": 240614974701.0
         },
         {
           "ticker": "CCZ",
@@ -668,341 +668,341 @@
         {
           "ticker": "VZ",
           "name": "Verizon Communications Inc.",
-          "change_pct": 1.22,
-          "market_cap": 201075188271.0
+          "change_pct": -1.49,
+          "market_cap": 198173969436.0
         },
         {
           "ticker": "TMUS",
           "name": "T-Mobile US Inc.",
-          "change_pct": -0.38,
-          "market_cap": 167015506270.0
+          "change_pct": -1.2,
+          "market_cap": 165034666562.0
         },
         {
           "ticker": "T",
           "name": "AT&T Inc.",
-          "change_pct": 0.11,
-          "market_cap": 151941158281.0
+          "change_pct": -1.09,
+          "market_cap": 150257039923.0
         },
         {
           "ticker": "TBB",
           "name": "AT&T Inc. 5.350% Global Notes due 2066",
-          "change_pct": 0.03,
-          "market_cap": 127169605762.0
+          "change_pct": -1.24,
+          "market_cap": 125489265174.0
         },
         {
           "ticker": "CMCSA",
           "name": "Comcast Corporation Class A",
-          "change_pct": -0.98,
-          "market_cap": 92755836477.0
+          "change_pct": -1.23,
+          "market_cap": 91580453380.0
         },
         {
           "ticker": "AMX",
           "name": "America Movil S.A.B. de C.V. American Depositary Shares (each representing the right to receive twenty (20) Series B Shares",
-          "change_pct": 1.06,
-          "market_cap": 74491312500.0
+          "change_pct": -2.73,
+          "market_cap": 72459731250.0
         },
         {
           "ticker": "LITE",
           "name": "Lumentum Holdings Inc.",
-          "change_pct": -0.01,
-          "market_cap": 52125290000.0
+          "change_pct": 1.77,
+          "market_cap": 53079363300.0
         },
         {
           "ticker": "CHT",
           "name": "Chunghwa Telecom Co. Ltd.",
-          "change_pct": 0.13,
-          "market_cap": 40016787977.0
+          "change_pct": 0.95,
+          "market_cap": 40400781580.0
         },
         {
           "ticker": "VOD",
           "name": "Vodafone Group Plc American Depositary Shares",
-          "change_pct": 3.31,
-          "market_cap": 35403760000.0
+          "change_pct": 0.59,
+          "market_cap": 35612290000.0
         },
         {
           "ticker": "FFIV",
           "name": "F5 Inc.",
-          "change_pct": -1.17,
-          "market_cap": 22448761565.0
+          "change_pct": 4.21,
+          "market_cap": 23390484494.0
         },
         {
           "ticker": "CHTR",
           "name": "Charter Communications Inc. Class A Common Stock New",
-          "change_pct": -0.65,
-          "market_cap": 19984851703.0
+          "change_pct": -0.62,
+          "market_cap": 19854373890.0
         }
       ]
     },
     {
       "name": "必需消费",
-      "change_pct": 0.08,
-      "market_cap": 2094911614030.0,
+      "change_pct": -0.42,
+      "market_cap": 2085703239000.0,
       "tiles": [
         {
           "ticker": "KO",
           "name": "Coca-Cola Company (The)",
-          "change_pct": -0.81,
-          "market_cap": 401883716136.0
+          "change_pct": -0.07,
+          "market_cap": 401625601996.0
         },
         {
           "ticker": "PEP",
           "name": "PepsiCo Inc.",
-          "change_pct": 3.61,
-          "market_cap": 191343499570.0
+          "change_pct": -1.05,
+          "market_cap": 189330953576.0
         },
         {
           "ticker": "KOF",
           "name": "Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares)",
-          "change_pct": -0.78,
-          "market_cap": 186242981735.0
-        },
-        {
-          "ticker": "SONY",
-          "name": "Sony Group Corporation American Depositary Shares",
-          "change_pct": 0.96,
-          "market_cap": 151145307222.0
+          "change_pct": 1.34,
+          "market_cap": 188713560476.0
         },
         {
           "ticker": "BUD",
           "name": "Anheuser-Busch Inbev SA Sponsored ADR (Belgium)",
-          "change_pct": 0.0,
-          "market_cap": 150611801334.0
+          "change_pct": 0.67,
+          "market_cap": 151637310522.0
+        },
+        {
+          "ticker": "SONY",
+          "name": "Sony Group Corporation American Depositary Shares",
+          "change_pct": -1.83,
+          "market_cap": 148403642784.0
         },
         {
           "ticker": "CVS",
           "name": "CVS Health Corporation",
-          "change_pct": -0.57,
-          "market_cap": 101980490155.0
+          "change_pct": -2.28,
+          "market_cap": 99645449761.0
         },
         {
           "ticker": "MNST",
           "name": "Monster Beverage Corporation",
-          "change_pct": 0.37,
-          "market_cap": 83977261454.0
+          "change_pct": 1.06,
+          "market_cap": 84926654736.0
         },
         {
           "ticker": "MDLZ",
           "name": "Mondelez International Inc. Class A",
-          "change_pct": -2.5,
-          "market_cap": 79716171918.0
+          "change_pct": 0.52,
+          "market_cap": 80140227774.0
         },
         {
           "ticker": "DEO",
           "name": "Diageo plc",
-          "change_pct": 0.08,
-          "market_cap": 61843696878.0
+          "change_pct": -1.22,
+          "market_cap": 61083572776.0
         },
         {
           "ticker": "CCEP",
           "name": "Coca-Cola Europacific Partners plc",
-          "change_pct": -0.55,
-          "market_cap": 51145181302.0
+          "change_pct": 0.53,
+          "market_cap": 51417020242.0
         },
         {
           "ticker": "KDP",
           "name": "Keurig Dr Pepper Inc.",
-          "change_pct": 0.09,
-          "market_cap": 47068467110.0
+          "change_pct": -2.09,
+          "market_cap": 46083412749.0
         },
         {
           "ticker": "VYLR",
           "name": "Vylor Inc.",
-          "change_pct": 1.55,
-          "market_cap": 45423317252.0
+          "change_pct": -0.62,
+          "market_cap": 45146386495.0
         },
         {
           "ticker": "ABEV",
           "name": "Ambev S.A. American Depositary Shares (Each representing 1 Common Share)",
-          "change_pct": 0.76,
-          "market_cap": 41768342703.0
+          "change_pct": -0.38,
+          "market_cap": 41610726316.0
         },
         {
           "ticker": "FMX",
           "name": "Fomento Economico Mexicano S.A.B. de C.V.",
-          "change_pct": -0.64,
-          "market_cap": 40537687877.0
+          "change_pct": 1.92,
+          "market_cap": 41311034810.0
         }
       ]
     },
     {
       "name": "房地产",
-      "change_pct": -0.03,
-      "market_cap": 2036575351035.0,
+      "change_pct": -0.25,
+      "market_cap": 2027725076237.0,
       "tiles": [
         {
           "ticker": "WELL",
           "name": "Welltower Inc.",
-          "change_pct": 1.01,
-          "market_cap": 186241535920.0
+          "change_pct": -0.96,
+          "market_cap": 184422183460.0
         },
         {
           "ticker": "PLD",
           "name": "Prologis Inc.",
-          "change_pct": 1.48,
-          "market_cap": 120838717690.0
+          "change_pct": 0.08,
+          "market_cap": 120933768990.0
         },
         {
           "ticker": "EQIX",
           "name": "Equinix Inc. Common Stock REIT",
-          "change_pct": -0.72,
-          "market_cap": 96880856710.0
+          "change_pct": 4.27,
+          "market_cap": 100985902257.0
         },
         {
           "ticker": "AMT",
           "name": "American Tower Corporation (REIT)",
-          "change_pct": 0.18,
-          "market_cap": 87901744215.0
+          "change_pct": 1.08,
+          "market_cap": 88833908960.0
         },
         {
           "ticker": "BAM",
           "name": "Brookfield Asset Management Inc Class A Limited Voting Shares",
-          "change_pct": -3.3,
-          "market_cap": 79126928266.0
+          "change_pct": -0.73,
+          "market_cap": 78551692115.0
         },
         {
           "ticker": "SPG",
           "name": "Simon Property Group Inc.",
-          "change_pct": -0.79,
-          "market_cap": 72871818282.0
+          "change_pct": -2.58,
+          "market_cap": 70982142845.0
         },
         {
           "ticker": "BN",
           "name": "Brookfield Corporation Ltd. Class A Limited Voting Shares",
-          "change_pct": -3.36,
-          "market_cap": 70771939084.0
+          "change_pct": 0.22,
+          "market_cap": 70912708729.0
         },
         {
           "ticker": "DLR",
           "name": "Digital Realty Trust Inc.",
-          "change_pct": -1.08,
-          "market_cap": 60870731844.0
+          "change_pct": 3.27,
+          "market_cap": 62377225235.0
         },
         {
           "ticker": "PSA",
           "name": "Public Storage",
-          "change_pct": -1.76,
-          "market_cap": 60675541628.0
+          "change_pct": -1.17,
+          "market_cap": 59397532437.0
         },
         {
           "ticker": "O",
           "name": "Realty Income Corporation",
-          "change_pct": 0.63,
-          "market_cap": 56260985360.0
+          "change_pct": -1.1,
+          "market_cap": 55623817338.0
         },
         {
           "ticker": "VMRK",
           "name": "Vivmark Residential Common Shares of Beneficial Interest",
-          "change_pct": 0.26,
-          "market_cap": 51404009468.0
+          "change_pct": -0.03,
+          "market_cap": 51384639504.0
         },
         {
           "ticker": "VTR",
           "name": "Ventas Inc.",
-          "change_pct": 1.06,
-          "market_cap": 47398136600.0
+          "change_pct": -2.01,
+          "market_cap": 46435684200.0
         },
         {
           "ticker": "CCI",
           "name": "Crown Castle Inc.",
-          "change_pct": 0.0,
-          "market_cap": 36425444590.0
+          "change_pct": 1.55,
+          "market_cap": 36544579323.0
         },
         {
-          "ticker": "EXR",
-          "name": "Extra Space Storage Inc",
-          "change_pct": -1.3,
-          "market_cap": 32473674906.0
+          "ticker": "AGNCN",
+          "name": "AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock",
+          "change_pct": 0.28,
+          "market_cap": 31972521614.0
         }
       ]
     },
     {
       "name": "基础材料",
-      "change_pct": -3.09,
-      "market_cap": 1350034536598.0,
+      "change_pct": -0.91,
+      "market_cap": 1337304266528.0,
       "tiles": [
         {
           "ticker": "LIN",
           "name": "Linde plc",
-          "change_pct": -0.74,
-          "market_cap": 229922929037.0
+          "change_pct": -2.56,
+          "market_cap": 223973203261.0
         },
         {
           "ticker": "SCCO",
           "name": "Southern Copper Corporation",
-          "change_pct": -5.22,
-          "market_cap": 115033326560.0
+          "change_pct": -2.38,
+          "market_cap": 112335649825.0
         },
         {
           "ticker": "NEM",
           "name": "Newmont Corporation",
-          "change_pct": -4.37,
-          "market_cap": 107483751125.0
+          "change_pct": -0.36,
+          "market_cap": 107120033510.0
         },
         {
           "ticker": "RIO",
           "name": "Rio Tinto Plc",
-          "change_pct": -4.36,
-          "market_cap": 94969077336.0
+          "change_pct": -0.86,
+          "market_cap": 94152652257.0
         },
         {
           "ticker": "AEM",
           "name": "Agnico Eagle Mines Limited",
-          "change_pct": -4.23,
-          "market_cap": 84148211762.0
+          "change_pct": 0.32,
+          "market_cap": 84431317792.0
         },
         {
           "ticker": "FCX",
           "name": "Freeport-McMoRan Inc.",
-          "change_pct": -4.48,
-          "market_cap": 69960306338.0
+          "change_pct": -2.06,
+          "market_cap": 68554069024.0
         },
         {
           "ticker": "APD",
           "name": "Air Products and Chemicals Inc.",
-          "change_pct": -0.78,
-          "market_cap": 65030929296.0
+          "change_pct": -2.92,
+          "market_cap": 63120219847.0
         },
         {
           "ticker": "WPM",
           "name": "Wheaton Precious Metals Corp Common Shares (Canada)",
-          "change_pct": -2.94,
-          "market_cap": 58831097673.0
+          "change_pct": 1.98,
+          "market_cap": 60002905223.0
         },
         {
           "ticker": "B",
           "name": "Barrick Mining Corporation",
-          "change_pct": -4.47,
-          "market_cap": 54844205836.0
+          "change_pct": 0.56,
+          "market_cap": 55178075537.0
         },
         {
           "ticker": "FNV",
           "name": "Franco-Nevada Corporation",
-          "change_pct": -1.58,
-          "market_cap": 47569096346.0
+          "change_pct": 1.87,
+          "market_cap": 48468082432.0
         },
         {
           "ticker": "VALE",
           "name": "VALE S.A.  American Depositary Shares Each Representing one common share",
-          "change_pct": -5.11,
-          "market_cap": 40837904786.0
+          "change_pct": -0.73,
+          "market_cap": 40560386354.0
         },
         {
           "ticker": "AU",
           "name": "AngloGold Ashanti PLC",
-          "change_pct": -4.75,
-          "market_cap": 37743030729.0
+          "change_pct": 0.4,
+          "market_cap": 37897290352.0
         },
         {
           "ticker": "GFI",
           "name": "Gold Fields Limited American Depositary Shares",
-          "change_pct": -5.11,
-          "market_cap": 32426728469.0
+          "change_pct": 0.39,
+          "market_cap": 32569932348.0
         },
         {
           "ticker": "CCJ",
           "name": "Cameco Corporation",
-          "change_pct": 0.06,
-          "market_cap": 27686831411.0
+          "change_pct": 0.37,
+          "market_cap": 27789181661.0
         }
       ]
     }
