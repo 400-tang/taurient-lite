@@ -1,0 +1,681 @@
+{
+  "date": "2026-12-18",
+  "weekday": "Friday",
+  "edition": "Daily edition",
+  "generated_at": "2026-12-18 06:30 PT",
+  "scanned": 68,
+  "kept": 15,
+  "thesis": "英伟达两天内从52周新低反弹至12月17日单日暴涨11.75%，带动纳指创年内次高单日涨幅，驱动力是商务部长Lutnick的参议院听证与Anthropic传出的170亿美元芯片融资两条消息叠加；同时中方通报特朗普已向习近平表态愿放宽对华芯片出口，与国会参议员沃伦本周施压收紧出口形成正面对撞。AI 交易的方向这周被打了一个大来回，联储12月再度加息后的紧缩预期仍未解除。",
+  "tape": {
+    "asof": "收盘 · 周四 12/17",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,197",
+        "change": "+3.19%",
+        "dir": "up"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,420",
+        "change": "+4.14%",
+        "dir": "up"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "48,973.79",
+        "change": "+1,057.37 点 (+2.21%)",
+        "dir": "up"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "4.88%",
+        "change": "12/11 数据，12月9日加息后",
+        "dir": "up"
+      },
+      {
+        "name": "Brent crude",
+        "value": "$83.17",
+        "change": "12/15 结算，较前一日 -1.9%，自8月以来最低",
+        "dir": "down"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-17",
+      "headline": "英伟达单日暴涨近12%，纳指创年内最大单日涨幅之一，Anthropic传170亿美元芯片融资点燃反弹",
+      "sectors": [
+        "半导体",
+        "AI",
+        "宏观"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "body": "12月17日（周四）美股大涨：标普500收7,196.60点，涨3.19%，为年内第二大单日涨幅；纳指收24,420.18点，涨4.14%；道指涨1,057.37点（+2.21%）至48,973.79点。英伟达单日大涨11.75%收137.77美元，AMD涨11.6%至507.18美元，费城半导体指数大涨8.65%。多家报道把驱动力归为两条并行的消息：一是商务部长Lutnick当天在参议院银行委员会就对华芯片出口举行的听证；二是彭博援引知情人士报道，称Anthropic正与高盛、阿波罗、黑石洽谈约170亿美元融资以购买英伟达芯片，这将是英伟达今年8月宣布的逾5000亿美元AI基础设施融资计划下的首笔交易。英伟达两天前（12/15）盘中刚创52周新低（据单一信源报价约119美元附近），本轮反弹部分扭转了此前因AI资本开支融资担忧导致的连续下跌。谈判仍处早期，规模与结构可能变化，英伟达、Anthropic及三家机构均未置评。",
+      "why": "这是本周AI交易方向第二次剧烈反转：对华芯片出口政策的不确定性与AI资本开支融资模式的担忧曾把英伟达砸向52周新低，Lutnick听证的表态加上一则尚未敲定的融资传闻又把它拉回。供应商出资给客户买自己产品的循环融资模式本身也在引发投资者对AI资本开支质量的担忧。",
+      "impact": "半导体、AI硬件链条 · 全市场风险偏好",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-nvidia-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+          "angle": "把当日大涨与Lutnick听证、美光财报并列为盘前焦点"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "angle": "聚焦Lutnick在参议院银行委员会的证词"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/",
+          "angle": "强调科技权重股在芯片乐观情绪下反弹"
+        },
+        {
+          "name": "MLQ.ai",
+          "url": "https://mlq.ai/news/dow-jumps-1057-points-as-nvidia-gains-12-and-sp-500-adds-32/",
+          "angle": "给出道指点数涨幅与半导体指数涨幅的具体数字"
+        },
+        {
+          "name": "Finimize",
+          "url": "https://finimize.com/content/anthropic-eyes-17-billion-deal-to-fund-nvidia-chips",
+          "angle": "聚焦融资传闻的早期、未确定性质"
+        }
+      ],
+      "is_update_of_older_story": false,
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "high",
+          "note": "半导体领涨带动三大指数单日大涨，纳指涨幅为年内最大之一。"
+        },
+        {
+          "asset_class": "加密资产",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "风险偏好回暖理论上利好加密资产，但同期比特币仍处12/15跌破4.5万美元后的低位，传导尚未体现。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "Yahoo Finance、CNBC、Motley Fool、MLQ.ai对当日收盘涨跌幅的表述一致，但对驱动力的侧重不同：CNBC更强调Lutnick听证带来的政策不确定性缓解，其余几家更突出Anthropic融资传闻；Fool 对AI抛售是否结束仍持谨慎态度。"
+      },
+      "history": {
+        "summary": "英伟达股价过去一周经历了剧烈波动：从持续下跌、12/15盘中创52周新低，到12/17单日反弹近12%。",
+        "timeline": [
+          {
+            "when": "12/15",
+            "event": "盘中创52周新低（单一信源报价约119美元附近），此前已连续多日下跌"
+          },
+          {
+            "when": "12/16",
+            "event": "半导体板块随大盘反弹，纳指止跌"
+          },
+          {
+            "when": "12/17",
+            "event": "Lutnick出席参议院银行委员会听证，叠加Anthropic 170亿美元芯片融资传闻曝光，英伟达单日收涨11.75%"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-16",
+      "headline": "北京称特朗普已向习近平表态愿向中国出口更多芯片，与国会施压收紧出口正面对撞",
+      "sectors": [
+        "半导体",
+        "地缘",
+        "宏观"
+      ],
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD"
+      ],
+      "body": "中国官方通报（新华社、外交部）称，特朗普在12月15日G20峰会期间于佛罗里达州多拉尔的一场晚宴上向习近平表示，美方愿意向中国出口更多计算芯片，双方同意在半导体领域以互利方式合作。白宫未就此公开确认，也未说明具体涉及哪类芯片——此前美国最先进的芯片仍受出口管制。这一表态与国会的动向形成反差：参议院银行委员会少数党成员、资深参议员伊丽莎白·沃伦12月14日致函商务部，要求在独立的最终用户现场核查到位前，暂停审批新的对华先进AI芯片出口许可（这是沃伦以少数党身份发出的信函，不代表委员会多数意见）。",
+      "why": "这是本周英伟达股价反弹的政策背景之一：行政分支释放放松信号，立法分支却在推动收紧，对华芯片出口政策的方向在未来几周可能持续拉锯，是AI硬件股估值的最大不确定性来源。",
+      "impact": "半导体对华出口链条 · 中美科技政策",
+      "sources": [
+        {
+          "name": "Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/16/business/g20-trump-xi-china-chips/",
+          "angle": "以中方外交部通报为依据，白宫未回应"
+        },
+        {
+          "name": "SCMP",
+          "url": "https://scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends",
+          "angle": "补充晚宴背景与双方互动细节，未就官方表态的具体措辞给出原文"
+        },
+        {
+          "name": "KEYT (CNN)",
+          "url": "https://keyt.com/news/national-world/cnn-world/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijings-foreign-ministry-says/",
+          "angle": "补充国会收紧出口的动向，与白宫表态对比"
+        }
+      ],
+      "is_update_of_older_story": false,
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "对华出口若实质放松，将直接扩大半导体公司的潜在市场。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "中国本土芯片替代节奏可能因此放缓，对相关中国供应链构成竞争压力，但消息尚未定论。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家媒体都转述自中方的单方面通报，白宫始终未公开确认，说法的信源结构本身就是分歧点：这是中方单边披露，不是双边联合声明，具体发言人身份未能逐一核实。"
+      },
+      "history": {
+        "summary": "对华芯片出口政策近几周反复拉锯：国会持续向商务部施压收紧审批，行政分支同期释放放松信号，政策方向尚未定型。",
+        "timeline": [
+          {
+            "when": "12/14",
+            "event": "参议院银行委员会少数党成员沃伦致函商务部，要求暂停新增对华AI芯片出口许可"
+          },
+          {
+            "when": "12/15",
+            "event": "G20晚宴，特朗普向习近平表态愿扩大芯片出口"
+          },
+          {
+            "when": "12/16",
+            "event": "中国外交部公开确认这一表态"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-16",
+      "headline": "苹果承诺85亿美元向美光锁定本土产调制解调器内存，强化'美国制造'供应链",
+      "sectors": [
+        "消费电子",
+        "半导体",
+        "供应链"
+      ],
+      "tickers": [
+        "AAPL"
+      ],
+      "body": "苹果与美光12月16日宣布扩大合作，苹果承诺约85亿美元用于采购美光弗吉尼亚州马纳萨斯工厂生产的内存芯片，用于苹果自研5G调制解调器。这批内存为LPDDR5X DRAM，采用美光1-alpha制程，预计2028年投产并延续到2030年后。美光计划为此在马纳萨斯工厂追加超10亿美元投资，使其弗吉尼亚州总投资超过35亿美元。协议只覆盖调制解调器用的专用内存，不涉及目前仍然紧缺的主内存。交易被归入苹果600亿美元美国制造承诺（American Manufacturing Program）框架下，路透报道称这与特朗普推动科技公司把更多制造环节放回美国本土的政策方向相关。美光股价盘中走高，苹果股价基本持平略有走弱。",
+      "why": "这是苹果供应链本土化承诺的又一笔具体资金，也从侧面说明内存供应仍然偏紧——苹果选择用长期资金锁定产能而不是依赖现货市场。协议未披露85亿美元在各年度的分配节奏，也没有给出具体定价。",
+      "impact": "AAPL 供应链 · 美光（MU）· 内存板块",
+      "sources": [
+        {
+          "name": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
+          "angle": "聚焦5G调制解调器内存的技术细节与投产时间表"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/apple-micron-modem-memory-virginia/",
+          "angle": "点出协议只覆盖调制解调器内存，不涉及仍然紧缺的主内存"
+        },
+        {
+          "name": "Virginia Business",
+          "url": "https://virginiabusiness.com/micron-and-apple-expand-us-memory-chip-partnership-with-8-5-billion-deal/",
+          "angle": "强调美光弗吉尼亚州投资总额与本地产业影响"
+        }
+      ],
+      "is_update_of_older_story": false,
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "美光受益股价走高，苹果本身反应平淡，影响集中在供应链个股而非指数层面。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "三家对85亿美元金额、马纳萨斯工厂、覆盖范围（仅调制解调器内存）的表述一致，分歧主要在强调角度：StockAnalysis 提醒这不解决主内存紧缺，Virginia Business 更关注本地产业与政策背景。"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-15",
+      "headline": "甲骨文FY27第二财季云收入大增80%，股价跳涨近10%，但未能挡住当日大盘因能源板块拖累下跌",
+      "sectors": [
+        "云",
+        "AI",
+        "半导体"
+      ],
+      "tickers": [],
+      "body": "甲骨文12月14日公布2027财年第二财季业绩：总营收221亿美元，同比增38%，高于约213亿美元的市场预期；其中OCI（云基础设施）收入100亿美元，增146%，高于约90.6亿美元的预期。非GAAP每股收益2.04美元，高于预期的1.89美元。剩余履约义务（RPO）6,380亿美元。公司同时披露资本开支加速导致单季自由现金流转负。财报公布后股价走高，但不同媒体给出的涨幅口径差异较大（盘后约4%-6%，次日交易日涨幅另有9.9%-10.5%等多种说法，具体对应哪个交易时段未能完全厘清）；同日（12/15）道指因能源股拖累下跌786点，大盘整体仍收跌。",
+      "why": "OCI收入增速验证AI资本开支需求仍在兑现，但自由现金流转负凸显资本开支的现金消耗速度，这是判断本轮AI基建投入可持续性的关键数字之一。",
+      "impact": "ORCL · 云与AI基础设施板块估值锚",
+      "sources": [
+        {
+          "name": "Oracle 官方新闻稿",
+          "url": "https://oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14",
+          "angle": "公司一手披露，含指引与合同数据"
+        },
+        {
+          "name": "Oracle Investor Relations",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion",
+          "angle": "强调营收超指引近10亿美元"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://fool.com/investing/2026/12/15/5-things-oracle-revealed-on-its-q2-earnings-call",
+          "angle": "电话会议要点，给出12/15收盘+9.86%的口径"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-16",
+      "headline": "捷普（Jabil）大幅上调全年指引，AI相关收入预期增92%，股价单日大涨逾20%",
+      "sectors": [
+        "半导体",
+        "AI",
+        "供应链"
+      ],
+      "tickers": [],
+      "body": "电子制造服务商Jabil第一财季核心每股收益4.96美元，超出此前指引区间上限4.20美元约18%。管理层将2027财年核心EPS指引从17.55美元大幅上调至22.25美元，并预计2027财年AI相关收入约276亿美元，同比增92%；下一季度营收指引115至125亿美元。多家媒体报道股价单日大涨超过20%（个别口径在17%-22%之间）。此前24周公司股价已累计下跌约38%。",
+      "why": "Jabil是AI服务器、数据中心硬件的代工环节，其收入指引大幅上修说明AI基建的订单能见度仍在改善，是对甲骨文资本开支数字的侧面印证。",
+      "impact": "AI硬件代工与供应链情绪",
+      "sources": [
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/jabil-soars-22-on-blowout-guidance-raise-as-ceo-sees-ai-revenue-up-an-impressive-92",
+          "angle": "给出全天+22%的口径，与其他来源不同"
+        },
+        {
+          "name": "Unusual Whales（8-K摘要）",
+          "url": "https://unusualwhales.com/news/jabil-8-k-first-quarter-results-raises-fiscal-2027-outlook-2026-12-16",
+          "angle": "以8-K披露为依据"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-16",
+      "headline": "11月零售销售总额约7,487亿美元，环比基本持平",
+      "sectors": [
+        "宏观"
+      ],
+      "tickers": [],
+      "body": "美国商务部12月16日公布，11月零售销售总额约7,487亿美元，环比基本持平，报道称汽油价格下降是主要拖累因素。剔除汽油站销售、控制组等细分数字各家报道口径不一，未能逐一核对，暂不写入。",
+      "why": "零售销售基本持平说明消费韧性尚未明显走弱，这会被联储解读为暂不需要为了保增长而加快宽松，配合同周偏热的核心PPI，巩固了市场对1月再加息的押注。",
+      "impact": "消费板块 · 利率预期",
+      "sources": [
+        {
+          "name": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/16/retail-sales-november-2026",
+          "angle": ""
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/",
+          "angle": "标题以'基本持平'概括"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-15",
+      "headline": "11月PPI核心环比超预期升0.4%，同比降至5.7%",
+      "sectors": [
+        "宏观"
+      ],
+      "tickers": [],
+      "body": "劳工部12月15日公布11月生产者物价指数：最终需求环比下降0.1%（季调），主要因能源价格回落；核心PPI（剔除食品、能源和贸易服务）环比上涨0.4%，高于市场预期的0.2%。同比涨幅据二手报道降至5.7%，此前10月为6.3%，但该同比数字尚未与BLS原文逐一核对。",
+      "why": "核心PPI超预期上行是本周偏鹰的宏观信号之一，与12月9日已经落地的25个基点加息一起，支撑了市场对联储1月继续加息的定价。",
+      "impact": "利率预期 · 全市场贴现率",
+      "sources": [
+        {
+          "name": "Babypips",
+          "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls",
+          "angle": "聚焦核心PPI超预期，总体指数回落"
+        },
+        {
+          "name": "ConnectCRE",
+          "url": "https://www.connectcre.com/stories/ppi-posts-drop-in-november-2026-annual-increase-below-expectations/",
+          "angle": "同比涨幅低于预期"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-15",
+      "headline": "原油跌至自8月以来最低结算，需求担忧压过中东航运风险溢价",
+      "sectors": [
+        "能源",
+        "大宗商品"
+      ],
+      "tickers": [],
+      "body": "12月15日布伦特原油期货结算83.17美元/桶，较前一日下跌约1.9%；WTI结算76.08美元/桶。两者均为自8月以来最低结算。路透报道称，经济增长放缓与能源需求担忧抵消了中东航运威胁的影响，油价跌约2%至四个月低点。",
+      "why": "油价走低一定程度缓解通胀压力，与同期偏热的核心PPI形成对冲，但也是经济放缓担忧的一个信号，两种解读在市场上同时存在。",
+      "impact": "能源板块 · 通胀路径",
+      "sources": [
+        {
+          "name": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074689",
+          "angle": "标题称12月15日油价跌1.9%，触及四个月低点"
+        },
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-futures-f7-settle-usd-144-lower-at-7608bbl-brent-futures-g7-settle-161-lower-at-8317bbl",
+          "angle": "提供具体结算价"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-15",
+      "headline": "特斯拉'辅助驾驶'（原FSD）获欧盟技术委员会投票支持，拟在欧盟范围推广",
+      "sectors": [
+        "汽车",
+        "自动驾驶",
+        "监管"
+      ],
+      "tickers": [
+        "TSLA"
+      ],
+      "body": "12月15日，欧盟机动车技术委员会（TCMV）投票支持特斯拉辅助驾驶系统在欧盟范围推广（此前12月1日的会议曾延期到这一天），仍需欧盟委员会正式发布实施决定后生效，推广尚未实际开始。特斯拉为此将产品更名为'Tesla Assisted Driving'（TAD），并把超速容忍度从50%收紧到10%，同时加强驾驶员监测。股价当日盘中一度上涨约4.9%。不同媒体对'已批准'与'仍需欧委会正式发布'的表述不一致。",
+      "why": "欧洲一直是特斯拉自动驾驶功能推广最谨慎的市场之一，监管放行意味着公司可以把一项核心软件功能变现扩展到新的地理范围，但具体生效时间仍不确定。",
+      "impact": "TSLA 欧洲业务 · 自动驾驶监管预期",
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+          "angle": "详述产品更名与超速容忍收紧的获批条件"
+        },
+        {
+          "name": "The News (Pakistan)",
+          "url": "https://www.thenews.com.pk/latest/1427807-tesla-wins-eu-wide-approval-for-assisted-driving-across-27-states",
+          "angle": "标题称已获27国全面批准，口径比其他来源更乐观"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-15",
+      "headline": "Coinbase盘中触及52周新低，比特币同日跌破4.5万美元",
+      "sectors": [
+        "加密资产",
+        "仓位"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "body": "12月15日Coinbase盘中触及88.85美元，跌破此前52周低点90.32美元，当日跌约4%（单一信源，未交叉核实）。报道将下跌归因于比特币当日跌破4.5万美元（随后回升至4.5万美元上方），以及市场对联储12月9日加息后可能继续加息的押注。FINRA官方数据显示，截至11月30日结算，COIN空头持仓2,798万股，较上期增加14.06%，回补天数3.0天。",
+      "why": "空头持仓较上期两位数增长，说明做空力量在股价下跌过程中同步加仓，回补天数3天不算极端拥挤，但方向与价格走势一致，是仓位结构层面的确认信号。",
+      "impact": "COIN · 加密资产相关股票",
+      "sources": [
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/coinbase-shares-fall-hit-fresh-52-week-low-2026-12-15",
+          "angle": ""
+        },
+        {
+          "name": "FINRA 官方空头持仓数据",
+          "url": "https://www.finra.org/finra-data/browse-catalog/equity-short-interest/data",
+          "angle": "11/30结算空头持仓及变化"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "worth-knowing",
+      "published": "2026-12-15",
+      "headline": "Palantir与Zeta Global扩大合作，纳入Zeta新收购的Tealium客户数据",
+      "sectors": [
+        "AI软件",
+        "数据"
+      ],
+      "tickers": [
+        "PLTR"
+      ],
+      "body": "12月15日，Palantir与Zeta Global宣布扩大合作：Palantir Foundry客户可自愿接入Zeta旗下Tealium的第一方客户数据，并计划让客户在Palantir Ontology中用自有数据微调开源模型，模型归客户所有。Zeta于12月8日完成对Tealium的收购。双方未披露财务条款，也未给出模型训练功能的上线时间。当日PLTR盘中涨约1.8%。",
+      "why": "这类合作本身对收入贡献有限，但反映Palantir在往'客户自有数据+可控模型微调'这个方向扩展产品边界，是观察其企业数据业务护城河的一个样本。",
+      "impact": "PLTR 产品生态",
+      "sources": [
+        {
+          "name": "Zeta Global 新闻稿",
+          "url": "https://s25.q4cdn.com/525061491/files/doc_news/Zeta-Global-and-Palantir-Expand-Strategic-Partnership-to-Include-Tealium-Advancing-Customer-Data-and-AI-Sovereignty-2026.pdf",
+          "angle": "公司原始新闻稿"
+        },
+        {
+          "name": "Finviz",
+          "url": "https://finviz.com/news/433670/zeta-global-and-palantir-expand-strategic-partnership-to-include-tealium-advancing-customer-data-and-ai-sovereignty",
+          "angle": ""
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-18",
+      "headline": "今天是期权期货三重到期日，叠加密歇根大学最终消费者信心与领先指标发布",
+      "sectors": [
+        "市场机制"
+      ],
+      "tickers": [],
+      "body": "12月18日（周五）是本季度最后一个三重巫术日（股指期货、股指期权、个股期权同日到期），当天还将公布密歇根大学最终消费者信心指数与11月领先经济指标。到期日效应叠加数据发布，可能放大当日成交量与波动。",
+      "sources": [
+        {
+          "name": "Finviz Week Ahead",
+          "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+          "angle": ""
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-16",
+      "headline": "机器人AI公司Physical Intelligence传完成15亿美元融资，估值206亿美元",
+      "sectors": [
+        "AI",
+        "一级市场"
+      ],
+      "tickers": [],
+      "body": "据Forbes报道，这家旧金山机器人AI公司完成约15亿美元融资，投后估值206亿美元。原文未能打开核实，领投方未确认。",
+      "sources": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+          "angle": ""
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-15",
+      "headline": "AI可解释性公司Goodfire完成2亿美元C轮融资，估值21亿美元",
+      "sectors": [
+        "AI",
+        "一级市场"
+      ],
+      "tickers": [],
+      "body": "专注AI模型可解释性的Goodfire宣布2亿美元C轮融资，NEA领投，据Semafor报道估值21亿美元（公司公告未披露）。上一轮为2026年2月的1.5亿美元B轮，估值12.5亿美元。据报道OpenAI今夏曾探讨以超过50亿美元收购该公司，但未成交。",
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/15/goodfire-bags-200m-in-funding-to-help-frontier-labs-understand-their-ai-models-behavior/",
+          "angle": "强调服务前沿实验室理解模型行为"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/goodfire-200m-series-c-2-1b-valuation-interpretability",
+          "angle": "以21亿美元估值为标题重点"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-16",
+      "headline": "企业支出管理平台Ramp传以780亿美元估值完成Coatue领投新一轮融资",
+      "sectors": [
+        "金融科技",
+        "一级市场"
+      ],
+      "tickers": [],
+      "body": "据Bloomberg报道，Ramp完成Coatue领投的新一轮融资，估值780亿美元，融资规模约30亿美元，为公司年内第三笔大额融资。原文未能打开核实，Ramp是否属于AI公司也存在争议。",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round",
+          "angle": ""
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Fri 12/18",
+      "time": "",
+      "event": "期权期货三重到期日 + 密歇根大学最终消费者信心指数 + 11月领先经济指标",
+      "weight": "mid",
+      "date": "2026-12-18",
+      "sources": [
+        {
+          "name": "Finviz Week Ahead",
+          "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+        }
+      ]
+    },
+    {
+      "when": "Tue 1/27",
+      "time": "",
+      "event": "2027年1月FOMC利率决议（1/26-27两日会议，决议于第二天公布）",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "MNI",
+          "url": "https://www.mnimarkets.com/articles/mni-federal-reserve-sets-2027-fomc-meeting-schedule-1757093400287"
+        }
+      ]
+    }
+  ],
+  "momentum": {
+    "asof": "2026-12-17",
+    "scanned": 2492,
+    "note": "",
+    "candidates": [
+      {
+        "ticker": "MKTX",
+        "date": "2026-12-17",
+        "stage": "ignition",
+        "close": 167.12,
+        "change_pct": 0.11,
+        "rvol": 3.0,
+        "breakout_age": 1,
+        "ext_ma20": 0.008,
+        "run_from_base": 0.0235,
+        "note": "放量3.0倍但当日仅微涨0.11%，刚突破基础（突破第1天），偏离20日均线仅0.8%、从基础只运行2.35%，是价未动、量先行的早期形态。"
+      },
+      {
+        "ticker": "CRTO",
+        "date": "2026-12-17",
+        "stage": "ignition",
+        "close": 26.47,
+        "change_pct": -0.19,
+        "rvol": 2.81,
+        "breakout_age": 1,
+        "ext_ma20": 0.2182,
+        "run_from_base": 0.8975,
+        "note": "放量2.81倍，当日微跌0.19%，虽标记为刚突破（第1天），但从基础已运行89.75%、偏离20日均线21.8%，更像强势延续而非刚启动。"
+      },
+      {
+        "ticker": "XENE",
+        "date": "2026-12-17",
+        "stage": "ignition",
+        "close": 56.17,
+        "change_pct": 6.26,
+        "rvol": 2.89,
+        "breakout_age": 1,
+        "ext_ma20": 0.3403,
+        "run_from_base": 0.6827,
+        "note": "单日涨6.26%，放量2.89倍，从基础已运行68.27%，偏离20日均线34.0%，涨势已经跑出相当空间。"
+      },
+      {
+        "ticker": "DMRA",
+        "date": "2026-12-17",
+        "stage": "ignition",
+        "close": 33.96,
+        "change_pct": 6.29,
+        "rvol": 4.89,
+        "breakout_age": 3,
+        "ext_ma20": 0.251,
+        "run_from_base": 0.9417,
+        "note": "连续第3天放量上涨（量比4.89倍），当日涨6.29%，从基础已运行94.17%，涨幅已经可观。"
+      },
+      {
+        "ticker": "AHR",
+        "date": "2026-12-17",
+        "stage": "continuation",
+        "close": 63.39,
+        "change_pct": 2.36,
+        "rvol": 1.0,
+        "breakout_age": 0,
+        "ext_ma20": 0.0464,
+        "run_from_base": 0.2871,
+        "note": "涨2.36%，但量比仅1.0倍、未见明显放大，偏离20日均线4.64%，从基础运行28.71%，是温和延续而非放量突破。"
+      },
+      {
+        "ticker": "FSS",
+        "date": "2026-12-17",
+        "stage": "continuation",
+        "close": 121.83,
+        "change_pct": 4.0,
+        "rvol": 1.41,
+        "breakout_age": 0,
+        "ext_ma20": 0.0522,
+        "run_from_base": 0.1627,
+        "note": "涨4.0%，量比1.41倍，偏离20日均线5.22%，从基础运行16.27%，延续阶段放量温和。"
+      },
+      {
+        "ticker": "GSAT",
+        "date": "2026-12-17",
+        "stage": "continuation",
+        "close": 87.49,
+        "change_pct": 0.88,
+        "rvol": 1.4,
+        "breakout_age": 0,
+        "ext_ma20": 0.0116,
+        "run_from_base": 0.0702,
+        "note": "涨0.88%，量比1.4倍，偏离20日均线仅1.16%，从基础刚运行7.02%，延伸幅度很小，仍处延续早期。"
+      },
+      {
+        "ticker": "NHP",
+        "date": "2026-12-17",
+        "stage": "continuation",
+        "close": 17.27,
+        "change_pct": 4.92,
+        "rvol": 2.24,
+        "breakout_age": 0,
+        "ext_ma20": 0.1001,
+        "run_from_base": 0.2094,
+        "note": "涨4.92%，放量2.24倍，偏离20日均线10.01%，从基础运行20.94%，延续阶段放量较明显。"
+      }
+    ]
+  }
+}
