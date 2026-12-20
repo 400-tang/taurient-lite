@@ -1,16 +1,16 @@
 {
-  "scanned_at": "2026-12-19T15:18:07Z",
+  "scanned_at": "2026-12-20T15:03:16Z",
   "asof": "2026-12-18",
   "note": "由 GitHub Actions 扫描并提交，供云端定时任务读取。stage 只描述这只票走到这波的第几天，score 衡量的是「有多早」而不是「有多好」——回测显示本模块无法预测后续涨跌，它的用途是把观察窗口前移，不是给出买卖信号。",
-  "universe_size": 2507,
-  "evaluated": 2505,
-  "failed": 2,
+  "universe_size": 2527,
+  "evaluated": 2526,
+  "failed": 1,
   "stale": 0,
   "counts": {
-    "ignition": 21,
-    "continuation": 124,
-    "base": 2033,
-    "extended": 237
+    "ignition": 22,
+    "continuation": 128,
+    "base": 2072,
+    "extended": 242
   },
   "candidates": [
     {
@@ -204,6 +204,22 @@
       "gap_pct": -1.06,
       "stage": "ignition",
       "score": 95.75
+    },
+    {
+      "ticker": "KODK",
+      "date": "2026-12-18",
+      "close": 10.2,
+      "change_pct": 3.55,
+      "rvol": 5.5,
+      "dollar_volume": 14349871,
+      "ext_ma20": 0.213,
+      "closing_range": 0.667,
+      "breakout_age": 0,
+      "run_from_base": 0.3802,
+      "base_tightness": 0.3789,
+      "gap_pct": -2.03,
+      "stage": "ignition",
+      "score": 95.42
     },
     {
       "ticker": "CSCO",
@@ -636,22 +652,6 @@
       "gap_pct": 0.06,
       "stage": "continuation",
       "score": 58.37
-    },
-    {
-      "ticker": "ESLT",
-      "date": "2026-12-18",
-      "close": 847.52,
-      "change_pct": 0.6,
-      "rvol": 1.43,
-      "dollar_volume": 57722783,
-      "ext_ma20": 0.1432,
-      "closing_range": 0.975,
-      "breakout_age": 1,
-      "run_from_base": 0.3182,
-      "base_tightness": 0.2884,
-      "gap_pct": -2.31,
-      "stage": "continuation",
-      "score": 58.32
     }
   ]
 }
