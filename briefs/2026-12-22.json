@@ -1,0 +1,711 @@
+{
+  "date": "2026-12-22",
+  "weekday": "Tuesday",
+  "edition": "周二版",
+  "generated_at": "2026-12-22 07:40 PT",
+  "scanned": 102,
+  "kept": 15,
+  "max_age_days": 6,
+  "thesis": "Anthropic（NASDAQ: ANT）12/21一日连发新模型Opus 5.6/Sonnet 5.6与一揽子AI安全治理材料，同时通过快速纳入规则加入纳斯达克100指数，指数基金预计带来约127-187亿美元被动买盘。霍尔木兹海峡局势持续紧张，IRGC与美军中央司令部对海峡是否『关闭』各执一词。往前看，商务部长Lutnick上周三(12/17)松口对华H200芯片销售，带动英伟达两日暴涨逾14%、三大股指收出三日最大涨幅，是上周美股反弹的主要驱动。本周是圣诞缩量周，周三早盘11月PCE是唯一硬数据解锁点，周四提前收盘、周五休市。",
+  "tape": {
+    "asof": "收盘 · 周五 12/18（搜索未能覆盖周一12/21收盘，这是当前能核实到的最新一次收盘，详见说明）",
+    "note": "本沙箱网络无法直连新闻站点原文（WebFetch对几乎所有新闻域名返回域名解析失败），搜索引擎索引对最近一两天内容覆盖也不足，未能找到周一(12/21)收盘的可核实报道。以下沿用上一版（12/21简报）已核对过的周五(12/18)收盘数据，而非凭经验推算周一数据。",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,301.33",
+        "change": "+1.46%（周五12/18），当周约+3.3%",
+        "dir": "up"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,888.18",
+        "change": "+1.92%（周五12/18），当周约+5.5%",
+        "dir": "up"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,574.63",
+        "change": "+1.2%左右（周五12/18，各家口径1.19%-1.23%）",
+        "dir": "up"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "4.98%",
+        "change": "12/18收盘，2年期同日报4.81%",
+        "dir": "up"
+      },
+      {
+        "name": "Brent crude",
+        "value": "约$85-90",
+        "change": "12/18结算附近，各家报价互相矛盾，区间仅供参考",
+        "dir": "down"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-21",
+      "headline": "Anthropic发布新一代旗舰模型Claude Opus 5.6与Sonnet 5.6，同日连发AI安全治理材料",
+      "body": "Anthropic 12月21日官宣两款新模型：Opus 5.6维持定价每百万token输入4美元/输出20美元，官方自报Terminal-Bench 4.1得分73.0%（5.5为69.2%，公司自测，未经第三方复测，已核对原文一致）；Sonnet 5.6定价2美元/10美元，成为claude.ai免费版新默认模型。Opus 5.6内置分类器会拦截涉及LLM预训练研究的请求并转交5.5——呼应公司12月18日宣布的『扩大AI研究安全防护』（下一代Opus起阻断预训练相关研究，主力预训练推迟至少六周）。同日，公司新闻页还列出三篇材料：对齐方法与评估报告、『宪法』更新、以及AI自我改进『速度限制』试点总结，均已核实标题与发布日期，正文未逐一打开核对。",
+      "sectors": [
+        "科技",
+        "AI模型",
+        "AI安全"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "why": "新旗舰模型与安全治理材料同日集中发布，强化『AI基础设施投资与自我约束同步加码』的叙事，是NVDA、AVGO、AMD、MSFT等算力产业链估值逻辑的持续性输入。",
+      "impact": "科技/半导体板块 · AI基础设施资本开支叙事",
+      "sources": [
+        {
+          "name": "Anthropic官网",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "angle": "官方公告；定价、基准数据与发布日期已核对原文一致"
+        },
+        {
+          "name": "Anthropic官网",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "angle": "12月18日原始说明：下一代Opus阻断预训练研究，作者为联合创始人Sam McCandlish"
+        },
+        {
+          "name": "Anthropic新闻列表页",
+          "url": "https://www.anthropic.com/news",
+          "angle": "确认对齐/宪法/速度限制三篇材料的标题与12月21日发布日期，正文未打开"
+        }
+      ],
+      "cross_source": {
+        "agreement": "single",
+        "summary": "均来自Anthropic官方渠道，未找到独立财经媒体对定价、基准数据或三篇安全材料细节的同日报道；核心事实（定价、基准分数、分类器机制）已用WebFetch直接核对原文，与简报描述一致。"
+      },
+      "history": {
+        "summary": "12月18日公司宣布因算法效率提升（『计算乘数』）可通过论文、代码与人员流动扩散且不可收回，主动阻断下一代模型的预训练相关研究，主力预训练推迟至少六周；12月21日发布的Opus 5.6首次把这项政策落地为产品内的分类器。"
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-21",
+      "headline": "Anthropic（NASDAQ: ANT）通过快速纳入规则加入纳斯达克100指数，指数基金预计买入约127-187亿美元",
+      "body": "纳斯达克宣布，Anthropic, PBC（股票代码ANT）作为年度12月指数重构的一部分，已于12月21日开盘前正式成为纳斯达克100指数成分股，依据的是指数方法论中『快速纳入』条款——允许规模极大的新上市公司最快15个交易日后即被纳入。Anthropic于11月19日完成IPO上市。同日一并被纳入的还有通用汽车（GM）、希尔顿（HLT）、金佰利（KMB）与Medline；被替换出指数的是Alnylam、CoreWeave、DexCom、Microchip Technology与Old Dominion Freight Line。据估算，Invesco QQQ等跟踪纳指100的基金将带来约127-187亿美元的被动买盘，初始权重约在1%以下到2.4%之间（不同信源估算不一）。",
+      "sectors": [
+        "AI",
+        "科技",
+        "指数基金"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "why": "这是一次确定性很高的被动资金流事件——纳指100成分股的调整会触发跟踪基金在特定时点集中买入，127-187亿美元的量级足以在短期内影响ANT股价与交易量，也是今年美股罕见的『AI公司IPO后快速进入主流指数』案例。",
+      "impact": "指数基金/AI板块 · 被动资金流",
+      "sources": [
+        {
+          "name": "FA-mag (Bloomberg Tax转载)",
+          "url": "https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html",
+          "angle": "聚焦被动基金买入规模的估算"
+        },
+        {
+          "name": "Business Today (MY)",
+          "url": "https://www.businesstoday.com.my/2026/12/12/anthropic-to-join-tech-heavyweights-nasdaq-100-index-on-dec-21/",
+          "angle": "确认12月21日生效日期与『快速纳入』条款"
+        },
+        {
+          "name": "BBN Times",
+          "url": "https://www.bbntimes.com/technology/anthropic-joins-the-nasdaq-100-on-monday-what-it-means-for-ant-and-qqq",
+          "angle": "讨论对ANT股价与QQQ权重结构的影响"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对被动资金买入规模的估算不一致（127亿-187亿美元区间），对初始权重的估算也有差异（不到1%到2.4%），但对纳入本身的日期与机制描述一致。"
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-20",
+      "headline": "伊朗加码监视霍尔木兹海峡船对船转运，本周海湾油轮袭击持续，IRGC与美方说法相左",
+      "body": "JMIC海事安全监测中心更新至12月20日的通报（Update 124）维持海湾地区『严重』威胁等级。此前12月19日伊朗革命卫队（IRGC）对船对船（STS）原油转运采取更强硬措施——这种转运方式此前一直用于绕开制裁维持海湾原油出口；伊朗军方人士称12月以来约30艘油轮遭爆炸或起火（单方说法，未经独立核实）。12月17日为开战以来油轮单日遭袭数量最多的一天，多家航运媒体报道至少8艘油轮被袭；12月16日另有一艘油轮离开霍尔木兹时被不明弹体击中，船员安全，IRGC并宣称海峡已『关闭』，而美国中央司令部坚持海峡仍然开放，路透未能独立核实IRGC关于12月16日四艘油轮起火的说法。UKMTO统计12月10-16日霍尔木兹通行量约为冲突前水平的80%以下，12月17-19日美国协助的通行船只日均约33艘，较前一周32艘略升。",
+      "sectors": [
+        "原油",
+        "航运",
+        "地缘"
+      ],
+      "tickers": [],
+      "why": "STS转运地点可随时转移，难以被切断，意味着制裁规避与袭击风险会长期共存而非被一次性消除；IRGC『海峡关闭』与美方『海峡开放』的说法分歧，本身就是油轮保险与运价溢价的来源，影响范围覆盖原油定价与全球航运成本。",
+      "impact": "原油/航运 · 地缘风险溢价",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+          "angle": "分析人士称STS转运点可随时转移，难以被切断"
+        },
+        {
+          "name": "The National（转引路透）",
+          "url": "https://thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation",
+          "angle": "海事安全专家称袭击更像针对船只被认为的政治关联，而非其活动本身"
+        },
+        {
+          "name": "gCaptain",
+          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+          "angle": "直接给出『至少8艘』的数字，聚焦12月17日单日袭击规模"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651",
+          "angle": "综述JMIC Update 124与UKMTO数据，强调IRGC持续骚扰但航运量仍低迷"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "IRGC称海峡已『关闭』且12月16日有四艘油轮起火，美国中央司令部坚持海峡仍开放，路透未能独立核实IRGC的起火说法——双方对局势严重程度的定性存在直接分歧。"
+      },
+      "history": {
+        "summary": "海湾油轮袭击本月持续升级，从12月中旬零星事件发展到17日『单日最多』的规模，20日的JMIC通报是目前能核实到的最新状态更新。",
+        "timeline": [
+          {
+            "when": "12/16",
+            "event": "一艘油轮离开霍尔木兹时遭不明弹体击中，船员安全；IRGC宣称海峡关闭"
+          },
+          {
+            "when": "12/17",
+            "event": "至少8艘油轮单日遭袭，为开战以来最多"
+          },
+          {
+            "when": "12/19-20",
+            "event": "伊朗加码监视船对船转运，JMIC Update 124维持『严重』威胁等级"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-18",
+      "headline": "英伟达两日暴涨逾14%，缘于商务部长松口对华H200芯片销售，带动三大股指收出三日最大涨幅",
+      "body": "商务部长Lutnick 12月17日向参议院银行委员会作证时披露，商务部已批准约12.7万颗英伟达H200芯片对华销售；财长Bessent同日表示H200是美国目前允许出售给中国的最先进芯片，但上限将提高。消息带动英伟达当日暴涨11.75%收于137.77美元（此前一度跌至52周低点118.25美元），费城半导体指数单日+8.65%；12月16日英伟达已先因『特朗普或与北京就扩大AI芯片准入合作』的报道上涨，12月18日再涨约2.5%。半导体股领涨帮助标普500、纳指、道指在12月18日（周五）收出三日最大涨幅：标普+1.46%至7301.33点（当周+3.3%），纳指+1.92%至24888.18点（当周+5.5%），道指约+1.2%。Lutnick同时提到涉嫌未经授权转运芯片的Megaspeed公司（英伟达前客户）仍在调查中。",
+      "sectors": [
+        "半导体",
+        "科技",
+        "指数"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "why": "对华芯片销售政策的边际松动，直接解除了压制英伟达估值的最大监管不确定性之一，带动的不只是单一个股，而是整个半导体板块乃至三大股指——是过去一周美股『从8个月低点反弹到三日最大涨幅』的主要驱动力。",
+      "impact": "半导体/全市场 · 对华出口管制边际放松",
+      "sources": [
+        {
+          "name": "StockAnalysis.com",
+          "url": "https://stockanalysis.com/news/nvidia-best-day-since-huang-return/",
+          "angle": "给出12/17收盘价137.77美元、+11.75%，并指出此前52周低点118.25美元"
+        },
+        {
+          "name": "Business Today (MY)",
+          "url": "https://www.businesstoday.com.my/2026/12/18/nvidia-shares-surge-as-us-official-eases-concerns-over-china-chip-business/",
+          "angle": "聚焦Lutnick对参议院银行委员会的证词内容"
+        },
+        {
+          "name": "Journal Arta",
+          "url": "https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/",
+          "angle": "把周涨幅归因于科技股反弹对冲利率压力，给出标普周五收盘点位"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "多家媒体对12/17英伟达+11.75%、归因于Lutnick证词的描述一致；对具体涨幅口径（『约10%』vs『近12%』）略有出入。"
+      }
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-20",
+      "headline": "欧盟天然气库存本月持续走低，入冬供应偏紧",
+      "body": "据对GIE（欧洲天然气基础设施协会）AGSI数据的检索，欧盟天然气库存本月持续下降：12月1日约64.5%，12月15日约57.2%；流传的12月20日读数在55%-57%区间（不同信源数字不完全一致，未找到可直接核对的原始页面，引用前建议亲自查看GIE AGSI仪表盘），德国同期约44.8%。价格端，荷兰TTF天然气期货12月17日因挪威管道检修（单日减供超400万立方米）反弹约4.2%升至每兆瓦时69欧元以上，前一日(12/16)才因创纪录的美国LNG到岸流入跌至8月下旬以来低点。欧盟禁止长期俄罗斯LNG合同的规定将于2027年1月1日生效。",
+      "sectors": [
+        "大宗商品",
+        "欧洲能源",
+        "天然气"
+      ],
+      "tickers": [],
+      "why": "入冬后库存去化持续，叠加挪威检修这类供应侧扰动反复出现，意味着欧洲气价对任何新增供给冲击的敏感度在上升，并可能通过能源成本向欧洲工业股与通胀预期传导，但影响范围主要在欧洲而非全市场。",
+      "impact": "大宗商品 · 欧洲能源与通胀预期",
+      "sources": [
+        {
+          "name": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+          "angle": "把库存下降列为近期欧洲气价反弹的主要驱动"
+        },
+        {
+          "name": "GMK Center",
+          "url": "https://gmk.center/en/news/european-gas-prices-fall-below-e75-mwh-in-december/",
+          "angle": "以『欧洲天然气价格跌破75欧元』为主线，把12月17日的反弹作为阶段性转折"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "不同信源对12月中下旬具体库存百分比的读数不完全一致（57.2%、55%-57%等），核查时未能找到单一可直接核对的原始页面，数字仅供参考。"
+      }
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-17",
+      "headline": "俄罗斯炼油量处于后苏联时代低位，乌方无人机打击致加工量约为名义产能一半",
+      "body": "路透12月17日报道（经NV转载），俄罗斯12月前半月炼油量平均约330万桶/日，约为名义产能的一半；国际能源署（IEA）假设攻击持续，把2026年剩余时间及2027年俄炼厂加工量预测下调至约400万桶/日。俄罗斯石油公司据报已限售汽油，KINEF炼厂损失约三分之二产能，仅Surgutneftegas仍不设限售。",
+      "sectors": [
+        "原油",
+        "成品油",
+        "地缘"
+      ],
+      "tickers": [],
+      "why": "乌克兰无人机打击持续压低俄罗斯炼油产能，属于供给侧收缩，对成品油（尤其柴油）裂解价差的影响通常大于对原油本身，是能源链条上与霍尔木兹风险并行的另一条供给扰动线索。",
+      "impact": "能源/成品油 · 供给侧收缩",
+      "sources": [
+        {
+          "name": "NV（English）转载路透",
+          "url": "https://english.nv.ua/russian-war/russia-s-oil-refining-stuck-at-post-soviet-low-50669109.html",
+          "angle": "强调俄罗斯国内限售汽油及KINEF炼厂损失三分之二产能"
+        }
+      ],
+      "cross_source": {
+        "agreement": "single",
+        "summary": "仅核实到NV转载路透的一篇报道，未找到第二家独立信源交叉印证330万桶/日与IEA 400万桶/日这两个数字。"
+      }
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-18",
+      "headline": "耐克财报不及预期，股价应声下跌，为道指今年表现最差成分股",
+      "body": "耐克（NKE）12月17日公布的2027财年第二季度业绩：每股收益0.37美元，低于市场预期的0.38美元；营收同比下滑约11%，净利润5.43亿美元，同比下滑31%，公司维持2027财年指引。多家来源对股价反应的幅度口径不一——一说周五(12/18)收盘跌6.6%至31.75美元，另有盘后/盘前跌幅2%-2.7%的不同说法。耐克是今年以来道指表现最差的成分股，年初至今跌幅约46%。",
+      "sectors": [
+        "消费",
+        "零售",
+        "道指成分股"
+      ],
+      "tickers": [],
+      "why": "营收和利润双位数下滑但公司仍维持全年指引，显示管理层对中国市场与关税压力的修复节奏判断尚未改变；作为道指年内最差表现成分股，耐克的持续走弱也是『大盘强、个股分化』叙事的一个样本。",
+      "impact": "消费/零售板块 · 个股层面的预期差",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/",
+          "angle": "聚焦财报后股价下跌原因"
+        },
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/nike-nke-earnings-revenue-falls-2026-12-18",
+          "angle": "给出营收下滑、每股收益等具体财务数字"
+        },
+        {
+          "name": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nke-stock-drops-after-hours-we-are-not-where-we-want-to-be-says-cfo-after-q2-earnings-disappoint/cNdd5XmRa2C",
+          "angle": "引用CFO盘后表态『我们还没有达到我们想要的位置』"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对股价跌幅的具体数字不一致（盘后2%、盘前2.7%、周五收盘6.6%），可能是统计的时间点不同；财务数字（EPS 0.37美元、营收-11%）各家一致。"
+      }
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-18",
+      "headline": "美光财报超预期但股价重挫逾6%，此前受Oracle资本开支指引带动预期走高",
+      "body": "美光（MU）12月17日公布财报：季度营收636.1亿美元，每股收益39.93美元，次季度指引约680亿美元，略超市场预期的674亿美元（不到1%），公司称已动用其710亿美元回购额度中的190亿美元（自12月9日起）。尽管业绩与指引均超预期，股价12月18日仍下跌约6%-8%（各家口径不一），分析认为财报前涨幅过大、而指引仅『小幅』超预期不足以支撑继续上行。此前12月15日，受益于Oracle财报超预期并维持900-950亿美元2027财年资本开支计划，美光一度上涨约4%。",
+      "sectors": [
+        "半导体",
+        "AI基础设施"
+      ],
+      "tickers": [
+        "AMD"
+      ],
+      "why": "『业绩超预期、股价反而下跌』的反应模式，说明市场对AI硬件链条个股的预期已经抢跑到相当高的位置，指引『仅小幅超预期』就足以触发获利了结——这对同样交易在高预期上的AMD、AVGO等同类标的是一个值得参照的样本。",
+      "impact": "半导体/AI硬件 · 高预期下的获利了结",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://fool.com/investing/2026/12/18/why-micron-stock-is-down-today",
+          "angle": "将下跌归因于财报前涨幅过大、指引仅小幅超预期"
+        },
+        {
+          "name": "InvestingLive",
+          "url": "https://investinglive.com/stocks/micron-beat-forecasts-so-why-did-its-shares-fall-8-five-clues-from-the-call/",
+          "angle": "从电话会内容拆解五条下跌线索，给出跌幅8%的口径"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "对下跌幅度各家口径不一（6.21%收盘 vs 8%盘中），但对『超预期反而下跌』的归因基本一致。"
+      }
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-17",
+      "headline": "美国初请失业金人数降至18.1万，创57年新低",
+      "body": "美国截至12月12日当周初请失业金人数季调后为18.1万人，较前一周修正后的19.5万下降1.4万，为今年以来最低水平，也是1969年以来最低。保险失业率维持1.1%不变。此前一周（截至12月5日）初请为19.3万，高于预期的19.2万。",
+      "sectors": [
+        "宏观",
+        "就业"
+      ],
+      "tickers": [],
+      "why": "劳动力市场仍然极度紧俏，为联储『鹰派』叙事提供支撑——这正是周三早盘PCE数据公布前市场需要消化的背景之一。",
+      "impact": "宏观/利率 · 联储决策背景",
+      "sources": [
+        {
+          "name": "StockAnalysis.com",
+          "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+          "angle": "给出18.1万的具体数字及57年新低的表述"
+        }
+      ],
+      "cross_source": {
+        "agreement": "single",
+        "summary": "仅核实到一家信源对该周数据的报道，未找到劳工部官方发布页的独立确认。"
+      }
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-20",
+      "headline": "比特币站稳4.65万美元附近，ETF连续六日流出后周五转为净流入",
+      "body": "比特币12月20日晚间报约4.65万美元附近，24小时跌幅约0.9%；一周低点为12月16日的4.25万美元。比特币ETF此前连续六个交易日净流出后，12月18日（周五）转为净流入约1260万美元。市场情绪指标仍处于『极度恐惧』区间。",
+      "sectors": [
+        "加密资产"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "why": "ETF资金流由流出转为流入（尽管规模不大）可能是情绪见底的早期信号，但『极度恐惧』仍在提示risk-off情绪尚未完全消退，对COIN这类加密关联股仍是重要的边际指标。",
+      "impact": "加密资产 · 情绪指标",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/bitcoin-finds-legs-crypto-daybook-121500972.html",
+          "angle": "给出比特币价格区间与ETF资金流数据"
+        },
+        {
+          "name": "BBN Times",
+          "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas",
+          "angle": "强调『极度恐惧』情绪指标仍然存在"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "两家对价格区间（约4.65万美元）与情绪『极度恐惧』的描述基本一致。"
+      }
+    },
+    {
+      "rank": 11,
+      "tier": "worth-knowing",
+      "published": "2026-12-18",
+      "headline": "30年期抵押贷款利率周五回升至7.15%-7.30%区间",
+      "body": "12月18日（周五）30年期固定抵押贷款利率各家口径在7.15%-7.37%之间：Freddie Mac周度调查（截至12月17日周三）报7.15%；Bankrate报全美平均APR 7.30%；Mortgage News Daily报7.37%。各机构统计口径不同（报价/APR/锁定数据/周度调查），数字略有差异属于正常现象，较去年同期水平高出约1个百分点。",
+      "sectors": [
+        "地产",
+        "利率"
+      ],
+      "tickers": [],
+      "why": "抵押贷款利率维持在7%以上的高位，继续压制住房市场的季节性成交，是『高利率环境下地产链条承压』叙事的延续。",
+      "impact": "地产/利率敏感板块",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/current-mortgage-rates-12-18-2026/",
+          "angle": "汇总多家利率口径，给出30年期约7.165%-7.191%的区间"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "Freddie Mac、Bankrate、Mortgage News Daily三家口径在7.15%-7.37%之间不完全一致，原因是统计方法不同（周度调查 vs 每日报价 vs 含费用APR），不代表利率本身有分歧。"
+      }
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-17",
+      "headline": "荷兰TTF天然气期货12月17日因挪威管道检修反弹约4.2%",
+      "body": "挪威管道检修减少日供气超400万立方米，带动荷兰TTF天然气期货12月17日上涨约4.2%，升至每兆瓦时69欧元以上；前一日(12/16)价格才因创纪录的美国LNG到岸流入跌至8月下旬以来低点。详见本期『欧盟天然气库存』条目的完整脉络。",
+      "sectors": [
+        "天然气",
+        "欧洲能源"
+      ],
+      "tickers": [],
+      "sources": [
+        {
+          "name": "GMK Center",
+          "url": "https://gmk.center/en/news/european-gas-prices-fall-below-e75-mwh-in-december/",
+          "angle": "以欧洲气价阶段性转折为主线"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-19",
+      "headline": "六家科技公司WARN裁员通知合计10,292人，Meta与Amazon占约77%",
+      "body": "据一篇汇总报道，Meta、Amazon等六家科技公司近期在加州与华盛顿州提交的WARN裁员通知合计10,292人，其中Meta与Amazon约占77%。该数字仅来自单一汇总站，未找到第二家媒体交叉印证，其余四家公司未确认。",
+      "sectors": [
+        "科技裁员",
+        "公司重组"
+      ],
+      "tickers": [
+        "META",
+        "AMZN"
+      ],
+      "sources": [
+        {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-daily-roundup-19-dec-2026-layoff-filings/",
+          "angle": "基于WARN通知的汇总统计，数据来源未能独立核实"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-16",
+      "headline": "Coinbase 12月16日创52周新低86.57美元，主要受比特币下跌拖累",
+      "body": "Coinbase（COIN）12月16日收于86.57美元，日内一度跌至84.70美元，创52周新低，单周跌幅约15%-19%（各家口径不一）。分析认为主因是比特币价格下滑而非公司自身消息。",
+      "sectors": [
+        "加密资产",
+        "金融"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "sources": [
+        {
+          "name": "Kalkine Media",
+          "url": "https://kalkine.com.au/news/financial/why-has-coinbase-nasdaqcoin-sunk-to-usd-8657-sliding-413-to-a-fresh-52-week-low",
+          "angle": "给出86.57美元收盘价与当日跌幅"
+        },
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/coinbase-shares-fall-hit-fresh-52-week-low-2026-12-15",
+          "angle": "记录前一日(12/15)88.85美元的52周低点，用于对比"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-21",
+      "headline": "通用汽车、希尔顿、金佰利与Medline同日一并纳入纳斯达克100指数",
+      "body": "在同一次12月年度重构中，除Anthropic外，通用汽车（GM）、希尔顿（HLT）、金佰利（KMB）与Medline也一并被纳入纳斯达克100指数；被替换出指数的是Alnylam、CoreWeave、DexCom、Microchip Technology与Old Dominion Freight Line。详见本期必读层『Anthropic纳入纳指100』条目。",
+      "sectors": [
+        "指数基金"
+      ],
+      "tickers": [
+        "GM"
+      ],
+      "sources": [
+        {
+          "name": "FA-mag (Bloomberg Tax转载)",
+          "url": "https://www.fa-mag.com/news/anthropic-to-join-nasdaq-100--paving-way-for-passive-fund-buying-89451.html",
+          "angle": "列出同批纳入与剔除的公司名单"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "周三 12/23",
+      "time": "08:30 ET",
+      "event": "11月个人收入与支出（含PCE物价指数）",
+      "weight": "high",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "name": "BEA 官方发布排期",
+          "url": "https://www.bea.gov/news/schedule?full=1"
+        }
+      ]
+    },
+    {
+      "when": "周四 12/24",
+      "time": "13:00 ET",
+      "event": "美股提前收盘（期权13:15收盘）",
+      "weight": "mid",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "name": "NYSE 官方交易日历",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
+    },
+    {
+      "when": "周五 12/25",
+      "time": "全天",
+      "event": "圣诞节，美股与债市休市",
+      "weight": "low",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "NYSE 官方交易日历",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
+    },
+    {
+      "when": "2027年1月19日",
+      "time": "—",
+      "event": "商务部BIS『远程访问先进半导体』新规公众意见征询期截止",
+      "weight": "low",
+      "date": "2027-01-19",
+      "sources": [
+        {
+          "name": "美国商务部BIS",
+          "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+        }
+      ]
+    },
+    {
+      "when": "2027年1月26-27日",
+      "time": "—",
+      "event": "FOMC议息会议，决议于27日公布",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "联邦储备委员会",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "when": "2027年3月19日",
+      "time": "—",
+      "event": "本轮临时拨款到期，国会需再次就政府资金立法（12月11日参议院以82-14通过临时拨款法案、众议院此前以344-74通过，避免圣诞前停摆）",
+      "weight": "mid",
+      "date": "2027-03-19",
+      "sources": [
+        {
+          "name": "NHPR/NPR联播",
+          "url": "https://www.nhpr.org/politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown"
+        }
+      ]
+    }
+  ],
+  "momentum": {
+    "asof": "2026-12-21",
+    "scanned": 2554,
+    "note": "",
+    "candidates": [
+      {
+        "ticker": "JOYY",
+        "date": "2026-12-21",
+        "stage": "ignition",
+        "close": 86.32,
+        "change_pct": 4.14,
+        "rvol": 2.65,
+        "breakout_age": 0,
+        "ext_ma20": 0.0722,
+        "run_from_base": 0.1979,
+        "note": "JOYY 12/21放量突破，当日涨4.14%，量能2.6倍，刚脱离基底（乖离+7%）。"
+      },
+      {
+        "ticker": "RAL",
+        "date": "2026-12-21",
+        "stage": "ignition",
+        "close": 79.77,
+        "change_pct": 0.71,
+        "rvol": 2.67,
+        "breakout_age": 1,
+        "ext_ma20": 0.1108,
+        "run_from_base": 0.3211,
+        "note": "RAL 突破后次日延续，涨幅收窄至0.71%但量能仍维持2.7倍，距基底已上行32%。"
+      },
+      {
+        "ticker": "KODK",
+        "date": "2026-12-21",
+        "stage": "ignition",
+        "close": 10.2,
+        "change_pct": 0.0,
+        "rvol": 3.27,
+        "breakout_age": 1,
+        "ext_ma20": 0.196,
+        "run_from_base": 0.3802,
+        "note": "KODK 突破次日价格持平但量能放大至3.3倍，收盘价位于当日区间中段，隔夜跳空4.31%。"
+      },
+      {
+        "ticker": "ANGX",
+        "date": "2026-12-21",
+        "stage": "ignition",
+        "close": 5.36,
+        "change_pct": 14.29,
+        "rvol": 2.53,
+        "breakout_age": 0,
+        "ext_ma20": 0.2002,
+        "run_from_base": 0.6687,
+        "note": "ANGX 当日放量突破，大涨14.29%，收在当日区间高位，距基底已上行67%。"
+      },
+      {
+        "ticker": "PAYS",
+        "date": "2026-12-21",
+        "stage": "ignition",
+        "close": 16.55,
+        "change_pct": 10.78,
+        "rvol": 2.66,
+        "breakout_age": 0,
+        "ext_ma20": 0.2901,
+        "run_from_base": 0.8087,
+        "note": "PAYS 当日放量突破大涨10.78%，乖离率达29%，为本批最高，距基底涨幅已超80%。"
+      },
+      {
+        "ticker": "ANIP",
+        "date": "2026-12-21",
+        "stage": "continuation",
+        "close": 76.6,
+        "change_pct": 2.02,
+        "rvol": 1.68,
+        "breakout_age": 0,
+        "ext_ma20": 0.071,
+        "run_from_base": 0.1409,
+        "note": "ANIP 突破首日放量上涨2.02%，量能1.7倍，乖离+7%。"
+      },
+      {
+        "ticker": "CHT",
+        "date": "2026-12-21",
+        "stage": "continuation",
+        "close": 52.71,
+        "change_pct": 0.59,
+        "rvol": 1.08,
+        "breakout_age": 0,
+        "ext_ma20": 0.037,
+        "run_from_base": 0.1664,
+        "note": "CHT 突破首日小幅上涨0.59%，量能温和放大至1.1倍，乖离+4%。"
+      },
+      {
+        "ticker": "DHC",
+        "date": "2026-12-21",
+        "stage": "continuation",
+        "close": 8.26,
+        "change_pct": 3.25,
+        "rvol": 1.86,
+        "breakout_age": 0,
+        "ext_ma20": 0.0778,
+        "run_from_base": 0.2328,
+        "note": "DHC 突破首日放量上涨3.25%，量能1.9倍，乖离+8%。"
+      },
+      {
+        "ticker": "DHR",
+        "date": "2026-12-21",
+        "stage": "continuation",
+        "close": 238.5,
+        "change_pct": 2.29,
+        "rvol": 1.17,
+        "breakout_age": 0,
+        "ext_ma20": 0.0412,
+        "run_from_base": 0.1294,
+        "note": "DHR（丹纳赫）突破首日上涨2.29%，量能温和放大至1.2倍，乖离+4%。"
+      }
+    ]
+  }
+}
