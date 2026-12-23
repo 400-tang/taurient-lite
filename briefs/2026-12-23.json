@@ -1,0 +1,695 @@
+{
+  "date": "2026-12-23",
+  "weekday": "Wednesday",
+  "edition": "周三版",
+  "generated_at": "2026-12-23 06:45 PT",
+  "scanned": 94,
+  "kept": 16,
+  "thesis": "11月PCE数据走热把联储定价重新推向偏鹰：核心同比3.4%创近三年新高，总体3.8%超预期，而距1月27日的下一次FOMC决议已不足五周。国会同时把芯片出口管制打包立法送交总统签署，直接牵动英伟达等公司的对华业务；Anthropic在纳斯达克100首秀即遇重挫，霍尔木兹海峡与红海两线的航运袭击仍在发酵，风险溢价尚未退场。",
+  "tape": {
+    "asof": "最近确认收盘 · 周一 12/21",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,349.16",
+        "change": "+0.66%",
+        "dir": "up"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,017.28",
+        "change": "+0.52%",
+        "dir": "up"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,799.83",
+        "change": "+0.45%",
+        "dir": "up"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "~5.0%",
+        "change": "逼近5%，等待周三PCE",
+        "dir": "up"
+      },
+      {
+        "name": "美元指数 DXY",
+        "value": "~105-106",
+        "change": "21个月高位",
+        "dir": "up"
+      },
+      {
+        "name": "比特币 BTC",
+        "value": "~$45,600",
+        "change": "2026年累计跌约48%",
+        "dir": "down"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-23",
+      "headline": "11月PCE核心通胀同比3.4%创近三年新高，总体3.8%超预期",
+      "sectors": [
+        "宏观",
+        "利率"
+      ],
+      "tickers": [],
+      "body": "美国商务部周三（12/23）8:30 ET公布，11月核心PCE物价指数同比上涨3.4%，高于10月的3.3%，为2023年末以来最高；环比上涨0.2%，较10月的0.3%略有放缓。总体PCE同比上涨3.8%，高于市场预期的3.7%，环比上涨0.1%。同一时间公布的还有三季度GDP终值修正数。联储已于12月9日将联邦基金利率上调25个基点至4.00%-4.25%，这是现任主席沃什（Kevin Warsh）任内的加息动作之一。",
+      "why": "核心读数创近三年新高，说明通胀的粘性比10月更强，联储在1月27日议息会议上继续加息的理由变得更充分，而不是像部分市场参与者此前期待的那样转向观望。",
+      "impact": "全市场 · 利率敏感资产首当其冲",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+          "angle": "给出核心与总体的完整同比、环比数字"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/news/us-core-pce-inflation-seen-easing-slightly-unlikely-to-shift-hawkish-federal-reserve-outlook-202612230830",
+          "angle": "强调即便读数如期，联储鹰派基调也不会因此改变"
+        },
+        {
+          "name": "investingLive",
+          "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+          "angle": "逐项核对核心数字与一致预期的对比"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美债",
+          "direction": "down",
+          "conviction": "high",
+          "note": "10年期收益率周一已重回5%附近，热读数会把加息定价进一步推高，压低债券价格。"
+        },
+        {
+          "asset_class": "美元",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "美元指数已处于21个月高位，加息预期升温会继续支撑利差交易买盘。"
+        },
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "总体超预期对估值是利空，但核心数字与预期一致，指数层面的反应可能分化而非单边下跌。"
+        },
+        {
+          "asset_class": "加密资产",
+          "direction": "down",
+          "conviction": "medium",
+          "note": "流动性收紧预期升温，叠加比特币本身已连续承压，热数据会进一步压制风险偏好。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "各家对核心3.4%、总体3.8%的数字口径一致，分歧只在措辞强度：FXStreet强调联储不会因此转鸽，其余几家侧重数字本身与历史对比。"
+      },
+      "history": {
+        "summary": "通胀粘性在过去几个月持续超出年初的降息预期，联储已经从讨论降息转为连续加息，12月9日是年内最新一次。",
+        "timeline": [
+          {
+            "when": "10月",
+            "event": "核心PCE同比3.3%（9月为3.1%），已高于当时的市场预期"
+          },
+          {
+            "when": "12/9",
+            "event": "联储如期加息25个基点至4.00%-4.25%，沃什主持的首次重大决议之一"
+          },
+          {
+            "when": "12/21",
+            "event": "10年期收益率重回5%附近，美元指数升至21个月高位，市场等待本次PCE"
+          },
+          {
+            "when": "12/23",
+            "event": "11月核心PCE升至3.4%，创2023年末以来新高"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-21",
+      "headline": "Anthropic（ANT）纳斯达克100首秀即遇重挫，各家跌幅口径不一",
+      "sectors": [
+        "科技",
+        "AI"
+      ],
+      "tickers": [
+        "ANT"
+      ],
+      "body": "Anthropic股票周一（12/21）开盘前正式被快速纳入纳斯达克100指数，此前上周五收于历史新高155.07美元（六个交易日累计涨约33%）。但首个交易日股价即明显下跌，不同信源给出的跌幅口径从约6.24%到超过11%不等；分析师估计被动跟踪纳斯达克100的基金需要买入约120亿至190亿美元不等的股票来完成调仓。",
+      "why": "这是IPO后估值连续六个交易日狂奔之后的第一次真实承压测试，跌幅口径的分歧本身说明市场对这只新成分股的定价还很不稳定，被动资金的买盘并没有托住股价。",
+      "impact": "个股 · 不构成大盘层面信号",
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/why-anthropic-stock-is-down-today/",
+          "angle": "给出盘中6.24%跌幅与具体价位"
+        },
+        {
+          "name": "Cryptobriefing",
+          "url": "https://cryptobriefing.com/anthropic-shares-slide-nasdaq-100-debut/",
+          "angle": "称首日跌幅超过11%"
+        },
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/anthropic-ant-stock-155-monday-nasdaq-100-debut-after-33-percent-run-bull-170-bear-137/",
+          "angle": "交代纳入前六个交易日33%的涨幅背景"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
+          "angle": "给出IPO定价83美元/股与11/19首日交易的时间线"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "单一新成分股的波动，不代表纳斯达克100整体方向，但会轻微影响跟踪基金的调仓损益。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对跌幅的具体数字分歧明显（6.24% vs 超过11%），可能是取样时点不同所致，但也说明这只股票当天盘中波动本身就很剧烈。"
+      },
+      "history": {
+        "summary": "从IPO到被快速纳入指数只用了约四周半，纳斯达克方面今年类似的35次成分股调整中，只有12次新成分股首日上涨，平均5日跌幅约3%。",
+        "timeline": [
+          {
+            "when": "11/19",
+            "event": "Anthropic以83美元/股定价IPO并首日挂牌，融资约813亿美元，估值约1.5万亿美元"
+          },
+          {
+            "when": "12/18",
+            "event": "六个交易日累计涨约33%，收于历史新高155.07美元"
+          },
+          {
+            "when": "12/21",
+            "event": "正式纳入纳斯达克100并于首日大跌"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-21",
+      "headline": "霍尔木兹海峡袭击未歇：伊朗与美方对海峡通行状态的说法相互对立",
+      "sectors": [
+        "地缘",
+        "能源",
+        "宏观"
+      ],
+      "tickers": [],
+      "body": "英国海事贸易行动处（UKMTO）确认，12月20日晚21:45左右（UTC），一艘散货船与一艘油轮在霍尔木兹海峡先后遭不明弹药击中；联合海事信息中心（JMIC）最新一期预警（覆盖至12/20）仍将该区域威胁等级维持在「严重」。过去一周（12/10-12/16）海峡通行量仅为危机前基准的约20%（七天内查证通行174艘次），12月16日单日曾有多达8艘油轮遭袭。伊朗方面宣称海峡实质上已被切断，而美方则坚称商业通行并未中断，双方说法直接对立。",
+      "why": "双方对海峡通行状态的说法直接矛盾，而不是口径上的细微差异，这种事实层面的对立比以往任何一次表态都更难被市场简单定价，油轮保险与绕行成本会继续抬升，不管最终通行数据站在哪一边。",
+      "impact": "能源、航运 · 债券、航空承压",
+      "sources": [
+        {
+          "name": "Seatrade Maritime",
+          "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims",
+          "angle": "直接记录双方对海峡通行状态的对立表态"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/world/mena/irgc-harassment-persists-in-hormuz-shipping-remains-subdued-maritime-monitor-says-1.500790651",
+          "angle": "给出七天通行量174艘次与20%基准的具体数字"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "大宗商品",
+          "direction": "up",
+          "conviction": "high",
+          "note": "通行量仍只有危机前的约20%，供给端风险溢价难以消退，即便现货价格本身受供给过剩压制而偏软。"
+        },
+        {
+          "asset_class": "美债",
+          "direction": "down",
+          "conviction": "medium",
+          "note": "能源端的通胀风险与本身已经偏鹰的联储定价叠加，压低债券价格上行空间。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "down",
+          "conviction": "medium",
+          "note": "能源净进口的亚欧市场对海峡中断的敞口高于美国。"
+        },
+        {
+          "asset_class": "美股",
+          "direction": "none",
+          "conviction": "low",
+          "note": "此轮升级尚未在美股大盘层面观察到明确的同步反应。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "伊朗方面宣称海峡实质已被切断，美方则坚称商业通行未受影响；这不是媒体解读的分歧，而是冲突双方对同一事实的直接对立陈述。"
+      },
+      "history": {
+        "summary": "这轮海峡袭击已持续约数月，11月特朗普曾表示对伊朗采取新一轮军事行动的决定可以推迟到2027年后，但海上袭击与通行量塌陷并未因此缓解。",
+        "timeline": [
+          {
+            "when": "11月",
+            "event": "特朗普表示对伊朗采取新一轮军事行动的决定可以推迟到年后，同时维持海上封锁与经济施压"
+          },
+          {
+            "when": "12/16",
+            "event": "单日多达8艘油轮遭袭，为冲突以来最密集的一天之一"
+          },
+          {
+            "when": "12/10-12/16",
+            "event": "七天内海峡通行量查证为174艘次，约为危机前基准的20%"
+          },
+          {
+            "when": "12/20晚",
+            "event": "一艘散货船与一艘油轮再遭不明弹药击中"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "must-read",
+      "published": "2026-12-21",
+      "headline": "美国会通过芯片出口管制法案并送交特朗普签署",
+      "sectors": [
+        "半导体",
+        "宏观"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "body": "美国众议院12月21日以331票对0票通过一项打包立法，合并了此前的AI Overwatch Act、Chip Security Act与MATCH Act，要求对先进芯片的流向进行定位追踪、加重出口违规的民事处罚，并限制向中国出售先进制程所需的芯片制造设备；参议院此前一天已无异议通过同一版本，法案现已送交总统特朗普签署，白宫截至投票时尚未表态是否签字。欧盟与荷兰政府已对法案的域外管辖效力表示反对。",
+      "why": "这是国会首次把芯片流向追踪、设备出口限制等多项措施打包立法而非停留在行政命令层面，一旦总统签署生效，会直接改变英伟达、AMD等公司对华业务与设备供应商（如阿斯麦）的合规成本结构。",
+      "impact": "半导体板块 · 对华业务敞口公司首当其冲",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+          "angle": "给出331-0的具体投票结果"
+        },
+        {
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/sci-tech/article/us-senate-house-approve-chips-export-control-legislation-send-bill-to-trump/",
+          "angle": "说明参众两院均已通过、法案已送交总统"
+        },
+        {
+          "name": "Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html",
+          "angle": "点出法案对英伟达等公司的直接影响"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "对华业务敞口较大的半导体设备与芯片公司短期承压，但法案本身尚待总统签署，不确定性仍未完全消除。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "各家对331-0的投票结果与参议院已先行无异议通过这一事实口径一致，分歧只在对法案长期影响的解读角度。"
+      }
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "标普500连涨四日至7349点，距12月低点已反弹约7%",
+      "sectors": [
+        "大盘"
+      ],
+      "tickers": [],
+      "body": "周一（12/21）标普500收涨0.66%至7,349.16点，纳斯达克综合指数涨0.52%至25,017.28点，道指涨0.45%至49,799.83点，三大指数连续第四个交易日上涨，带动标普500月内转正，并较12月中旬一度跌至6,893点的阶段性低点反弹约7%。",
+      "why": "这波反弹发生在联储仍处加息周期、本周三又有PCE数据公布的背景下，说明短期资金更愿意押注「坏消息已被定价」，而不是等数据落地后再入场。",
+      "impact": "全市场",
+      "sources": [
+        {
+          "name": "StockMarketWatch",
+          "url": "https://stockmarketwatch.com/digest/2026-12-21",
+          "angle": "给出三大指数当日收盘点位与涨跌幅"
+        },
+        {
+          "name": "TheStreet Pro",
+          "url": "https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead",
+          "angle": "强调是大盘股带动了这轮反弹，并抹平了12月的跌幅"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "美元指数守在21个月高位，10年期收益率逼近5%",
+      "sectors": [
+        "利率",
+        "外汇"
+      ],
+      "tickers": [],
+      "body": "12月9日联储加息落地后，美元指数一度升至约105.76的21个月高位；周一（12/21）10年期美债收益率的市场报价重回5%附近，市场正等待周三的PCE数据对加息路径作进一步确认。",
+      "why": "美元与收益率都已经把12月加息计入，真正的变量是PCE之后市场如何重新定价1月27日的决议，这组数字是读懂本周三反应的基准线。",
+      "impact": "利率、外汇市场",
+      "sources": [
+        {
+          "name": "Briefs",
+          "url": "https://www.briefs.co/news/10-year-treasury-yield-retakes-5-ahead-of-wednesday-s-pce-re/",
+          "angle": "给出10年期收益率重回5%的具体时间点"
+        },
+        {
+          "name": "FXStreet",
+          "url": "https://www.fxstreet.com/analysis/us-dollar-may-need-more-than-fed-hikes-for-another-sustained-rally-202612211716",
+          "angle": "提出美元仅靠加息预期难以持续走强的观点"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "HBM供给持续吃紧，三星预计2027年反超SK海力士，TrendForce警告合约价或涨70%-140%",
+      "sectors": [
+        "半导体"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "body": "市场研究机构Counterpoint预计，三星电子将在2027年HBM出货份额上反超SK海力士，前者份额升至约40%、后者降至约37%；SK海力士2026年仍以约46%领先。TrendForce同时警告，2027年HBM合约价可能在供给持续受限的背景下上涨70%-140%。",
+      "why": "HBM是AI服务器绕不开的瓶颈环节，价格与份额格局的变化会直接传导到英伟达、AMD等芯片厂商的成本结构与交付节奏。",
+      "impact": "半导体供应链",
+      "sources": [
+        {
+          "name": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261221/samsung-forecast-to-overtake-sk-hynix-in-global-hbm-market-in-2027",
+          "angle": "给出三星与SK海力士2026、2027年份额的具体预测数字"
+        },
+        {
+          "name": "Herald Corp",
+          "url": "https://biz.heraldcorp.com/article/10852833",
+          "angle": "引用TrendForce对2027年HBM合约价涨幅的预警"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "比特币持续承压于4.6万美元附近，2026年累计跌约48%",
+      "sectors": [
+        "加密资产"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "body": "比特币周末以来持续在4.5万至4.65万美元区间震荡，较2025年末水平累计下跌约48%，为2022年以来表现最差的一年；现货比特币ETF近期持续净流出。",
+      "why": "加密资产对流动性预期的敏感度高，联储持续加息的背景叠加ETF资金流出，是理解COIN等相关股票近期走弱的背景之一。",
+      "impact": "加密资产板块",
+      "sources": [
+        {
+          "name": "FinanceFeeds",
+          "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/",
+          "angle": "给出2026年累计跌幅与当周ETF净流出规模"
+        },
+        {
+          "name": "BBN Times",
+          "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas",
+          "angle": "描述节前市场情绪处于「极度恐惧」区间"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "微软纳德拉撰文：AI可能推高所有人的网络安全成本",
+      "sectors": [
+        "科技",
+        "AI"
+      ],
+      "tickers": [
+        "MSFT"
+      ],
+      "body": "微软CEO纳德拉周日（12/20）撰文警告，AI技术的扩散可能让网络安全防护成本在未来普遍上升，文中同时提到Azure业务保持较高增速、商业订单积压规模可观，但未给出当日股价层面的具体反应。",
+      "why": "这是微软管理层少见地把AI的负外部性（安全成本）与自家云业务增长放在同一篇文章里讨论，释放出「增长与风险并存」的信号，而不是单纯的业务喊话。",
+      "impact": "个股 · 云计算板块",
+      "sources": [
+        {
+          "name": "247wallst",
+          "url": "https://247wallst.com/investing/2026/12/21/microsoft-backs-openai-and-anthropic-as-nadella-warns-ai-could-cost-everyone-more-for-cybersecurity/",
+          "angle": "完整转述纳德拉原文的核心论点"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "24/7 Wall St维持博通、美光、新思科技买入评级并上调目标价",
+      "sectors": [
+        "半导体"
+      ],
+      "tickers": [
+        "AVGO"
+      ],
+      "body": "24/7 Wall St周一将博通、美光科技与新思科技均维持买入评级：给博通的12个月目标价为456.97美元（较388.48美元现价有上行空间），给美光的目标价为1,007.62美元（较776.67美元现价）。文中同时提到美光当日曾因财报后反应走弱。",
+      "why": "这是对AI基础设施链条（定制芯片、存储、EDA工具）三个细分环节的同时表态，反映分析师仍把AI资本开支周期看作尚未结束的主题。",
+      "impact": "半导体板块",
+      "sources": [
+        {
+          "name": "247wallst",
+          "url": "https://247wallst.com/investing/2026/12/21/these-3-stocks-could-be-bigger-winners-than-investors-expect/",
+          "angle": "给出三只股票各自的目标价与现价对比"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "worth-knowing",
+      "published": "2026-12-21",
+      "headline": "日本央行12月加息于本周一生效，政策利率升至1.5%创31年新高",
+      "sectors": [
+        "宏观",
+        "外汇"
+      ],
+      "tickers": [],
+      "body": "日本央行12月18日宣布加息25个基点至1.5%的决定已于12月21日正式生效，这是日本央行年内第三次加息，为1995年以来最高水平，也是37年来首次单一年内三次加息；当时投票结果为7比2，日元汇率反应平淡。",
+      "why": "日本央行持续收紧会逐步削弱日元融资套利交易的吸引力，一旦套利仓位出现规模性平仓，可能对全球风险资产的流动性产生外溢影响。",
+      "impact": "全球利率与汇率市场",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+          "angle": "给出加息幅度、投票比例与生效日期"
+        },
+        {
+          "name": "日本银行官网",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "angle": "央行自己发布的决议原文"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "worth-knowing",
+      "published": "2026-12-20",
+      "headline": "胡塞武装袭击沙特吉赞港码头，联军称致1人死亡",
+      "sectors": [
+        "地缘",
+        "能源"
+      ],
+      "tickers": [],
+      "body": "沙特领导的联军12月20日（周日）表示，也门胡塞武装袭击了沙特吉赞港的一处码头设施，造成1人死亡、2人受伤；胡塞武装此前曾警告将针对沙特红海港口发动攻击，以回应联军此前对也门拉斯伊萨港的打击。",
+      "why": "这把红海/也门方向的袭击与霍尔木兹海峡方向的袭击并列成了同时发酵的两条战线，分散了市场原本只盯着霍尔木兹一个点的注意力。",
+      "impact": "地缘风险 · 能源板块",
+      "sources": [
+        {
+          "name": "Tribune",
+          "url": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+          "angle": "转述联军方面的伤亡说法"
+        },
+        {
+          "name": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/667117/saudi-arabia/coalition-houthi-militia-attack-pier-at-jazan-port",
+          "angle": "本地官方媒体对码头设施受损情况的描述"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-20",
+      "headline": "沙特联军称胡塞无人机同日袭击吉达液化石油气设施",
+      "sectors": [
+        "地缘",
+        "能源"
+      ],
+      "tickers": [],
+      "body": "同一周末，沙特联军表示胡塞武装还出动无人机袭击了红海城市吉达的一处液化石油气设施，与吉赞港码头遇袭为同一轮升级行动的一部分。",
+      "why": "",
+      "impact": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+          "angle": ""
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-21",
+      "headline": "克里姆林宫：希望新年假期后恢复俄乌美三方会谈",
+      "sectors": [
+        "地缘"
+      ],
+      "tickers": [],
+      "body": "俄乌双方已同意在圣诞节（12/24-26）、新年（12/31-1/2）与东正教圣诞节（1/6-8）期间各自实施短暂停火；俄总统新闻秘书佩斯科夫12月21日表示，莫斯科希望在假期结束后恢复与美国、乌克兰的三方会谈，并对美方持续斡旋表示欢迎。",
+      "why": "",
+      "impact": "",
+      "sources": [
+        {
+          "name": "Free Press Journal",
+          "url": "https://freepressjournal.in/world/russia-welcomes-us-mediation-eyes-fresh-trilateral-ukraine-peace-talks-after-christmas-new-year-holiday-ceasefires",
+          "angle": ""
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-21",
+      "headline": "SpaceX「星舰」第16次试飞周一重新尝试发射",
+      "sectors": [
+        "科技"
+      ],
+      "tickers": [],
+      "body": "SpaceX原计划12月20日进行的「星舰」第16次试飞因故推迟，于12月21日（周一）重新尝试发射，这次飞行测试助推器返回发射塔回收。",
+      "why": "",
+      "impact": "",
+      "sources": [
+        {
+          "name": "RTTNews",
+          "url": "https://www.rttnews.com/3724570/spacex-flight-16-of-starship-to-launch-on-monday.aspx",
+          "angle": ""
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "tier": "noise",
+      "published": "2026-12-20",
+      "headline": "德黑兰西郊汽车爆炸致2人死亡，伊朗媒体称为「定点暗杀」",
+      "sectors": [
+        "地缘"
+      ],
+      "tickers": [],
+      "body": "12月20日（周日）德黑兰以西萨法达什特地区发生汽车爆炸，造成2人死亡，其中包括一名伊朗科技企业的高级专家及其司机；伊朗官方背景媒体称这是一起「定点暗杀」，但地方官员称说法尚未证实，伊朗官方也未正式认定责任方。",
+      "why": "",
+      "impact": "",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+          "angle": ""
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "周四 12/24",
+      "time": "13:00 ET提前收盘",
+      "event": "平安夜，纽交所与纳斯达克提前至13:00 ET收盘",
+      "weight": "mid",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "name": "NYSE",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
+    },
+    {
+      "when": "周五 12/25",
+      "time": "全天",
+      "event": "圣诞节，美股与债市休市",
+      "weight": "high",
+      "date": "2026-12-25",
+      "sources": [
+        {
+          "name": "NYSE",
+          "url": "https://www.nyse.com/trade/hours-calendars"
+        }
+      ]
+    },
+    {
+      "when": "周二-周三 1/26-1/27",
+      "time": "14:00 ET",
+      "event": "2027年首次FOMC利率决议（会议为1/26-27两天，决议公布于1/27）",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        },
+        {
+          "name": "MNI Markets",
+          "url": "https://www.mnimarkets.com/articles/mni-federal-reserve-sets-2027-fomc-meeting-schedule-1757093400287"
+        }
+      ]
+    },
+    {
+      "when": "1/10",
+      "time": "",
+      "event": "美中贸易休战原定到期日，双方已表态将延长",
+      "weight": "mid",
+      "date": "2027-01-10",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+        }
+      ]
+    },
+    {
+      "when": "1/18",
+      "time": "",
+      "event": "FDIC稳定币新规（GENIUS法案配套）生效",
+      "weight": "low",
+      "date": "2027-01-18",
+      "sources": [
+        {
+          "name": "Troutman Pepper",
+          "url": "https://www.troutman.com/insights/digital-assets-blockchain-newsletter-december-17-2026/"
+        }
+      ]
+    },
+    {
+      "when": "2/8",
+      "time": "",
+      "event": "CFTC「预测市场公共利益认定」新规生效",
+      "weight": "low",
+      "date": "2027-02-08",
+      "sources": [
+        {
+          "name": "Cryptobriefing",
+          "url": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
+        }
+      ]
+    }
+  ]
+}
