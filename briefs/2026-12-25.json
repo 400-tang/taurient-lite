@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-25",
+  "weekday": "Friday",
+  "edition": "周五版（圣诞节，美股休市）",
+  "generated_at": "2026-12-25 07:10 PT",
+  "scanned": 100,
+  "kept": 15,
+  "thesis": "今天圣诞节美股与债市全天休市，没有现场交易。假期窗口里真正落地的是两件悬了几天的大事：美方首次给出贸易休战新到期日（2027年7月10日），但芯片出口法案仍悬而未决——特朗普最晚要在1月1日表态，这正是上周芯片股巨幅波动（叠加S&P下调英伟达信用评级）的根源。乌克兰圣诞停火已生效，但停火前夜俄军的大规模袭击提醒市场，停火能不能真正落地仍是未知数。",
+  "tape": {
+    "asof": "最近确认收盘 · 周三 12/23（12/24为提前至13:00 ET的半日市，收盘数据尚未找到可核实报道；12/25全天休市）",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,378.44",
+        "change": "+0.82%，创12/3以来新高",
+        "dir": "up"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,028.96",
+        "change": "+1.14%，创11/13以来新高",
+        "dir": "up"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,106.46",
+        "change": "+0.65%，站上5万点",
+        "dir": "up"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "~5.0%",
+        "change": "12月在4.84%-5.02%区间波动，数据源口径不一",
+        "dir": "up"
+      },
+      {
+        "name": "美元指数 DXY",
+        "value": "~106.4",
+        "change": "21个月高位附近",
+        "dir": "up"
+      },
+      {
+        "name": "比特币 BTC",
+        "value": "~$47,200",
+        "change": "12/23数据，2026年累计跌幅仍接近50%",
+        "dir": "down"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-23",
+      "headline": "贝森特宣布美中贸易休战再延长6个月，新到期日定为2027年7月10日",
+      "sectors": ["宏观", "贸易"],
+      "tickers": [],
+      "body": "财政部长贝森特与贸易代表格里尔12月23日（周三）宣布，美中两国已同意将「布宜诺斯艾利斯/釜山协议」下的贸易休战再延长6个月，新到期日为2027年7月10日；此前的到期日是2027年1月10日（该日期本身也是9月那次两个月延期的结果）。两人将这次延期部分归功于特朗普与习近平12月15日在迈阿密的晚宴会面。中方此前已于12月17-18日表态会推进延长，但一直没有公布具体期限——这次是美方率先给出确切新到期日。报道同时提到，稀土供应与芯片出口等争议议题仍未解决。",
+      "why": "此前市场只知道「会延长」，不知道延到哪天；这次美方首次给出确切日期，把一个悬而未决的尾部风险从「未知期限」变成「已知期限」，是12/23芯片股等风险资产反弹的部分支撑。",
+      "impact": "整体风险偏好 · 对华敞口公司（芯片、消费电子）情绪支撑",
+      "sources": [
+        {
+          "name": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+          "angle": "美国政府方面宣布，由贝森特和格里尔对外说明"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://stocktitan.net/articles/us-china-trade-truce-extended-july-10-2027",
+          "angle": "直接以「延长至2027年7月10日」为标题"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://freemalaysiatoday.com/category/highlight/2026/12/24/us-china-extend-trade-truce-until-july-10-says-bessent",
+          "angle": "12/24转引贝森特表态，确认新到期日"
+        },
+        {
+          "name": "Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/news/nation-world/china-extending-trade-truce-united-states-20261217.html",
+          "angle": "12/17中方表态会延长但未给出期限，作为对照背景"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "贸易不确定性下降，是12/23芯片股反弹、纳指创新高的部分驱动力。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "up",
+          "conviction": "low",
+          "note": "对华供应链依赖较高的亚欧市场情绪同步改善，但幅度有限。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "各家对「延长6个月、新到期日7月10日」的表述一致，差异只在对特朗普-习近平迈阿密晚宴的归因强调程度不同。"
+      },
+      "history": {
+        "summary": "这是休战今年的第二次延期，窗口一路从11月10日推到1月10日，再推到7月10日。",
+        "timeline": [
+          {"when": "9/23", "event": "休战从11月10日延长至2027年1月10日"},
+          {"when": "12/15", "event": "特朗普与习近平在迈阿密晚宴会面"},
+          {"when": "12/17-18", "event": "中方表态会推进延长，但未给出期限"},
+          {"when": "12/23", "event": "美方宣布延长6个月至2027年7月10日"}
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-24",
+      "headline": "旧闻最新进展：芯片出口法案仍悬而未决，特朗普最晚须在1月1日前处理",
+      "sectors": ["半导体", "宏观", "监管"],
+      "tickers": ["NVDA", "AMD", "AVGO"],
+      "body": "参议院12月20日无异议通过《2026年出口管制现代化法案》(S.6088)，众议院12月21日以331:0通过，法案同日送达白宫。按宪法，总统须在10天内（不含周日）签署或退回法案，否则若国会届时仍在开会，法案将自动生效成为法律；这一期限落在2027年1月1日。法案整合了AI Overwatch Act、芯片位置核验机制(Chip Security Act)与MATCH Act的条款，禁止向特定中国实体出售最高端数据中心AI芯片（据报道包括英伟达Blackwell这一档），并要求对关键芯片制造设备的对华出口实行许可。特朗普12月22日对记者只说了「看看再说」(We'll see)，并向《华尔街日报》表示该法案可能让芯片股「大幅下跌」。截至12月24日，白宫与国会方面均未公开确认最终处理方式，各家报道对「不签署是否等同自动生效」还是可能构成「口袋否决」存在分歧。",
+      "why": "这把「国会立法通过、等总统走流程」的程序性叙事，变成了一个真正悬而未决的政治决策——总统本人公开暗示有保留，而这正是过去一周半导体板块巨幅波动的核心变量。无论最终结果如何，1月1日这个期限都是市场假期后第一周必须面对的已知节点。",
+      "impact": "半导体板块 · 对华出口链条 · 法案最终走向仍悬而未决",
+      "sources": [
+        {
+          "name": "Korea Times（EXPLAINER）",
+          "url": "https://www.koreatimes.co.kr/world/20261224/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
+          "angle": "以「签署、否决或不作为」三种法律路径解释程序，并提到部分解读认为特朗普倾向否决"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+          "angle": "强调特朗普称法案是贸易战风险，把1月1日列为处理期限"
+        },
+        {
+          "name": "ABC7（AP稿）",
+          "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/",
+          "angle": "特朗普对签署态度不明确，原话「We'll see」"
+        },
+        {
+          "name": "Daily Caller",
+          "url": "https://dailycaller.com/2026/12/23/trump-noncommittal-signing-ai-chip-export-bill-passed-unanimously-congress",
+          "angle": "12/23稿件确认截至当日特朗普仍未表态"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "半导体板块对结果的不确定性仍是本周波动的主要来源，指数层面方向不明。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "down",
+          "conviction": "medium",
+          "note": "法案的域外管辖条款(MATCH Act)已引发欧盟与荷兰的正式反对，相关欧洲设备股承压。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对国会表决结果口径一致(331:0)，但对特朗普「看看再说」应如何解读存在分歧：部分解读认为他倾向否决，也有报道强调「可能大幅下跌」只是警告性措辞而非否决信号。"
+      },
+      "history": {
+        "summary": "法案从两院几乎全票通过到总统公开表态保留，只用了三天；截至12/24，1月1日的法定期限仍未解。",
+        "timeline": [
+          {"when": "12/20", "event": "参议院无异议通过"},
+          {"when": "12/21", "event": "众议院331:0通过，法案送达白宫"},
+          {"when": "12/22", "event": "特朗普称「看看再说」，警告法案可能让芯片股大幅下跌"},
+          {"when": "12/24", "event": "白宫与国会均未确认最终处理方式，1月1日期限临近"}
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-23",
+      "headline": "乌克兰圣诞停火自昨晚生效：停火前夜俄军大规模空袭致17-19人死亡",
+      "sectors": ["地缘"],
+      "tickers": [],
+      "body": "俄国防部宣布的首段圣诞停火窗口为基辅时间12月23日23:01至12月25日23:01（另有信源给出莫斯科时间12月24日00:01至12月26日00:01的说法，口径不完全一致），后续还有12月30日至1月1日、1月5日至1月7日两段。但就在停火生效前几小时，俄军12月23日对乌克兰多城发动了大规模导弹与无人机袭击：美联社统计至少17人死亡，其他媒体统计为至少19人，仅基辅一地就有7人遇难。泽连斯基称俄方当天发射了36枚弹道导弹、40余枚巡航及空射导弹、240余架攻击无人机，袭击目标包括能源、供暖、供水和物流设施，称此举「愤世嫉俗」。克里姆林宫发言人佩斯科夫回应称停火协议「仍然有效」。截至发稿，尚未见到可核实的报道说明停火正式生效后（12月23日23:01之后）是否已被违反——今天(12/25)停火仍在第一段窗口内。",
+      "why": "此前的复活节停火、能源停火等多次类似协议最终都出现过双方互相指责违反的情况，这次停火能否真正落地仍是未知数；停火生效前的这波袭击规模，也说明双方对「停火」窗口本身的理解仍有分歧。",
+      "impact": "地缘风险溢价 · 对能源与避险资产的传导取决于停火能否真正落地",
+      "sources": [
+        {
+          "name": "ABC News（美联社通稿）",
+          "url": "https://abcnews.com/Business/wireStory/hourslong-russian-barrage-eve-christmas-ceasefire-kills-17-139145296",
+          "angle": "以美联社口径报道死亡17人，是较低的统计"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/23/russia-pounds-ukraine-with-missiles-and-drones-all-day-long-right-before-christmas-ceasefire-begins-seven-killed-in-kyiv-alone",
+          "angle": "突出基辅单城7人死亡，强调俄方整日持续打击"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+          "angle": "强调停火开始前俄方仍在进行大规模袭击，给出基辅时间23:01的停火起点"
+        },
+        {
+          "name": "The Moscow Times",
+          "url": "https://themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+          "angle": "同日俄罗斯境内也遭无人机打击，呈双向攻击格局"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "大宗商品",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "停火若真正落地理论上利空油价的供给风险溢价，但停火前的袭击规模说明局势仍不稳定，传导方向暂不明确。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "美联社统计死亡17人，Meduza以基辅单城7人死亡为切入点强调当日打击强度；克里姆林宫坚持停火协议「仍然有效」，与乌方「愤世嫉俗」的指责形成对照。"
+      },
+      "history": {
+        "summary": "这是本月第二次宣布的假期停火安排，此前类似停火多次被双方互相指责违反。",
+        "timeline": [
+          {"when": "12/14", "event": "俄方同意追加天主教/新教圣诞节(12/24-26)停火段"},
+          {"when": "12/23 白天", "event": "停火生效前，俄军大规模空袭致17-19人死亡"},
+          {"when": "12/23 23:01（基辅时间）", "event": "首段圣诞停火窗口开始"}
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "must-read",
+      "published": "2026-12-23",
+      "headline": "芯片股本周过山车：英伟达、AMD周二重挫，周三部分反弹",
+      "sectors": ["半导体", "美股"],
+      "tickers": ["NVDA", "AMD", "AVGO"],
+      "body": "受芯片出口管制法案送交总统签字的消息影响，英伟达12月22日收跌约4.6%至134.93美元，AMD当日重挫约8%（盘前一度跌超7%），博通跌超3%，半导体板块整体普跌，结束了此前四个交易日的连续反弹。部分报道将英伟达当日的跌幅同时归因于Cathie Wood旗下ARK基金减持约4900万美元英伟达股票，当天稍晚S&P还下调了英伟达的信用评级（详见本简报第9条）。12月23日，受美中贸易休战延长消息提振，英伟达盘中一度反弹约2.7%-2.9%至138美元附近，带动芯片股整体回升，推动纳指当日上涨1.1%创11月以来新高。英伟达自10月6日历史高点以来一度跌去近一半市值，这一更长期的下跌还与其CEO黄仁勋12月初在参议院听证会上就芯片走私问题接受质询等争议有关，但那些事件发生在12月上旬，已超出本次简报3天的时效窗口，这里仅作背景说明，不作为今天的新闻收录。",
+      "why": "芯片出口法案的最终走向（签署、否决或自动生效）仍未落定，这意味着本周的反弹更多是「不确定性暂时缓解」而非「利空出尽」，法案结果一旦明朗，芯片股的波动大概率会重演。",
+      "impact": "半导体板块 · NVDA/AMD/AVGO · 波动性预计持续到法案结果明朗",
+      "sources": [
+        {
+          "name": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/amd-shares-fall-us-chip-export-control-bill-1881550",
+          "angle": "给出AMD当日跌幅约8%的具体数字"
+        },
+        {
+          "name": "TIKR",
+          "url": "https://www.tikr.com/blog/amd-sinks-8-as-chip-export-bill-clears-house-331-0-most-sweeping-export-control-legislation-in-history",
+          "angle": "把跌幅与众议院331:0表决直接挂钩"
+        },
+        {
+          "name": "Journal Arta",
+          "url": "https://journalarta.com/en/2026/12/23/nvidia-slides-4-60-as-cathie-woods-reported-sales-near-49-million/",
+          "angle": "把英伟达跌幅同时归因于Cathie Wood减持"
+        },
+        {
+          "name": "CommBank Newsroom",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html",
+          "angle": "报道12/23芯片股反弹带动大盘走高"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "high",
+          "note": "半导体板块本周深跌后部分反弹，指数层面方向取决于法案结果，波动性是确定的。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "多数报道把12/22的跌幅归因于法案本身的不确定性，Journal Arta则突出Cathie Wood减持这一个股层面因素，两者并不互斥但侧重点不同。"
+      },
+      "history": {
+        "summary": "英伟达自10月6日历史高点以来一度跌去近一半市值，12月上旬还因CEO黄仁勋在参议院听证会上就芯片走私问题接受质询及相关个人争议承压，法案送签只是近期这轮抛压的最新一棒（相关争议已超时效窗口，仅作背景）。"
+      }
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-22",
+      "headline": "继荷兰、ASML之后，欧盟委员会也正式反对芯片法案域外管辖效力",
+      "sectors": ["半导体", "地缘"],
+      "tickers": [],
+      "body": "欧盟委员会12月21-22日表态称，美方芯片法案中的域外管辖条款「违背了伙伴间应有的原则，不能被视为亲密伙伴之间的恰当做法」；欧盟方面认同美方防止技术外流的目标，但反对其采用的手段，并表示若有必要将采取措施保护自身合法利益，不排除贸易反制。官员强调出口许可权限留在欧盟成员国手中。这是继荷兰政府（称法案「不必要且不明智」）与ASML（警告法案可能加剧全球芯片供应短缺）之后，反对声浪从企业、成员国上升到欧盟机构层面。据报道法案给予盟友150天合规期，否则美方将对相关工具的销售与维护实施制裁。",
+      "why": "反对声浪已经从企业（ASML）、成员国（荷兰）上升到欧盟整体层面，说明法案的落地执行可能面临跨大西洋的法律与外交摩擦，而不只是企业层面的供应链调整。",
+      "impact": "欧洲半导体设备产业链 · 跨大西洋贸易关系",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
+          "angle": "欧盟委员会层面的正式表态"
+        },
+        {
+          "name": "EUobserver",
+          "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china/",
+          "angle": "欧盟不排除贸易反制手段"
+        },
+        {
+          "name": "DutchNews.nl",
+          "url": "https://www.dutchnews.nl/2026/12/jetten-slams-us-chip-bill-as-congress-backs-asml-curbs/",
+          "angle": "荷兰首相称法案「不必要且不明智」"
+        },
+        {
+          "name": "Bloomberg Government",
+          "url": "https://news.bgov.com/artificial-intelligence/asml-warns-chip-industry-to-face-knock-on-effect-from-us-curbs",
+          "angle": "ASML警告法案可能加剧全球芯片供应短缺"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-23",
+      "headline": "油价两日反向：海湾油轮遇袭推高布伦特，特朗普排除对伊即时军事行动后回落",
+      "sectors": ["大宗商品", "地缘"],
+      "tickers": [],
+      "body": "布伦特原油12月22日因海湾油轮遇袭及胡塞武装声称袭击沙特能源设施，大涨3.6%收于93美元上方，为近三周高点。这是12月以来霍尔木兹海峡及周边海域一连串油轮袭击事件的延续——据此前报道，12月16-17日曾出现单日至少8艘船只遇袭、创本轮冲突以来最高纪录，UKMTO称海峡通行量已降至战前基准的约两成。12月23日，特朗普表示暂无对伊朗采取即时军事行动的计划，油价结算回落，路透报道跌幅约3%，彭博口径为跌2.6%至91.45美元。IEA此前预计2027年全球原油供应将比需求多出约250万桶/日（低于此前380万桶/日的预期）。12月25日圣诞假期全球交易清淡，未找到当日结算价。",
+      "why": "两天内的大幅反向说明油价目前对地缘消息的敏感度很高，供给端持续的霍尔木兹海峡袭击风险与需求端的2027年过剩预期同时存在，方向尚未收敛。",
+      "impact": "能源板块 · 通胀预期的供给侧变量",
+      "sources": [
+        {
+          "name": "GV Wire（转载Reuters）",
+          "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/",
+          "angle": "将12/23下跌归因于特朗普排除近期对伊朗的军事行动"
+        },
+        {
+          "name": "TTNews（转载Bloomberg）",
+          "url": "https://ttnews.com/articles/oil-prices-trump-strike-iran",
+          "angle": "彭博口径：布伦特跌2.6%至91.45美元"
+        },
+        {
+          "name": "gCaptain",
+          "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
+          "angle": "记录12月16-17日单日至少8艘船只遇袭，作为供给侧风险背景"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-23",
+      "headline": "美元指数维持21个月高位附近，10年期美债逼近5%，1月加息概率83%-85%",
+      "sectors": ["宏观", "利率"],
+      "tickers": [],
+      "body": "据Kalkine报道，12月23日美元指数上涨0.29%，报约106.415，接近12月16日创下的106.65高点（2025年3月以来最高）。市场将美元走强归因于对联储2027年1月继续加息的押注，CME FedWatch相关数据显示1月加息概率维持在83%-85%。10年期美债收益率数字因数据源不同而有出入：Kalkine报道12月22日收于约5.02%，而财政部12月18日的par yield另有4.98%与4.84%两种不同信源的说法，12月11日par yield为4.88%。12月25日美国债市按惯例休市，没有新的读数。",
+      "why": "美元与收益率的同步走强，说明市场已经基本把1月再加息当作基准情形而非尾部风险，这会让联储在「抗通胀」与「避免需求过快走弱」之间的取舍更难平衡。",
+      "impact": "利率敏感资产 · 全市场",
+      "sources": [
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/us-dollar-index-climbs-above-106-as-hot-pce-data-keeps-january-fed-hike-odds-at-85",
+          "angle": "把美元走强和1月加息概率约85%放在一起"
+        },
+        {
+          "name": "Euronext（转引Reuters）",
+          "url": "https://live.euronext.com/en/financial-news/dollar-holds-near-21-month-high-ahead-final-us-inflation-reading-year",
+          "angle": "强调美元接近21个月高位"
+        },
+        {
+          "name": "Kalkine（10年期收益率）",
+          "url": "https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction",
+          "angle": "把5.02%与20年期国债拍卖表现联系起来"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-23",
+      "headline": "12月19日当周初请失业金人数维持18.1万，四周均值创1969年以来新低",
+      "sectors": ["宏观", "就业"],
+      "tickers": [],
+      "body": "美国劳工部12月23日公布，截至12月19日当周初请失业金人数为18.1万，与前一周持平，低于经济学家预期的19万。四周移动均值降至约18.45万，为1969年6月以来最低。续请失业金为165.2万。该数据因假期提前一天发布。",
+      "why": "劳动力市场数据持续好于预期，叠加11月PCE走热，进一步强化了市场对联储1月继续加息的定价，是本周美元与收益率同步走强的宏观背景之一。",
+      "impact": "劳动力市场 · 利率预期",
+      "sources": [
+        {
+          "name": "美国劳工部",
+          "url": "https://www.dol.gov/ui/data.pdf",
+          "angle": "官方原始数据"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026/",
+          "angle": "确认18.1万与四周均值创1969年以来新低的解读"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-22",
+      "headline": "S&P将英伟达信用评级从AA下调至AA-，展望维持负面",
+      "sectors": ["半导体", "信用市场"],
+      "tickers": ["NVDA"],
+      "body": "S&P Global Ratings 12月22日将英伟达长期发行人信用评级下调一档至AA-（原为AA），维持负面展望，短期评级维持A-1+不变。S&P称此次下调主要基于公司治理与管理层监督方面的弱点——包括11月披露的内控重大缺陷、延迟的季度财报，以及围绕CEO黄仁勋个人争议与潜在出口管制违规的官方调查——并将对公司管理与治理的评估从「中性」下调至「中度负面」。S&P同时强调英伟达的技术领先地位、竞争优势与财务状况依然稳健，预计治理问题不会实质性冲击其经营业绩；若调查确认存在实质性出口管制违规，或此前关于中国及周边市场敞口的披露被认定具有误导性，不排除进一步下调。此前穆迪11月已将英伟达评级展望从正面下调至稳定，但维持Aa1评级不变，是两家评级机构中首个真正下调评级（而非仅调整展望）的。",
+      "why": "这是本轮英伟达治理争议以来，两家主要评级机构（穆迪、S&P）中首次出现真正的评级下调（而非仅展望调整），说明市场对公司治理风险的定价正从「股价波动」延伸到「信用成本」，与芯片出口法案的不确定性叠加，构成英伟达近期承压的另一条独立线索。",
+      "impact": "NVDA · 公司债融资成本 · 与出口法案不确定性叠加",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+          "angle": "给出下调一档至AA-、维持负面展望的具体细节"
+        },
+        {
+          "name": "Honolulu Star-Advertiser",
+          "url": "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/",
+          "angle": "聚焦治理与出口管制调查的双重理由"
+        },
+        {
+          "name": "247WallStreet",
+          "url": "https://247wallst.com/investing/2026/12/23/sp-just-cut-nvidias-credit-rating-and-its-not-about-the-money/",
+          "angle": "强调此次下调的核心是治理问题而非财务状况"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-23",
+      "headline": "特斯拉：马斯克谈年产能200万辆，股价近一月涨12%但年内仍跌14%",
+      "sectors": ["汽车"],
+      "tickers": ["TSLA"],
+      "body": "据247wallst12月23日报道，马斯克在X上谈到特斯拉产能规模，称公司「从零做到每年200万辆」。文章援引数据称特斯拉股价过去一个月上涨约12%，但年内累计仍下跌约14%。分析师Dan Ives认为SpaceX与特斯拉的合并可能在2027年出现，但不会是特别委员会12月谈不拢的那个价格。",
+      "why": "近一个月的反弹与年内仍为负的表现同时存在，说明市场对特斯拉的定价仍在修复中，尚未完全收复此前的跌幅。",
+      "impact": "TSLA",
+      "sources": [
+        {
+          "name": "247wallst",
+          "url": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/",
+          "angle": "以马斯克产能言论为切入点，强调股价反弹但年内仍为负"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "worth-knowing",
+      "published": "2026-12-22",
+      "headline": "Surf Air Mobility与Flexjet扩大合作，Palantir支撑的SurfOS软件交易最高5100万美元",
+      "sectors": ["科技"],
+      "tickers": ["PLTR"],
+      "body": "Surf Air Mobility 12月22日宣布，与Flexjet及其旗下公司（含Sentient Jet、FXAIR）达成SurfOS企业协议，初始三年订阅期价值最高2700万美元，若行使两年续约选项则总价值最高达5100万美元；初始三年订阅期自2027年1月1日起算。SurfOS由Palantir Technologies提供技术支撑，但公告未披露Palantir从中分得的具体收入。公司同时提示，若未行使续约选项，实际收入可能低于预期。",
+      "why": "这笔交易本质是Surf Air Mobility的订阅收入，Palantir只是底层技术供应方，5100万美元的头条数字需要拆开看——真正落地的是前三年2700万美元，后两年的部分取决于是否续约。",
+      "impact": "PLTR · 企业软件订阅生态",
+      "sources": [
+        {
+          "name": "SEC 8-K备案",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001936224/000119312526506108/srfm-ex99_1.htm",
+          "angle": "官方备案原文，说明分期与续约条款"
+        },
+        {
+          "name": "StockTitan",
+          "url": "https://www.stocktitan.net/news/PLTR/surf-air-mobility-announces-surf-os-enterprise-agreement-with-08b0wa7cbxu8.html",
+          "angle": "转载公告全文"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-22",
+      "headline": "博通12/22跌2.7%至388.94美元，系半导体板块普跌的一部分",
+      "sectors": ["半导体"],
+      "tickers": ["AVGO"],
+      "body": "据价格数据，博通12月22日收于388.94美元，较前一交易日399.79美元下跌2.7%，与同日英伟达、AMD的跌势一致，属于芯片出口法案消息引发的板块性抛售，未见到针对博通的单独催化剂。",
+      "sources": [
+        {
+          "name": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-broadcom-stock-avgo-falls-december-22/",
+          "angle": "给出12/22收盘价与跌幅的具体数字"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-22",
+      "headline": "苹果下调12月季度毛利率指引至45%-46%，但股价与芯片股呈负相关逆势抗跌",
+      "sectors": ["科技"],
+      "tickers": ["AAPL"],
+      "body": "据Trefis 12月22日分析，苹果已将12月季度毛利率指引下调至45%-46%，低于上一季度的47.9%，主因内存成本上升。报道同时提到，苹果股价近期走势与半导体板块明显负相关（据BTIG首席技术分析师，10日滚动相关性约为-90%），即芯片股跌时苹果偏强、芯片股涨时苹果偏弱，近期芯片股大幅波动期间苹果表现相对抗跌。",
+      "sources": [
+        {
+          "name": "Trefis",
+          "url": "https://www.trefis.com/articles/637434/why-apple-stock-beat-nvidia-and-microsoft-and-what-comes-next/2026-12-22",
+          "angle": "给出毛利率指引下调的具体数字与负相关系数"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-23",
+      "headline": "FAA/TSA：预计今年圣诞假期为20年来最繁忙的航空出行季",
+      "sectors": [],
+      "tickers": [],
+      "body": "联邦航空管理局(FAA)12月18日预测，本次7天假期出行窗口将是20年来最繁忙的圣诞航空季，七天内航班超过30.5万架次，12月23日（周三）是最繁忙的一天，当天航班接近5万架次。TSA12月23日表示，预计12月22日至平安夜将筛查735万人次，整个假期筹划筛查4350万人次，最繁忙的几天预计落在12月27日、28日与1月3日。",
+      "sources": [
+        {
+          "name": "FAA",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-highlights-busiest-holiday-air-travel-season",
+          "angle": "FAA官方预测，给出30.5万架次的具体数字"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/tsa-expects-screen-435-million-passengers-holidays/story?id=139135409",
+          "angle": "TSA给出4350万人次与分日预测"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-23",
+      "headline": "比特币圣诞前在4.5万-4.7万美元区间震荡，2026年全年跌幅仍接近50%",
+      "sectors": ["加密资产"],
+      "tickers": ["COIN"],
+      "body": "据Fortune报道，比特币12月23日早间报约47,189美元，此前一天曾低至约45,300美元附近，不同信源数字有出入；2026年全年比特币累计跌幅仍接近50%，是2022年以来表现最差的一年，假期流动性稀薄，波动放大。Coinbase股价从12月初90美元附近的52周新低回升，12月23日盘中报约98美元。",
+      "sources": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026/",
+          "angle": "给出12/23早间比特币价格"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "周五 1/1",
+      "time": "",
+      "event": "芯片出口管制法案(S.6088)宪法处理期限：特朗普须签署或退回，否则预计自动生效",
+      "weight": "high",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        }
+      ]
+    },
+    {
+      "when": "周二-周三 1/26-1/27",
+      "time": "14:00 ET",
+      "event": "2027年首次FOMC利率决议（会议为1/26-27两天，决议公布于1/27）",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    },
+    {
+      "when": "7/10",
+      "time": "",
+      "event": "美中贸易休战新到期日（12/23公布，此前到期日为1/10）",
+      "weight": "mid",
+      "date": "2027-07-10",
+      "sources": [
+        {
+          "name": "StockTitan",
+          "url": "https://stocktitan.net/articles/us-china-trade-truce-extended-july-10-2027"
+        }
+      ]
+    },
+    {
+      "when": "1/18",
+      "time": "",
+      "event": "FDIC稳定币新规（GENIUS法案配套）生效",
+      "weight": "low",
+      "date": "2027-01-18",
+      "sources": [
+        {
+          "name": "Troutman Pepper",
+          "url": "https://www.troutman.com/insights/digital-assets-blockchain-newsletter-december-17-2026/"
+        }
+      ]
+    },
+    {
+      "when": "2/8",
+      "time": "",
+      "event": "CFTC「预测市场公共利益认定」新规生效",
+      "weight": "low",
+      "date": "2027-02-08",
+      "sources": [
+        {
+          "name": "Cryptobriefing",
+          "url": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
+        }
+      ]
+    }
+  ]
+}
