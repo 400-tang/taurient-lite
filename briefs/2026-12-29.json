@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-29",
+  "weekday": "Tuesday",
+  "edition": "周二版",
+  "generated_at": "2026-12-29 06:21 PT",
+  "scanned": 95,
+  "kept": 15,
+  "thesis": "美国对古巴的军事打击仍在发酵：国会两党反应分裂，特朗普暗示\"第一阶段并非终点\"，市场则相对平静地消化了这一地缘冲击，三大指数周一温和收跌。与此同时，悬了一周的芯片出口法案悬念落地——特朗普确认不会签署，但也不会否决，法案将在1月1日无总统签署的情况下自动生效，英伟达、AMD盘前继续承压。霍尔木兹海峡本周再添两起经UKMTO确认的油轮袭击，把油价和10年期美债收益率（盘前升至5.08%）继续摁在高位。这三条线都通向同一个问题：地缘风险溢价还能不能被市场继续\"消化\"而不触发更大幅度的重新定价。",
+  "tape": {
+    "asof": "最近确认收盘 · 周一 12/28（12/29 盘前数据另行标注）",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,418.97",
+        "change": "-0.16%（12/28 收盘）",
+        "dir": "down"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "25,090.63",
+        "change": "-0.38%",
+        "dir": "down"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "50,481.92",
+        "change": "-57.23 点（-0.11%）",
+        "dir": "down"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "~5.06-5.10%",
+        "change": "12/29 盘中因国债拍卖需求疲弱续升，12/28 收盘约 5.04%",
+        "dir": "up"
+      },
+      {
+        "name": "Brent crude",
+        "value": "~$90",
+        "change": "12/28 口径不一（CNBC结算价$90.15 / Fortune盘中$91.37），详见正文",
+        "dir": "flat"
+      },
+      {
+        "name": "WTI crude",
+        "value": "~$80-81",
+        "change": "12/28 多个信源口径接近",
+        "dir": "flat"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-28",
+      "headline": "美国对古巴军事打击后续：国会两党反应分裂，特朗普称\"第一阶段并非终点\"",
+      "sectors": [
+        "地缘",
+        "宏观"
+      ],
+      "tickers": [],
+      "body": "美军F-35战机12月28日凌晨对古巴哈瓦那卡萨布兰卡区的Granma军工造船厂实施打击，特朗普与国防部长赫格塞思称目标是摧毁古巴的无人机与导弹能力、保护关塔那摩湾美军基地。AP与Fox News对打击细节的描述不一致：AP称4架F-35投掷小直径炸弹击中武器设施，Fox则称战机未进入古巴领空、发射32枚精确制导武器击中4处仓库。双方均未报告人员死亡，古巴方面称这次\"有限打击\"造成1人受伤、小规模火灾及设施损坏。特朗普在打击后对记者表示\"第一阶段并非终点\"，暗示不排除进一步行动；但另有报道转述他对《华尔街日报》表示眼下\"不寻求\"进一步打击，两种说法之间的分寸尚未厘清。国会反应沿党派分裂：参议院民主党领袖舒默称他和国会事先均未被告知，要求鲁比奥、赫格塞思宣誓作证，并表示参议院民主党将立即提出撤军的战争权力决议（民主党明年1月3日起掌握参议院多数，决议届时才能真正推进）；共和党方面力挺特朗普。联合国安理会定于12/29（周二）就此事召开会议。市场对此相对平静：有报道称三大股指期货\"消化\"而非\"恐慌性抛售\"这一消息，未出现协同性的避险抛售，12/28收盘三大指数仅温和下跌（见第4条）。",
+      "why": "这不是一次性事件就此翻篇——特朗普\"第一阶段并非终点\"与\"不寻求进一步打击\"这两种说法并存，方向本身还不明朗，而国会称事先未被告知、未获授权本身也留下一条追责与政策不确定性的尾巴，这比打击本身更可能影响接下来几天的风险定价。",
+      "impact": "全市场风险偏好 · 避险资产 · 地缘风险溢价",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
+          "angle": "确认打击本身与双方说法"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+          "angle": "转引特朗普对打击规模与武器使用的说法，与AP口径不同"
+        },
+        {
+          "name": "WCAX（转引AP，舒默表态）",
+          "url": "https://www.wcax.com/2026/12/28/not-license-wage-war-whim-schumer-criticizes-us-strikes-cuba/",
+          "angle": "舒默批评未被告知、要求宣誓作证的具体表态"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/",
+          "angle": "民主党整体反应：称国会未被告知"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
+          "angle": "梳理打击背景与已知/未知信息"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "down",
+          "conviction": "low",
+          "note": "12/28收盘三大指数仅温和下跌，多份报道称市场未出现协同性避险抛售，反应偏温和。"
+        },
+        {
+          "asset_class": "美元",
+          "direction": "up",
+          "conviction": "low",
+          "note": "地缘风险事件下资金阶段性转向避险资产，对美元构成支撑性买盘，但力度有限。"
+        },
+        {
+          "asset_class": "加密资产",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "比特币12/29反弹至4.9万美元上方，有报道将其归因于市场\"消化\"了古巴冲击（见第9条），但恐惧贪婪指数仍处极度恐惧区间。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家媒体对打击本身的发生一致确认，但对具体武器、是否进入古巴领空等细节（AP vs Fox）存在出入；国会反应上民主党与共和党表态截然相反；ABC News另有报道对政府方面提供的\"古巴无人机项目\"证据提出质疑。"
+      },
+      "history": {
+        "summary": "打击前美古紧张已持续数周：美舰12/24起在古巴沿海现身，特朗普12/26称将在\"数周内\"决定是否动武，12/28凌晨实际发生打击。",
+        "timeline": [
+          {
+            "when": "12/24",
+            "event": "USS Hershel \"Woody\" Williams等美舰在古巴沿海被拍到"
+          },
+          {
+            "when": "12/26",
+            "event": "特朗普称将在数周内决定是否对古巴采取军事行动"
+          },
+          {
+            "when": "12/28凌晨",
+            "event": "F-35打击哈瓦那Granma军工造船厂"
+          },
+          {
+            "when": "12/28-29",
+            "event": "国会两党反应分裂，特朗普称行动\"第一阶段并非终点\""
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-27",
+      "headline": "特朗普确认不签署芯片出口法案，1月1日起无签署自动生效",
+      "sectors": [
+        "半导体",
+        "中美科技竞争",
+        "政策"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "body": "特朗普12月27日（周日）在Truth Social发表声明，称不会签署《2026年出口管制现代化法案》（S.6088），批评法案\"不必要\"且\"严重损害\"对华关系，并把中国此前暂停采购美国农产品归咎于该法案；但他表示不会否决，法案将在1月1日前无总统签署的情况下自动成为法律——特朗普称这是他两个任期内第三部未经他签署即生效的法律。此前12月24日他曾对NBC表示会签署，立场出现反转。法案由参议院一致同意、众议院12月21日以331-0通过，整合了MATCH Act、Chip Security Act与AI OVERWATCH Act三项内容，据报道要求出口芯片具备位置验证功能、将违规民事罚款上限由30万美元提高至120万美元、部分低层级出口须提前15天通知国会，并据报道禁止向中国出口英伟达Blackwell芯片。中国此前已警告将采取反制措施，路透此前独家报道北京考虑扩大稀土出口管制，截至发稿未见新的官方决定。",
+      "why": "法案1月1日自动生效已经是确定事实，不再是\"特朗普会不会表态\"的悬念；真正悬而未决的变量转向两点：中国会不会把稀土反制从\"考虑中\"变成实际执行，以及半导体股的这轮估值调整有多少已经被提前定价。",
+      "impact": "NVDA、AMD、AVGO · 半导体出口链 · 中美科技竞争",
+      "sources": [
+        {
+          "name": "Washington Times（转引AP通讯社稿）",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+          "angle": "AP版本，强调特朗普声明原文与法案1月1日自动生效的时间表"
+        },
+        {
+          "name": "Scripps News",
+          "url": "https://www.scrippsnews.com/business/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+          "angle": "同一条AP稿的电视台版本"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-3017990",
+          "angle": "国际视角，补充中国方面反对与反制警告"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "high",
+          "note": "半导体股继续承压（NVDA、AMD盘前均下跌，见第10条），但大盘指数层面涨跌不一，冲击目前集中在芯片板块而非全市场。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "down",
+          "conviction": "medium",
+          "note": "若中国的稀土反制从考虑变为对海外设备制造商的实际管制，亚洲半导体设备供应链首当其冲，但截至目前仍停留在\"考虑中\"。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对法案细节（民事罚款具体数额、国会通过的确切日期）表述不完全一致；国会通过时间点在\"12月20日参院\"与\"12月21日众院\"之间，不同信源给出的前后顺序略有出入。"
+      },
+      "history": {
+        "summary": "法案12月下旬经两院通过并送交白宫，特朗普的立场在一周内经历了从\"会签署\"到\"不签署但不否决\"的反转。",
+        "timeline": [
+          {
+            "when": "12/21",
+            "event": "众议院331-0通过，法案送交白宫"
+          },
+          {
+            "when": "12/24",
+            "event": "特朗普对NBC表示会签署"
+          },
+          {
+            "when": "12/27",
+            "event": "特朗普改口，称不会签署但会让法案生效"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-27",
+      "headline": "霍尔木兹海峡本周再遭三起油轮袭击，UKMTO确认；油价、美债收益率受扰",
+      "sectors": [
+        "地缘",
+        "能源",
+        "债券"
+      ],
+      "tickers": [],
+      "body": "英国海事贸易行动处（UKMTO）本周连续发出三份通报：12月27日一艘油轮在阿曼哈斯卜东北约18海里处遭不明飞射物击中（通报编号273-26），船员安全；12月28日另一艘油轮在经库姆扎尔驶出海峡时遭袭（通报编号276-26），1名船员受伤；同日还有一艘油轮在哈斯卜以北约7海里处遭袭。三起事件均未有组织宣称负责。受此影响，油价本周维持高位：CNBC报12月28日布伦特结算价约90.15美元（跌0.65美元），Fortune则报同日美东早盘一度报91.37美元，WTI在80.00-81.27美元之间（不同信源口径有出入）；10年期美债收益率12月28日收于约5.04%，受两场需求疲弱的国债拍卖（2年期690亿美元、5年期700亿美元）影响，12月29日盘中一度升至约5.10%，盘前在5.06%-5.10%区间波动。",
+      "why": "霍尔木兹的供给端风险溢价和高企的收益率是同一枚硬币的两面——只要海峡周边袭击持续，油价就难以向下突破，而能源驱动的通胀又封住了收益率的下行空间，这是对联储最棘手的那种通胀组合。",
+      "impact": "能源、航运 · 债券久期 · 全市场通胀预期",
+      "sources": [
+        {
+          "name": "defconlevel（UKMTO通报273-26转载）",
+          "url": "https://www.defconlevel.com/alert/2026-12-27-ukmto-tanker-struck-by-unknown-projectile-northeast-of-khasab-oman",
+          "angle": "UKMTO官方通报原文转载，给出12/27事件的具体方位与通报编号"
+        },
+        {
+          "name": "Shafaq News",
+          "url": "https://shafaq.com/en/World/Crew-member-injured-in-Hormuz-tanker-strike",
+          "angle": "12/28库姆扎尔附近油轮遇袭，1名船员受伤"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+          "angle": "10年期收益率因两场国债拍卖需求疲弱而走高的数据来源"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "大宗商品",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "持续的供给风险支撑油价维持高位，但本周更多是区间震荡而非单边上涨，不同信源报价口径相差1-2美元。"
+        },
+        {
+          "asset_class": "美债",
+          "direction": "down",
+          "conviction": "high",
+          "note": "10年期收益率受国债拍卖需求疲弱与地缘风险叠加影响，12/29盘中一度升至约5.10%，价格承压。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "三起袭击事件的具体时间、方位与伤亡情况在不同UKMTO通报与转载之间存在出入，需以UKMTO官方通报编号为准；布伦特原油12/28的报价在CNBC结算价（约90.15美元）与Fortune盘中报价（91.37美元）之间也不完全一致。"
+      },
+      "history": {
+        "summary": "霍尔木兹周边的海上袭扰已持续近10个月，本周新增的三起UKMTO确认事件是这一结构性供给风险的最新延续，而非孤立事件。"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "美股12/28温和收跌，12/29盘前期货偏弱：古巴行动与芯片股承压共同拖累",
+      "sectors": [
+        "美股",
+        "宏观"
+      ],
+      "tickers": [
+        "TSLA"
+      ],
+      "body": "12月28日（周一）美股三大指数温和收跌：标普500跌0.16%至7,418.97点，纳斯达克综合指数跌0.38%至25,090.63点，道指跌57.23点（0.11%）至50,481.92点；特斯拉、甲骨文均下跌约2%。多份报道将下跌归因于美国对古巴军事行动的地缘冲击与芯片股走弱的叠加，但未出现协同性的避险抛售。12月29日盘前，三大股指期货小幅走软（纳指100期货跌约0.3%，标普500期货跌约0.15%），10年期美债收益率在两场需求疲弱的国债拍卖后盘中一度升至约5.10%，投资者在消化古巴局势后续与芯片出口法案生效的双重影响。",
+      "why": "指数层面的反应相对克制，说明市场目前把古巴与芯片法案都当作\"已知风险\"在消化，而不是重新定价的触发点——这个判断能撑多久，要看后续是否有新的升级。",
+      "impact": "全市场 · 风险偏好",
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
+          "angle": "12/28收盘数据与下跌归因"
+        },
+        {
+          "name": "Upstox",
+          "url": "https://upstox.com/news/market-news/us-stocks/dow-jones-s-and-p-500-nasdaq-futures-hint-at-a-weak-open-on-dec-29-amid-cautious-wall-st-sentiment-key-things-to-know/article-205774/",
+          "angle": "12/29盘前期货走势与情绪描述"
+        },
+        {
+          "name": "PremarketDaily",
+          "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/",
+          "angle": "10年期收益率盘前升至5.08%的数据来源"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-27",
+      "headline": "中国商务部完成两项对美贸易壁垒调查，结论暂不公开",
+      "sectors": [
+        "宏观",
+        "贸易"
+      ],
+      "tickers": [],
+      "body": "中国商务部宣布，3月27日立案、原定6个月审结、9月底延期至12月27日的两项对美贸易壁垒调查（分别涉及美方被指破坏全球产供链的做法，以及阻碍绿色产品贸易的做法）已在期限内审结，商务部称已依法得出最终结论，但将\"择机\"公布具体结果，未给出时间表，也未宣布任何新关税、制裁或许可措施。这一表态出现在美中贸易休战延长至2027年7月10日之后几天，也与芯片出口法案即将生效的背景同时发生。",
+      "why": "\"已审结但不公开\"本身就是一个信号——结论留在手里既可以作为后续谈判筹码，也可能是为了不干扰刚刚延长的贸易休战，在芯片法案生效的同时，这是北京手里又一张没打出的牌。",
+      "impact": "全市场风险偏好 · 对华贸易政策路径",
+      "sources": [
+        {
+          "name": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-27/China-concludes-probe-on-US-trade-barrier-practices-1TdIbXwD1wk/p.html",
+          "angle": "中国官方口径：依法得出结论，公布时间待定"
+        },
+        {
+          "name": "The Standard（香港）",
+          "url": "https://www.thestandard.com.hk/finance/article/352406/China-completes-US-trade-barrier-probes-holds-back-findings",
+          "angle": "标题点出\"暂缓公布结论\"，关注市场不确定性"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-27",
+      "headline": "万斯提议与伊朗直接谈判，伊方尚未回应；霍尔木兹重开条件仍未解决",
+      "sectors": [
+        "地缘",
+        "能源"
+      ],
+      "tickers": [],
+      "body": "据一名伊朗高级官员向路透社的说法（经Al-Monitor转载），美国副总统万斯本月早些时候提议与伊朗直接会谈，以打破外交僵局、避免战事重启；伊朗方面截至12月27日尚未作出回应。此前伊朗外长曾表示双方有信息往来但无实质性谈判，伊方要求美方先满足此前临时协议中的多项条件，霍尔木兹海峡才可能重开。",
+      "why": "这是外交僵局层面的新进展，而非军事事件，但它与第3条的霍尔木兹持续袭扰互为因果——只要谈判没有实质进展，海峡的供给风险就缺少一个明确的解除路径。",
+      "impact": "地缘风险溢价 · 能源供给路径",
+      "sources": [
+        {
+          "name": "Al-Monitor（转载路透社报道）",
+          "url": "https://al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official",
+          "angle": "强调伊方尚未回应，属外交僵局层面的新进展"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-27",
+      "headline": "Coinbase确认圣诞节存款漏洞被利用，链上估算约8000万-8600万美元公司资金被盗，客户资产未受影响",
+      "sectors": [
+        "加密货币",
+        "交易所与金融科技"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "body": "Coinbase于12月25日披露，攻击者利用其存款处理环节的漏洞取走了公司自有资金，客户资产与交易所运营未受影响；漏洞已于当日修补。首席安全官在X上发帖称被盗金额\"很小\"，但链上分析机构估计约有8,000万至8,600万美元资金流出，主要为USDC与cbBTC，这一数字未经Coinbase正式确认。12月27日的后续报道延续了\"公司资金被盗、客户资金不受影响\"的口径，截至发稿未见对COIN股价影响的报道。",
+      "why": "公司资金被盗而非客户资产，短期内对COIN的直接冲击有限，但这是今年加密交易所\"内部流程漏洞\"类安全事件的又一例，叠加前文比特币市场情绪本就脆弱（见第9条），对交易情绪仍是一个负面注脚。",
+      "impact": "COIN · 加密资产 · 交易所安全信任",
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+          "angle": "安全媒体视角，突出约8,000万美元提币规模与链上数据"
+        },
+        {
+          "name": "Journal Arta",
+          "url": "https://journalarta.com/en/2026/12/27/coinbase-says-hackers-took-corporate-cash-through-deposit-bug-customer-funds-unaffected/",
+          "angle": "12/27后续报道，确认\"公司资金被盗、客户资金不受影响\"口径"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "五角大楼将中国长鑫存储（CXMT）移出军事企业黑名单，美光、SK海力士股价12/28下跌",
+      "sectors": [
+        "半导体",
+        "存储芯片",
+        "政策"
+      ],
+      "tickers": [],
+      "body": "美国联邦公报12月28日刊发公告，五角大楼将中国最大DRAM厂商长鑫存储（CXMT）移出\"1260H\"涉军企业清单。该清单限制美国实体与上榜公司的部分往来，移出意味着CXMT未来参与全球存储芯片竞争的阻力有所减小。受此影响，美光、SK海力士股价12月28日下跌。与此同时，美光近期财报电话会议上CEO Sanjay Mehrotra表示高带宽内存（HBM）2027日历年产能已售罄，公司预计PC出货量在2026、2027两年均将以两位数的低段百分比下滑，消费端需求走弱，叠加中国芯片出口管制的大背景，存储芯片股本周承压的因素不止一条。",
+      "why": "CXMT被移出清单是一项具体、可核实的政策动作，直接改变了美光、SK海力士面对的竞争格局，比笼统归因于\"中国芯片管制与AI支出担忧\"更精确地解释了这次股价下跌。",
+      "impact": "存储芯片 · AI硬件供应链",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64469744/micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist",
+          "angle": "五角大楼移出CXMT清单与美光、SK海力士股价反应"
+        },
+        {
+          "name": "Engadget",
+          "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+          "angle": "CXMT移出1260H清单的政策细节"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-29",
+      "headline": "比特币12/29反弹至4.9万美元上方，但恐惧贪婪指数仍处\"极度恐惧\"区间",
+      "sectors": [
+        "加密资产"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "body": "多个行情源显示，比特币12月29日交投于约4.9万美元（CoinGlass报约49,012美元，Gate报约49,010美元，Cryptotimes报约49,172美元），24小时波动区间大致在4.76万-4.93万美元之间，一份报道将其归因于市场\"消化\"了美国对古巴的军事行动、未出现进一步抛售。尽管如此，KuCoin的恐惧贪婪指数仍报12（\"极度恐惧\"），当前价格仍较126,080美元的历史高点低约61%。",
+      "why": "\"反弹\"与\"极度恐惧\"同时成立，说明这更像是避免了更坏情况（地缘冲击未引发新一轮抛售）而非趋势反转，对COIN这类强beta标的的交易情绪仍偏谨慎。",
+      "impact": "COIN · 加密资产",
+      "sources": [
+        {
+          "name": "CoinGlass",
+          "url": "https://www.coinglass.com/currencies/BTC",
+          "angle": "实时行情与24小时波动区间"
+        },
+        {
+          "name": "Cryptotimes",
+          "url": "https://www.cryptotimes.io/2026/12/29/bitcoin-price-today-btc-reclaims-49k-after-trumps-cuba-attack-futures-bets-hit-14-month-high/",
+          "angle": "把反弹与古巴事件挂钩，并提及期货持仓创14个月新高"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "加密资产",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "价格反弹至4.9万美元上方，但恐惧贪婪指数仍处极度恐惧区间，情绪与价格走势并不完全一致。"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-29",
+      "headline": "法案生效前夕：英伟达、AMD盘前继续承压，分别报141.64美元、477.22美元",
+      "sectors": [
+        "半导体"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "body": "12月29日盘前，英伟达股价跌0.14%至141.64美元（Benzinga数据，另有快照给出138.62美元，时间点不明，盘前报价本就随快照时间波动），较50日均线低14.5%、较200日均线低28.4%，市场在权衡其AI芯片租赁计划与对华出口风险（中国此前占其营收25%-30%）；AMD盘前跌1.43%至477.22美元，较12/28收盘的484.13美元回落。两者均被报道归因于半导体股面临更严格出口规则与地缘局势升温的双重压力。",
+      "why": "这是芯片出口法案（见第2条）在股价层面的即时反映，具体数字能帮助跟踪这轮调整的幅度，但不构成对后续走势的判断。",
+      "impact": "NVDA、AMD",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64472152/whats-going-on-with-nvidia-stock-tuesday-7",
+          "angle": "英伟达盘前价格与关键均线位置"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64473604/whats-going-on-with-amd-stock-tuesday-15",
+          "angle": "AMD盘前价格与下跌归因"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "noise",
+      "published": "2026-12-28",
+      "headline": "众议院民主党领袖杰弗里斯：国会未对古巴宣战，古巴不构成军事威胁",
+      "sectors": [
+        "地缘",
+        "政策"
+      ],
+      "body": "众议院民主党领袖杰弗里斯12月28日表态，称国会没有对古巴宣战，古巴也不对美国构成军事威胁，这与第1条中参议院民主党领袖舒默的批评口径一致。",
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-28",
+      "headline": "法国总统马克龙谴责美国对古巴军事行动违反国际法",
+      "sectors": [
+        "地缘"
+      ],
+      "body": "法国总统马克龙12月28日表示，美国对古巴的打击违反国际法，并呼吁克制，为这次行动增添了一层跨大西洋盟友分歧。",
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-28",
+      "headline": "年末盘点：OpenAI、Anthropic、Google三家2026年合计发布约40款主要AI模型",
+      "sectors": [
+        "AI",
+        "大模型"
+      ],
+      "body": "日本媒体ITmedia年末回顾统计，截至12月23日，OpenAI年内发布15款、Anthropic 14款、Google 11款主要模型，合计约40款；文章称Google的Gemini在年内大部分时间落后，后期才追平，具体计数口径未见完整说明。",
+      "sources": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-29",
+      "headline": "联合国安理会就美国打击古巴召开会议",
+      "sectors": [
+        "地缘"
+      ],
+      "body": "联合国安理会定于12月29日（周二）就美国对古巴的军事打击召开会议，是第1条事件在外交层面的后续动作之一。",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-29",
+      "headline": "英伟达2026年内累计下跌近24%，同期营收几乎翻倍",
+      "sectors": [
+        "半导体",
+        "七巨头"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "body": "据一份年末盘点报道，英伟达股价2026年内累计下跌近24%，与此同时公司营收几乎翻倍，是\"股价与基本面背离\"的一个具体例子，呼应了此前简报里\"七巨头今年内整体跑输大盘\"的主线。",
+      "sources": [
+        {
+          "name": "Public.com",
+          "url": "https://public.com/stocks/nvda/news"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "周三 12/30",
+      "time": "14:00 ET",
+      "event": "联储12月9日FOMC会议纪要发布",
+      "weight": "high",
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+        }
+      ]
+    },
+    {
+      "when": "周五 1/1",
+      "time": "—",
+      "event": "《2026出口管制现代化法案》（S.6088）在特朗普未签署的情况下自动生效",
+      "weight": "high",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "Washington Times（转引AP）",
+          "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/"
+        }
+      ]
+    },
+    {
+      "when": "周五 1/1",
+      "time": "全天",
+      "event": "元旦，NYSE与债市休市",
+      "weight": "mid",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": "Morningstar（转引 Business Wire，NYSE集团公告）",
+          "url": "https://www.morningstar.com/news/business-wire/20261222674522/nyse-group-announces-2027-2028-and-2029-holiday-and-early-closings-calendar"
+        }
+      ]
+    },
+    {
+      "when": "周日 1/10",
+      "time": "—",
+      "event": "规避出口管制的关联企业规则暂停期到期",
+      "weight": "mid",
+      "date": "2027-01-10",
+      "sources": [
+        {
+          "name": "investinglive",
+          "url": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/"
+        }
+      ]
+    },
+    {
+      "when": "周五 1/8",
+      "time": "08:30 ET",
+      "event": "12月非农就业报告",
+      "weight": "high",
+      "date": "2027-01-08",
+      "sources": [
+        {
+          "name": "US Dept. of Labor / BLS",
+          "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        }
+      ]
+    },
+    {
+      "when": "周三 1/13",
+      "time": "08:30 ET",
+      "event": "12月CPI数据",
+      "weight": "high",
+      "date": "2027-01-13",
+      "sources": [
+        {
+          "name": "US Dept. of Labor / BLS",
+          "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        }
+      ]
+    },
+    {
+      "when": "周二-周三 1/26-1/27",
+      "time": "14:00 ET（27日）",
+      "event": "1月FOMC议息会议",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm"
+        }
+      ]
+    }
+  ],
+  "momentum": {
+    "asof": "2026-12-28",
+    "scanned": 2538,
+    "note": "",
+    "candidates": [
+      {
+        "ticker": "ADC",
+        "date": "2026-12-28",
+        "stage": "continuation",
+        "close": 74.24,
+        "change_pct": 0.24,
+        "rvol": 0.59,
+        "breakout_age": 0,
+        "ext_ma20": 0.0256,
+        "run_from_base": 0.1539,
+        "note": "延续档，当日突破，量比0.59低于均量；较20日均线仅偏离2.56%，尚未明显乖离；自基底已上涨15.39%。"
+      },
+      {
+        "ticker": "ARMK",
+        "date": "2026-12-28",
+        "stage": "continuation",
+        "close": 61.37,
+        "change_pct": 0.74,
+        "rvol": 0.62,
+        "breakout_age": 0,
+        "ext_ma20": 0.0313,
+        "run_from_base": 0.2272,
+        "note": "延续档，当日突破，量比0.62低于均量；较20日均线偏离3.13%；自基底已上涨22.72%，涨幅在四只里居中。"
+      },
+      {
+        "ticker": "ARX",
+        "date": "2026-12-28",
+        "stage": "continuation",
+        "close": 20.08,
+        "change_pct": 0.1,
+        "rvol": 0.68,
+        "breakout_age": 0,
+        "ext_ma20": 0.0029,
+        "run_from_base": 0.0188,
+        "note": "延续档，当日突破，量比0.68低于均量；较20日均线几乎零偏离，自基底涨幅仅1.88%，四只里走得最早最浅。"
+      },
+      {
+        "ticker": "CMBT",
+        "date": "2026-12-28",
+        "stage": "continuation",
+        "close": 20.83,
+        "change_pct": 1.41,
+        "rvol": 0.85,
+        "breakout_age": 0,
+        "ext_ma20": 0.0878,
+        "run_from_base": 0.2978,
+        "note": "延续档，当日突破，量比0.85，四只里最接近均量；较20日均线偏离8.78%，自基底已上涨29.78%，四只里涨幅最大、乖离也最高。"
+      }
+    ]
+  }
+}
