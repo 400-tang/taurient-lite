@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-31",
+  "weekday": "Thursday",
+  "edition": "周四版",
+  "generated_at": "2026-12-31 06:40 PT",
+  "scanned": 68,
+  "kept": 15,
+  "thesis": "联储12月9日一致加息至4.00%-4.25%，点阵图指向2027年还要再加两到三次，10年期收益率逼近25年来最高的年末水平；2026年最后一个交易日，油价又因伊朗局势再度升级而暴涨逾5%。两条线都指向同一个方向：通胀与利率的下行空间正在被反复封死。国会的芯片出口管制法案即将在1月1日自动生效，给英伟达、AMD对华业务添上法律层面的紧箍咒；美国12月28日对古巴的军事打击则让加勒比地缘风险意外浮出水面。",
+  "tape": {
+    "asof": "最近确认收盘 · 周二 12/29（12/30 收盘数据未能核实）",
+    "rows": [
+      {"name": "S&P 500", "value": "7,393.40", "change": "-0.34%（连跌第二日）", "dir": "down"},
+      {"name": "Nasdaq Composite", "value": "24,936.33", "change": "-0.61%，科技股领跌", "dir": "down"},
+      {"name": "Dow Jones", "value": "50,455.94", "change": "-0.05%", "dir": "down"},
+      {"name": "US 10Y yield", "value": "~5.0-5.05%", "change": "多个交易日站稳5%上方，有望为2001年以来首次年末如此", "dir": "up"},
+      {"name": "WTI crude", "value": "~$80-81", "change": "12/31 盘中据报道大涨逾5%；12/29 结算曾跌至 $78.93（-1.2%）", "dir": "up"},
+      {"name": "US Dollar Index", "value": "~106", "change": "2026年内涨幅接近8%，具体点位与基准年份说法不一", "dir": "up"}
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-29",
+      "headline": "联储12月9日一致加息至4.00%-4.25%，点阵图显示2027年还要再加两到三次，10年期收益率逼近5%",
+      "sectors": ["宏观", "利率", "美股"],
+      "tickers": [],
+      "body": "联储12月9日会议以12-0一致通过，加息25个基点至4.00%-4.25%，是2026年第二次加息。提交预测的18名官员中，9人预计2027年还会再加两次25bp、8人预计加三次，仅1人预计转向降息；主席沃什（Warsh）本人未提交点阵图预测。10年期美债收益率近期多个交易日站在5%上方，若年末维持该水平，将是2001年以来首次年末收在5%上方。联储原定于12月30日下午（14:00 ET）公布这次会议的纪要，市场预期纪要会透露官员对2027年加息节奏的分歧，1月加息概率的各家预测在83%-89%之间、口径不一；纪要公布后的具体内容与当天市场反应，没能找到可核实的报道，暂不在此断言。最近一个有确认收盘数据的交易日是12月29日（周二），标普500跌0.34%至7,393.40点，纳指跌0.61%至24,936.33点，道指跌0.05%至50,455.94点，连续第二个交易日下跌（12/28标普跌0.16%至7,418.97点）。",
+      "why": "点阵图把2027年的基准情形从「可能降息」改写成「大概率再加息」，市场此前残存的转向预期被进一步压缩，几乎所有资产的定价锚都要重新往「利率继续走高」的方向挪。",
+      "impact": "全市场 · 长久期成长股与利率敏感资产首当其冲",
+      "sources": [
+        {"name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/fed-hikes-rates-by-25bps-as-expected-to-400-425-decision-was-unanimous-median-2027-dot-plot-pencils-in-50bps-of-hikes", "angle": "给出12月9日会议点阵图的官员分布细节（9/8/1人分别预计2027年加两次/三次/降息），并指出沃什未提交点阵图"},
+        {"name": "StockAnalysis", "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/", "angle": "聚焦10年期收益率站上5%，强调是2001年以来首次年末如此"},
+        {"name": "Kalkine（1月加息概率89%口径）", "url": "https://kalkine.ca/news/economic-news/with-january-rate-hike-odds-as-high-as-89-what-might-wednesdays-fed-minutes-tell-markets", "angle": "给出1月加息概率的较高口径（89%）"},
+        {"name": "AP（经 BBN Times 转载）", "url": "https://www.bbntimes.com/global-economy/s-p-500-slips-0-16-to-7-418-97-as-big-tech-falls-after-us-strike-on-cuba-but-holds-its-200-day-average", "angle": "给出12/28标普具体收盘点位，并将当日下跌归因于美国对古巴的军事行动"},
+        {"name": "AP（经 BNN Bloomberg 转载）", "url": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/", "angle": "给出12/29标普/纳指/道指具体收盘点位"}
+      ],
+      "assets": [
+        {"asset_class": "美债", "direction": "down", "conviction": "high", "note": "10年期收益率逼近5%，若年末维持将是2001年以来首次，价格对应下跌。"},
+        {"asset_class": "美股", "direction": "down", "conviction": "medium", "note": "标普500连续两个交易日（12/28、12/29）下跌，12/30及以后数据未能核实。"},
+        {"asset_class": "美元", "direction": "up", "conviction": "medium", "note": "多家报道提及美元指数2026年内涨幅接近8%，为近几年最佳年度表现之一，但具体点位与「最佳年份」的基准年份各家说法不一。"}
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "对12月9日的加息决定与点阵图官员分布，各家口径一致；但对1月加息概率给出了83%到89%不等的不同数字，对美元指数年内涨幅「为2022年以来最佳」还是「为2015年以来最佳」也有分歧。12月30日纪要公布后的内容与当天市场反应，没能找到可核实的报道。"
+      },
+      "history": {
+        "summary": "联储在2026年加息两次，市场对2027年的降息预期在过去几周逐步被加息预期取代。",
+        "timeline": [
+          {"when": "12/9", "event": "联储12-0一致通过，加息25bp至4.00%-4.25%，2026年第二次加息"},
+          {"when": "12/28", "event": "标普跌0.16%至7,418.97点，多数报道归因于美国对古巴的军事行动（见相关条目）"},
+          {"when": "12/29", "event": "标普跌0.34%至7,393.40点，叠加谷歌Gemini模型代码被盗消息（另见相关条目）"},
+          {"when": "12/30", "event": "联储原定公布12月会议纪要，具体内容未能核实"}
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-31",
+      "headline": "2026年最后交易日，油价暴涨逾5%：伊朗局势再升级，特朗普据报道考虑新一轮打击",
+      "sectors": ["地缘", "能源", "宏观"],
+      "tickers": [],
+      "body": "多家媒体报道12月31日（2026年最后一个交易日）油价单日涨幅超过5%（不同媒体口径在4.5%-6%之间），Brent盘中一度触及88.8-89.5美元，WTI约80.6-81.1美元，两者2026年全年涨幅有望创2021年以来最大。驱动因素是特朗普据报道正权衡对伊朗发动新一轮军事打击，伊朗方面称霍尔木兹海峡有7艘油轮起火，美方对此提出异议、未予证实。这是一次急转：12月29日（周二）当天油价其实是下跌的（WTI结算价78.93美元，跌1.2%），此前一周市场更多聚焦伊朗谈判悬而未决而非具体军事行动；12月30日的油价数据未能找到可核实的报道。",
+      "why": "如果霍尔木兹局势真正升级为新一轮军事行动，供给端的风险溢价会叠加联储本就转向的加息路径，形成「增长担忧+通胀担忧」同时抬头的组合，这是对股债两类资产都不友好的情形。",
+      "impact": "能源、航运受益 · 债券、消费、航空等久期与成本敏感板块承压",
+      "sources": [
+        {"name": "Euronews", "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years", "angle": "强调年度涨幅为五年来最大，标题写涨幅超过5%"},
+        {"name": "EnergyNow", "url": "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026", "angle": "标题写涨幅超过6%，定位为2026年最后交易日的供应担忧"},
+        {"name": "FXStreet", "url": "https://fxstreet.com/news/8000-wti-oil-rallies-on-higher-geopolitical-risks-escalating-hormuz-incidents-202612310935", "angle": "将涨因归于地缘风险与霍尔木兹事件升级，给出WTI约80美元的具体点位"},
+        {"name": "The Star Malaysia（经新华社转载）", "url": "https://www.thestar.com.my/news/world/2026/12/30/crude-futures-settle-lower", "angle": "给出12/29（周二）WTI结算价78.93美元，跌1.2%，作为12/31暴涨前的对照"}
+      ],
+      "assets": [
+        {"asset_class": "大宗商品", "direction": "up", "conviction": "high", "note": "Brent、WTI单日涨逾5%，2026年年度涨幅有望创2021年以来最大。"},
+        {"asset_class": "美债", "direction": "down", "conviction": "medium", "note": "能源驱动的通胀风险进一步压缩联储降息空间，与第1条的加息路径形成叠加。"},
+        {"asset_class": "海外股市", "direction": "down", "conviction": "medium", "note": "能源净进口的亚欧市场对霍尔木兹中断的敞口高于美国本土。"},
+        {"asset_class": "美股", "direction": "mixed", "conviction": "low", "note": "能源板块受益，但消费与航空等成本敏感板块承压，指数层面方向不明。"}
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家对当日具体涨幅的表述不一致（4.5%、5%、6%三种口径都有），对「特朗普考虑新打击、伊朗称油轮起火」这一核心叙事没有分歧，但「美方对伊朗说法提出异议」这一细节只有部分来源提及。"
+      },
+      "history": {
+        "summary": "美伊在霍尔木兹海峡的对峙已持续近一年，期间多次升级与降温交替：3月曾有油轮遭袭、伊朗喊出200美元油价目标；之后油价长期维持在100美元以下；12月23日一度因特朗普排除「立即军事行动」而回落3%；12月31日再度因新的打击传闻急涨。",
+        "timeline": [
+          {"when": "2026年3月", "event": "霍尔木兹局势升级，伊朗以200美元油价为目标施压"},
+          {"when": "12/23", "event": "特朗普排除对伊朗采取「立即军事行动」，油价当日跌约3%"},
+          {"when": "12/29", "event": "WTI结算78.93美元，跌1.2%，局势相对平静"},
+          {"when": "12/31", "event": "伊朗称霍尔木兹7艘油轮起火，特朗普据报道权衡新一轮打击，油价单日涨逾5%"}
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-29",
+      "headline": "芯片出口管制打包法案即将于1月1日自动生效，特朗普拒签放行成法；中国考虑扩大稀土反制",
+      "sectors": ["半导体", "监管", "地缘"],
+      "tickers": ["NVDA", "AMD"],
+      "body": "参议院12月20日一致同意、众议院12月21日以331:0通过的《2026年出口管制现代化法案》（S.6088，合并了AI OVERWATCH、MATCH、Chip Security、BLADE四项法案）即将自动生效。多家律所（Sidley Austin、GT Law）与Thomson Reuters的贸易合规解读确认：该法案按性能与分类标准限制先进AI芯片对华出口（媒体解读认为会覆盖英伟达Blackwell一类芯片，但法案文本本身未点名具体型号，这一点说法不一），出口管制违规的执法追溯时效延长到10年，民事罚款上限提高到120万美元或交易额的4倍（取较高者）。特朗普多次表态反复——曾称会签署，随后多个报道称他既不签署也不否决，让法案在2027年1月1日前后自动生效成法，但截至目前没有查到国会或白宫的官方生效确认。中国商务部12月22日已表态将采取反制，路透12月23日独家报道称中国正考虑扩大稀土出口管制、不排除对部分品类实施出口禁令，但截至目前尚未宣布具体决定；市场同时关注中国现行稀土管制暂停期将于2027年1月10日到期。",
+      "why": "这把原本可以随行政当局更替而调整的行政性限制，升级为写入法律、执法时效更长、罚则更重的硬约束，等于把对华AI芯片限制「焊死」；而中国若真的扩大稀土反制，会把摩擦从单边行政措施推向对等的法律层面对峙，供应链两端都在加码筹码。",
+      "impact": "NVDA、AMD对华收入敞口 · 半导体设备与稀土相关供应链",
+      "sources": [
+        {"name": "Sidley Austin", "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways", "angle": "律所视角的五点解读，聚焦合规与执法条款（追溯时效、罚则）"},
+        {"name": "GT Law", "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters", "angle": "强调法案不止针对芯片，影响所有出口商"},
+        {"name": "Thomson Reuters OneSource", "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/december-22th/export-controls-modernization-act-2026-s6088", "angle": "贸易合规视角的法案条款梳理"},
+        {"name": "TechTimes", "url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm", "angle": "聚焦特朗普拒签放行、Blackwell对华禁令随之成法"}
+      ],
+      "assets": [
+        {"asset_class": "美股", "direction": "mixed", "conviction": "medium", "note": "英伟达、AMD对华收入敞口承压，但对大盘指数影响有限，是个股层面的监管风险。"},
+        {"asset_class": "海外股市", "direction": "down", "conviction": "low", "note": "若中国扩大稀土反制，对亚洲半导体设备与稀土加工相关标的构成压力。"}
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "各家律所对法案条款本身（罚则、追溯时效）的解读一致，但媒体对「特朗普是否会签署」口径反复——有报道称他会签，也有报道称他拒签但放行成法；对「法案是否点名Blackwell」也有分歧，一家信源称法案文本按性能分类、未点名具体型号，另一家称媒体解读认定Blackwell属受限类别。截至发稿未见最终签署或正式生效的官方确认。"
+      },
+      "history": {
+        "summary": "这是美国对华芯片出口管制从行政措施走向立法的最新一步，也是中美科技摩擦在2026年末的焦点。",
+        "timeline": [
+          {"when": "12/20", "event": "参议院一致同意通过S.6088"},
+          {"when": "12/21", "event": "众议院以331:0通过，送交总统"},
+          {"when": "12/22", "event": "中国商务部表态将采取反制"},
+          {"when": "12/23", "event": "路透独家：中国考虑扩大稀土出口管制，尚未决定"},
+          {"when": "约1月1日", "event": "法案预计在无总统签署的情况下自动生效"}
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "美国空袭古巴哈瓦那海军造船厂，古巴宣布与美国断交并向安理会求援",
+      "sectors": ["地缘"],
+      "tickers": [],
+      "body": "特朗普12月28日表示美国对古巴哈瓦那一处海军造船厂发动空袭，称打击目标是该国的无人机与导弹项目，称其对美国本土构成「直接威胁」；美方消息人士称袭击的是存放无人机的四个仓库单元。古巴予以否认，称并未获取或研发可攻击美国的进攻性武器，总统迪亚斯-卡内尔称有一人在这场「有限但完全不正当」的袭击中受伤。古巴随后宣布与美国断绝全部外交关系、驱逐美方外交人员，并称此举违反国际法；美古两国曾于2015年恢复外交关系。市场分析（Newsquawk）认为此次打击对全球市场的直接外溢影响目前有限，当天标普500下跌0.16%的解读中，这次打击是被提及的因素之一（另见相关条目）。",
+      "why": "这是一次有实际军事行动、导致两国断交并牵涉联合国层面关注的升级，即便当下对资产价格的直接冲击有限，仍值得放进对宏观风险的观察清单。",
+      "impact": "地缘风险情绪 · 加勒比/拉美敞口资产",
+      "sources": [
+        {"name": "AP（经 ITV 转载）", "url": "https://www.itv.com/news/2026-12-28/us-launches-airstrikes-on-cuba", "angle": "给出打击的基本事实与特朗普的表态"},
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes/amp/", "angle": "聚焦古巴断交的外交后果"},
+        {"name": "Newsquawk", "url": "https://www.newsquawk.com/headlines/analysis-us-conducts-precision-strike-on-cuba-a-surprise-on-timing-not-direction-with-little-direct-market-impact-for-now", "angle": "市场分析视角，认为对全球市场的直接外溢影响目前有限"}
+      ]
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "Coinbase圣诞节遭利用存款漏洞盗取公司资金，追踪机构估计约8000万-8600万美元，COIN当日跌3.6%",
+      "sectors": ["加密资产", "网络安全"],
+      "tickers": ["COIN"],
+      "body": "Coinbase官方声明称圣诞节当天有人利用存款处理环节的一个漏洞，盗取了「少量」公司资金，系统与账户均未被入侵，客户资金不受影响，漏洞已修复。公司未公布具体金额。链上分析机构估计外流约8000万美元，另有追踪统计给出8600万美元，两者均非公司确认数字。COIN股价12月28日收跌3.6%至约98美元附近（另一来源给出的跌幅与收盘价略有出入）。",
+      "why": "公司声明与链上追踪数字之间的落差本身就是信息：市场目前只能靠第三方估算定价这次事件的规模。",
+      "impact": "COIN · 加密资产板块情绪",
+      "sources": [
+        {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals", "angle": "安全媒体视角，标题直接采用8000万美元口径"},
+        {"name": "TechRadar", "url": "https://techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day", "angle": "强调公司声明的具体措辞——未入侵系统或账户"},
+        {"name": "StockAnalysis", "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/", "angle": "给出公司资金被盗与股价反应的关联表述"}
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-29",
+      "headline": "谷歌Gemini模型代码被盗，拖累科技股，但分析认为并非单一主因",
+      "sectors": ["AI", "网络安全"],
+      "tickers": ["GOOGL", "GOOG"],
+      "body": "谷歌披露有攻击者通过一个独立的云端测试环境，利用与员工凭证相关的漏洞，复制了两个Gemini模型的代码；谷歌随后表示未发现模型被篡改的迹象。Alphabet股价12月29日下跌（各家口径在1.2%-1.7%之间）。路透社将当日标普500（跌25.41点/0.34%至7,393.56点）与纳指（跌154.40点/0.61%至24,936.23点）的下跌，归因于AI支出前景担忧与美债收益率上升，并提及近期美国对古巴的军事行动也压制了风险偏好——谷歌代码泄露只是其中一个因素，而非单一主因；网络安全板块当天逆势上涨。",
+      "why": "AI模型代码被窃触及的是「AI护城河」这类估值叙事的软肋，如果后续被认定为更严重的安全事件，可能放大市场对大模型公司安全投入的重新定价。",
+      "impact": "GOOGL · 网络安全板块（受益）",
+      "sources": [
+        {"name": "Reuters（经多家转载）", "url": "https://www.ibtimes.com/stocks-fall-alphabet-gemini-code-theft-tech-shares-3811407", "angle": "给出标普/纳指具体点位，并将下跌归因于AI支出担忧、收益率上升与古巴军事行动的叠加"},
+        {"name": "Longbridge", "url": "https://longbridge.com/news/309997679", "angle": "标题聚焦Alphabet下跌与网络安全股上涨的对比"}
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "微软股价12/28微跌，白宫离岸外包备忘录是否牵连微软，媒体说法不一",
+      "sectors": ["科技", "监管"],
+      "tickers": ["MSFT"],
+      "body": "微软12月28日股价小幅下跌（约-0.5%至-0.6%，不同来源口径略有差异），当天三大指数同步走低，成交量低于20日均量。部分报道将跌幅与白宫12月24日一份关于联邦承包商离岸外包的备忘录挂钩；该备忘录要求政策顾问在90天内评估1949年采购法是否允许总统限制承包商把白领岗位外迁。但另有报道认为微软只在相关事实说明中被提及，且与绿卡申请而非离岸外包有关，微软总裁布拉德·史密斯公开表示政府的说法「站不住」。",
+      "why": "这条新闻的价值主要在于归因分歧本身——同一份备忘录，两家媒体读出了完全不同的指向。",
+      "impact": "MSFT",
+      "sources": [
+        {"name": "Journal ARTA", "url": "https://journalarta.com/en/2026/12/29/microsoft-stock-slips-0-62-after-white-house-memo-targets-contractor-offshoring/", "angle": "把微跌与白宫备忘录直接关联"},
+        {"name": "TheNextWeb", "url": "https://thenextweb.com/news/white-collar-offshoring-trump-memo-federal-contractors", "angle": "认为微软只是在事实说明中被提及，且与绿卡而非离岸外包有关，引用布拉德·史密斯回应"}
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "苹果12/28跌0.55%至343.76美元，报道归因于美国对古巴军事行动与芯片出口限制预期",
+      "sectors": ["科技", "美股"],
+      "tickers": ["AAPL"],
+      "body": "苹果股价12月28日（周一）下跌0.55%至343.76美元，报道将当日下跌归因于美国对古巴的军事行动以及即将到来的对华芯片出口限制预期——这两者与当天大盘的整体走弱方向一致（另见相关条目），并非苹果公司层面的独立消息。该报道提到52周高点360.83美元（2026年11月13日盘中触及）。苹果2026年内涨幅据称约27%，在七巨头中领先。",
+      "why": "这条本身不是苹果的独立新闻，而是大盘当天两条宏观线索（古巴、芯片出口）如何传导到个股层面的一个样本。",
+      "impact": "AAPL",
+      "sources": [
+        {"name": "Benzinga", "url": "https://www.benzinga.com/markets/tech/26/12/64442489/format=auto", "angle": "给出AAPL12/28具体收盘价与归因"}
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-29",
+      "headline": "费城半导体指数2026年创24年来最高波动纪录：33次单日5%以上波动",
+      "sectors": ["半导体"],
+      "tickers": [],
+      "body": "年终回顾显示，费城半导体指数（SOX）在2026年内出现33个单日涨跌超过5%的交易日，为2002年以来最多，是上一年的三倍以上，反映芯片股全年交易情绪极不稳定，也是理解第3条芯片出口管制新闻为何牵动市场神经的背景。",
+      "why": "这是理解芯片板块为何对出口管制消息反应剧烈的背景数据。",
+      "impact": "半导体板块情绪",
+      "sources": [
+        {"name": "Journal ARTA", "url": "https://journalarta.com/en/2026/12/29/chip-stocks-logged-33-wild-5-swings-in-2026-as-nvidia-fell-24/"}
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-28",
+      "headline": "2026年美国IPO融资额创纪录，约2300亿美元，Anthropic、SpaceX领跑",
+      "sectors": ["一级市场"],
+      "tickers": [],
+      "body": "年终盘点显示，2026年美国IPO市场募资约2303亿美元，创历史纪录，Anthropic、SpaceX与SK海力士位列主要大型发行；OpenAI等公司的上市计划据报道已推迟到2027年。",
+      "why": "一级市场的募资纪录是2027年新股供给与AI公司上市节奏的背景板。",
+      "impact": "一级市场情绪",
+      "sources": [
+        {"name": "TechBuzz", "url": "https://techbuzz.ai/newsletters/new-post-4212-post-ea81877f-4c81-442e-ae57-cecafaf91495"}
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "noise",
+      "published": "2026-12-29",
+      "headline": "加密货币市场规模统计分歧：机构口径在1.75万亿-1.81万亿美元之间，比特币现货ETF12/28净流入约1.48亿美元",
+      "sectors": ["加密资产"],
+      "tickers": ["COIN"],
+      "body": "不同机构对12月29日前后加密货币总市值的统计差异明显（1.75万亿美元 vs 1.81万亿美元），差异可能来自数据源或统计时点不同。美国比特币现货ETF12月28日录得约1.48亿美元净流入，同期以太坊现货ETF小幅净流出约970万美元。",
+      "sources": [
+        {"name": "Tradersunion", "url": "https://tradersunion.com/news/cryptocurrency-news/show/4893233-crypto-market-outlook/"},
+        {"name": "Caleb & Brown 周报", "url": "https://calebandbrown.com/blog/weekly-rollup-december-29-2026/"}
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-28",
+      "headline": "美国天然气期货价格接近两个月低点，需求前景偏弱",
+      "sectors": ["能源"],
+      "tickers": [],
+      "body": "报道称美国天然气期货价格接近两个月低点，原因是市场对需求前景转弱，具体价位未能从可核实的材料中确认。",
+      "sources": [
+        {"name": "oilandgas360", "url": "https://www.oilandgas360.com/natural-gas-prices-approach-two-month-low-amid-bearish-demand-outlook/"}
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-28",
+      "headline": "美国690亿美元2年期国债拍卖需求疲弱，中标利率4.864%为2024年5月以来最高",
+      "sectors": ["美债"],
+      "tickers": [],
+      "body": "美国财政部12月28日拍卖690亿美元2年期国债，中标利率4.864%，为2024年5月以来最高，较上次（11月23日）拍卖的4.700%跳升16.4个基点；认购倍数2.47，较11月走弱（具体历史平均值未能核实）。同日700亿美元5年期国债拍卖同样疲弱，中标利率4.888%，认购倍数2.26，为9月以来最低。",
+      "sources": [
+        {"name": "StockAnalysis", "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"},
+        {"name": "CryptoBriefing", "url": "https://cryptobriefing.com/us-treasury-69-billion-2-year-note-auction-soft/"}
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-28",
+      "headline": "古巴就美国空袭向联合国安理会求援，俄罗斯称打击为「无端侵略」",
+      "sectors": ["地缘"],
+      "tickers": [],
+      "body": "继美国空袭古巴哈瓦那海军造船厂（另见相关条目）后，古巴方面谴责此举违反国际法；俄罗斯克里姆林宫顾问乌沙科夫称这是一次「无端的侵略行为」。美国共和党参议员李（Mike Lee）公开质疑为何需要动武、为何国会未被要求授权。",
+      "sources": [
+        {"name": "Times of Israel", "url": "https://www.timesofisrael.com/cuba-breaks-off-diplomatic-ties-with-us-following-american-airstrikes/amp/"}
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-29",
+      "headline": "以太坊Glamsterdam升级进入准备阶段，主网激活暂定2027年1月26日",
+      "sectors": ["加密资产"],
+      "tickers": [],
+      "body": "据周报，8个以太坊客户端开发团队已发布软件更新，为Glamsterdam升级做准备，主网激活日期暂定为2027年1月26日。",
+      "sources": [
+        {"name": "Caleb & Brown 周报", "url": "https://calebandbrown.com/blog/weekly-rollup-december-29-2026/"}
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "Fri 1/1",
+      "time": "全天",
+      "event": "元旦，美股与债市休市",
+      "weight": "low",
+      "date": "2027-01-01"
+    },
+    {
+      "when": "约1/1",
+      "time": "",
+      "event": "《2026年出口管制现代化法案》（S.6088）预计在无总统签署的情况下自动生效，英伟达Blackwell等对华AI芯片出口限制随之写入法律",
+      "weight": "high",
+      "date": "2027-01-01",
+      "sources": [
+        {"name": "Sidley Austin", "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/congress-passes-new-ai-chip-export-controls-five-key-takeaways"},
+        {"name": "TechTimes", "url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm"}
+      ]
+    },
+    {
+      "when": "1/10",
+      "time": "",
+      "event": "中国现行稀土出口管制暂停期到期，市场关注是否续期或升级为更严格管制",
+      "weight": "mid",
+      "date": "2027-01-10",
+      "sources": [
+        {"name": "South China Morning Post", "url": "https://scmp.com/economy/china-economy/article/3378024/china-could-restrict-rare-earth-exports-if-us-passes-new-chip-controls-analyst"}
+      ]
+    },
+    {
+      "when": "1/26-1/27",
+      "time": "决议 14:00 ET",
+      "event": "2027年首次FOMC会议，利率决议",
+      "weight": "high",
+      "date": "2027-01-27",
+      "sources": [
+        {"name": "Catacal FOMC Calendar", "url": "https://www.catacal.com/fomc-meeting/2027-01"},
+        {"name": "FinanceCalendar", "url": "https://www.financecalendar.com/event/fomc-rate-decision-january-2027/"}
+      ]
+    },
+    {
+      "when": "2月初",
+      "time": "",
+      "event": "AMD预计公布2026财年Q4财报（截至12/27发稿时尚未公布具体日期）",
+      "weight": "low"
+    }
+  ]
+}
