@@ -1,0 +1,696 @@
+{
+  "date": "2027-01-01",
+  "weekday": "Friday",
+  "edition": "Daily edition",
+  "generated_at": "2027-01-01 06:23 PT",
+  "scanned": 92,
+  "kept": 15,
+  "thesis": "联储新主席沃什12月9日再度加息至4.00%-4.25%，叠加12月30日公布的会议纪要显示多数官员仍倾向进一步加息，把10年期美债收益率推向2001年以来的年末新高，三大指数连续数日收跌，2026年收官大概率将是2022年以来表现最差的一年；与此同时霍尔木兹海峡、红海的油轮袭击与伊朗对以色列港口船只的禁航令交织在一起，给已经承压的市场再添一重变数。今天因元旦休市，市场休市的同时，国会通过的芯片出口新规预计也将不经总统签字自动生效。",
+  "max_age_days": 3,
+  "tape": {
+    "asof": "上一收盘 · 周三 12/30（今日因元旦休市，暂无12/31官方收盘数据可核实）",
+    "rows": [
+      {
+        "name": "S&P 500",
+        "value": "7,331.44",
+        "change": "-0.80%（-61.96点）",
+        "dir": "down"
+      },
+      {
+        "name": "Nasdaq Composite",
+        "value": "24,729.82",
+        "change": "-0.80%（-206.51点）",
+        "dir": "down"
+      },
+      {
+        "name": "Dow Jones",
+        "value": "49,962.51",
+        "change": "-0.97%（-493.43点）",
+        "dir": "down"
+      },
+      {
+        "name": "Russell 2000",
+        "value": "2,645.17",
+        "change": "-1.53%（-41.16点）",
+        "dir": "down"
+      },
+      {
+        "name": "US 10Y yield",
+        "value": "5%上方",
+        "change": "12/29盘中一度触及5.105%，为12/4以来首次收盘站上5%",
+        "dir": "up"
+      }
+    ]
+  },
+  "items": [
+    {
+      "rank": 1,
+      "tier": "must-read",
+      "published": "2026-12-30",
+      "headline": "美股连续第三个交易日收跌，2026年收官逼近2022年以来最差表现",
+      "sectors": [
+        "宏观",
+        "利率"
+      ],
+      "body": "12月30日，标普500跌0.8%收于7,331.44点，道指跌约1%报49,962.51点，纳指跌0.8%报24,729.82点，罗素2000跌1.5%，三大指数连续第三个交易日收跌，科技权重股领跌。多家12月31日发布的年度复盘报道（CNN、KSL等）称，这一轮抛压延续到了全年最后一个交易日，2026年整体将成为2022年以来美股表现最差的一年，但对12月31日当天具体收盘点位，各家报道给出的数字彼此不一致，未能找到可交叉核实的单一口径。",
+      "why": "标普500年内第四次连续月度下跌尚待官方月度数据证实，但连续多日下跌本身已经反映出年末流动性稀薄时，利率与地缘风险的双重压力正在快速转化为抛压。",
+      "impact": "全市场 · 尤其拖累高估值成长股与软件板块",
+      "sources": [
+        {
+          "name": "CTV News / BNN Bloomberg（美联社通稿）",
+          "url": "https://www.ctvnews.ca/business/article/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+          "angle": "强调年末最后阶段的连续下跌与科技股回调"
+        },
+        {
+          "name": "ABC News（美联社指数收盘稿）",
+          "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+          "angle": "给出12/30逐项指数收盘点位与涨跌幅"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026",
+          "angle": "年度复盘：称2026年是2022年以来表现最差的一年"
+        },
+        {
+          "name": "KSL",
+          "url": "https://www.ksl.com/article/51655882/wall-street-just-had-its-worst-year-since-2022-but-there-were-plenty-of-market-winners-in-2026",
+          "angle": "同一篇年度复盘通稿的转载，列出年内板块分化"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美股",
+          "direction": "down",
+          "conviction": "high",
+          "note": "三大指数连续第三日下跌，科技权重股跌幅最深，年末流动性稀薄放大波动。"
+        },
+        {
+          "asset_class": "美债",
+          "direction": "down",
+          "conviction": "high",
+          "note": "10年期收益率逼近5%，价格同步承压，是压制股票估值的主要传导路径。"
+        },
+        {
+          "asset_class": "美元",
+          "direction": "up",
+          "conviction": "medium",
+          "note": "联储鹰派路径支撑美元走强，对非美资产形成反向压力。"
+        },
+        {
+          "asset_class": "大宗商品",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "能源板块因中东油轮袭击逆势走强，与大盘整体下跌方向相反。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "12/30当日收盘点位，美联社通稿（标普500报7,331.44点，跌0.8%）与其他几家转述摘要（如7,265.61点或7,393.40点等）互相矛盾，疑似混入了不同交易日或不同统计口径的数字；本条以美联社通稿口径为准，其余数字未采用。对12/31当天是否构成'年内第四次连续月度下跌'，说法也不一致。"
+      },
+      "history": {
+        "summary": "沃什执掌联储以来的第二次加息（12月9日，12票一致通过，加至4.00%-4.25%）奠定了12月全月利率上行的基调，10年期收益率随之一路走高，叠加月末中东油轮袭击带来的新变数，三重压力在年末最后几个交易日集中体现为股指连续下跌。",
+        "timeline": [
+          {
+            "when": "12/9",
+            "event": "联储12票一致加息25个基点至4.00%-4.25%，为沃什任主席以来第二次加息"
+          },
+          {
+            "when": "12/29",
+            "event": "10年期美债收益率升至5.105%，为12/4以来最高"
+          },
+          {
+            "when": "12/30",
+            "event": "三大指数连续第三个交易日收跌"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "tier": "must-read",
+      "published": "2026-12-30",
+      "headline": "联储会议纪要证实鹰派共识，10年期美债收益率逼近5%创2001年以来新高",
+      "sectors": [
+        "宏观",
+        "利率"
+      ],
+      "body": "10年期美债收益率12月29日盘中一度触及5.105%，为12月4日以来首次收盘站上5%（前一日12月28日收于5.036%，此后从盘中高点回落至约5.06%）；据StockAnalysis转载CNBC口径，10年期收益率有望在年末收于5%以上，为2001年以来首次，30年期收益率约5.456%。收益率走高的背景是联储主席沃什治下12月9日的第二次加息（12票一致通过，加至4.00%-4.25%），以及12月30日公布的会议纪要显示，'几乎所有'与会官员都认为后续'很可能'还需要进一步加息，其中'一小部分'（一两位）官员当时认为12月一次加息50个基点更合适，但最终仍投票支持了25个基点的选项。",
+      "why": "这是联储在沃什治下连续收紧立场的直接延续：会议纪要证实鹰派倾向并非个别声音，而是多数共识，这意味着年末的收益率新高未必是短期现象，对依赖低利率估值的成长股构成持续压力。",
+      "impact": "全市场 · 尤其是长久期资产与高估值成长股",
+      "sources": [
+        {
+          "name": "StockAnalysis（转载CNBC口径）",
+          "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/",
+          "angle": "长期口径：称年末收益率为2001年以来首次站上5%"
+        },
+        {
+          "name": "CP24（美联社转载）",
+          "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+          "angle": "12/29当日市场层面：大型科技股回调，收益率盘中升至5.105%"
+        },
+        {
+          "name": "Federal Reserve（12月9日会议声明）",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "angle": "一手来源：12票一致加息25个基点至4.00%-4.25%"
+        },
+        {
+          "name": "TheStreet（12月30日会议纪要解读）",
+          "url": "https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when",
+          "angle": "解读12月会议纪要：'几乎所有'官员认为后续仍需加息，'一小部分'倾向12月一次加50个基点"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/why-the-10-year-treasury-yield-barely-budged-as-investors-eyed-the-fed-minutes",
+          "angle": "澄清5.105%为12/29盘中高点而非收盘价，前一日(12/28)收于5.036%"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "美债",
+          "direction": "down",
+          "conviction": "high",
+          "note": "收益率盘中一度触及5.105%，为12月4日以来首次收盘站上5%，价格相应下跌。"
+        },
+        {
+          "asset_class": "美元",
+          "direction": "up",
+          "conviction": "high",
+          "note": "鹰派纪要强化加息预期，支撑美元走强。"
+        },
+        {
+          "asset_class": "美股",
+          "direction": "down",
+          "conviction": "medium",
+          "note": "贴现率上行压制成长股与高估值板块估值。"
+        },
+        {
+          "asset_class": "加密资产",
+          "direction": "down",
+          "conviction": "low",
+          "note": "流动性收紧的传导路径存在，但当日未见明确的同步反应。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "aligned",
+        "summary": "各家在收益率走高、创2001年来新高这个方向上口径一致；分歧只在12月中旬的具体历史水平（4.87%对5.02%等），不影响本条核心判断。"
+      },
+      "history": {
+        "summary": "12月9日的加息是沃什就任以来第二次，会议声明已预告'预计未来还会有至少两次加息'；12月30日公布的会议纪要进一步证实，多数官员认为后续加息'很可能'需要，收益率因此在12月全月持续走高。",
+        "timeline": [
+          {
+            "when": "12/9",
+            "event": "联储加息至4.00%-4.25%，声明预告未来还有至少两次加息"
+          },
+          {
+            "when": "12/30",
+            "event": "会议纪要公布：'几乎所有'官员认同后续仍需加息"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 3,
+      "tier": "must-read",
+      "published": "2026-12-30",
+      "headline": "霍尔木兹海峡与红海油轮接连遇袭，伊朗对以色列港口船只的禁航令今日生效",
+      "sectors": [
+        "地缘",
+        "能源"
+      ],
+      "body": "据英国海事贸易行动办公室（UKMTO）通报，海湾时间12月30日凌晨，一艘油轮在过境霍尔木兹海峡时被不明飞行物击中，船员伤亡情况未能确认；同日，另一艘系泊在沙特红海炼厂码头的油轮也被飞射物击中，受损程度未知。据Khaleej Times报道，袭击重燃市场对海湾供应的担忧，布伦特原油年内涨幅已接近50%；据Upstream Online援引安保公司Vanguard说法，12月是开战以来航运受损最严重的月份。此外，伊朗12月中旬宣布的对停靠以色列港口船只的24个月霍尔木兹禁航令，今天（1月1日）起正式生效，此前据Middle East Monitor报道，海峡日均通行船只已从约140艘降至个位数。另据多家媒体12月28日报道，美国空袭了哈瓦那的军事设施，特朗普称这是'第一阶段'，布伦特/WTI盘中曾跳涨约1美元后回吐——古巴本身原油供给占比很小，这条背景新闻对油价的直接影响有限，仅作为另一条同期地缘变数列出。",
+      "why": "霍尔木兹海峡、红海两条关键航运通道的袭击，叠加伊朗今天正式生效的禁航令，说明风险已经从零星事件升级为制度化的供应链变数，这正发生在市场本已因加息与股指连跌而脆弱的时点。",
+      "impact": "能源与航运板块 · 通胀预期",
+      "sources": [
+        {
+          "name": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+          "angle": "油价角度：袭击重燃供应担忧，布伦特年内涨幅接近50%"
+        },
+        {
+          "name": "Upstream Online",
+          "url": "https://www.upstreamonline.com/energy-security/iran-hits-oil-tanker-as-december-attack-toll-grows/2-1-2094119",
+          "angle": "航运安全角度：称12月为开战以来航运受损最严重的月份"
+        },
+        {
+          "name": "Gulf News",
+          "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+          "angle": "UKMTO预警原文角度，强调海湾航运风险上升"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/",
+          "angle": "红海一侧事件：沙特红海炼厂码头油轮遇袭"
+        },
+        {
+          "name": "Middle East Monitor",
+          "url": "https://middleeastmonitor.com/20261218-iran-says-daily-shipping-through-strait-of-hormuz-falls-from-140-vessels-to-3",
+          "angle": "伊朗对以色列港口船只的霍尔木兹禁航令，1月1日起生效，海峡日均通行量已大幅下降"
+        },
+        {
+          "name": "World Oil",
+          "url": "https://worldoil.com/news/2026/12/28/u-s-attacks-on-havana-s-military-facilities-bring-into-focus-cuba-s-oil-situation/",
+          "angle": "背景新闻：美国12月28日空袭哈瓦那军事设施，油价短暂跳涨后回吐"
+        }
+      ],
+      "assets": [
+        {
+          "asset_class": "大宗商品",
+          "direction": "up",
+          "conviction": "high",
+          "note": "布伦特原油年内涨幅接近50%，袭击与禁航令叠加推高供应风险溢价。"
+        },
+        {
+          "asset_class": "美股",
+          "direction": "mixed",
+          "conviction": "medium",
+          "note": "能源板块受益，但油价上行侵蚀其余板块的成本与通胀预期。"
+        },
+        {
+          "asset_class": "海外股市",
+          "direction": "mixed",
+          "conviction": "low",
+          "note": "海湾地区航运风险上升，但具体对区域股市的传导尚未见明确报道。"
+        }
+      ],
+      "cross_source": {
+        "agreement": "split",
+        "summary": "Khaleej Times侧重价格传导（年内涨幅近50%），Upstream Online援引安保公司说法强调'12月是开战以来最严重的月份'这一定性判断，两家对事态严重程度的强调角度不同；具体的布伦特12月29日结算价未能在任何一家报道中确认。"
+      }
+    },
+    {
+      "rank": 4,
+      "tier": "worth-knowing",
+      "published": "2026-12-30",
+      "headline": "俄乌跨年停火开始，双方交换战俘",
+      "sectors": [
+        "地缘"
+      ],
+      "body": "12月30日，俄乌在白俄罗斯境内交换战俘，俄罗斯国防部称双方各交出350人，美国与阿联酋参与斡旋；乌方谈判代表称约1月7日将进行每方500人的下一轮交换，俄方未予证实。跨年停火计划为12月31日至1月2日，另有1月6日至8日的东正教圣诞停火安排。停火谈判的同时，双方仍在互相袭击，乌克兰外长公开批评俄方'在嘲弄和平努力'。",
+      "why": "停火与交换同步进行但互相袭击未停，说明这更接近阶段性的人道主义安排，而非实质性降级信号。",
+      "impact": "地缘风险溢价 · 能源与海外股市情绪",
+      "sources": [
+        {
+          "name": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-30/russia-and-ukraine-swap-more-soldiers-in-their-largest-prisoner-of-war-swap",
+          "angle": "称为'最大规模'战俘交换，同时强调交换与互相袭击并存"
+        },
+        {
+          "name": "The National",
+          "url": "https://thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire",
+          "angle": "将交换与新年停火时间窗口联系起来"
+        },
+        {
+          "name": "Washington Times（美联社通稿）",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/russia-ukraine-swapping-prisoners-despite-mutual-attacks-brief/",
+          "angle": "交换在互相袭击的背景下进行"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "tier": "worth-knowing",
+      "published": "2026-12-30",
+      "headline": "芝加哥商业晴雨表12月降至53.9，低于预期但仍处扩张区间",
+      "sectors": [
+        "宏观",
+        "制造业"
+      ],
+      "body": "芝加哥地区制造业景气指数12月读数为53.9，11月前值57.4，市场预期在56附近，实际低于预期，但仍高于50的荣枯分界线，显示制造业扩张放缓而非转向收缩。",
+      "why": "与会议纪要的鹰派基调放在一起看，这条数据提醒市场：联储面对的是增长放缓与通胀担忧并存的局面，并非单纯的过热图景。",
+      "impact": "制造业与周期股预期",
+      "sources": [
+        {
+          "name": "NewsSquawk",
+          "url": "https://www.newsquawk.com/headlines/us-chicago-pmi-dec-539-vs-exp-566-prev-574",
+          "angle": "数据快讯，给出实际值、预期与前值"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com.au/news/economic-news/will-a-weak-chicago-pmi-of-539-sway-the-sp-500-nysearcaspy-before-the-fed-minutes",
+          "angle": "将数据与标普500 ETF走势及联储纪要联系起来解读"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "tier": "worth-knowing",
+      "published": "2026-12-29",
+      "headline": "Nvidia年末走弱：税损卖盘叠加治理审查阴云未散",
+      "sectors": [
+        "科技",
+        "半导体"
+      ],
+      "tickers": [
+        "NVDA"
+      ],
+      "body": "据CP24（美联社转载）报道，12月29日Nvidia股价下跌约1.2%，同日10年期美债收益率升至5.105%，为12月4日以来最高，AI交易担忧压制大型科技股；另据Journal ARTA（聚合站，数字待核）报道，Nvidia当日收跌1.23%至140.11美元。股价疲软叠加年末税损卖盘，以及此前围绕黄仁勋个人关系与出口合规的内部董事会调查仍未完全消散——这一调查本身是12月初的旧闻，此处仅作为当前股价承压的背景。",
+      "why": "这是一只占比极高的权重股同时遭遇税损卖盘、利率上行与治理阴云三重因素叠加，是大盘下跌的重要贡献者之一。",
+      "impact": "半导体与AI板块权重股",
+      "sources": [
+        {
+          "name": "CP24（美联社转载）",
+          "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+          "angle": "市场层面：Nvidia跌约1.2%，10年期收益率升至5.105%"
+        },
+        {
+          "name": "Journal ARTA",
+          "url": "https://journalarta.com/en/2026/12/31/nvidia-stock-falls-1-23-after-giving-back-most-of-huang-rally/",
+          "angle": "个股层面：收盘价140.11美元（聚合站口径，未经交易所核实）"
+        },
+        {
+          "name": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/nvidia-shares-fall-leadership-concerns-fed/",
+          "angle": "治理审查背景：围绕黄仁勋的董事会调查仍是股价承压的背景因素之一"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "tier": "worth-knowing",
+      "published": "2026-12-30",
+      "headline": "亚马逊自研推理芯片搅局，但仍加码两百万颗英伟达GPU",
+      "sectors": [
+        "科技",
+        "半导体",
+        "AI"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "body": "据247wallst.com 12月30日分析，2027年AI芯片市场的核心问题正从'需求够不够'转向'推理侧谁更划算'：亚马逊此前在re:Invent大会上发布了自研推理芯片Trainium3SR，但同时也宣布计划在2027至2028年间再部署两百万颗英伟达GPU，显示自研芯片与英伟达GPU是互补而非互相取代的关系。",
+      "why": "自研芯片与英伟达GPU同步扩张，说明市场对英伟达2027年推理侧份额的担忧，目前更多停留在叙事层面，尚未反映为云厂商实际采购计划的收缩。",
+      "impact": "AI芯片板块2027年叙事",
+      "sources": [
+        {
+          "name": "247wallst.com",
+          "url": "https://247wallst.com/investing/2026/12/30/nvidias-ai-chip-dominance-faces-a-2027-inference-test/",
+          "angle": "核心观点：亚马逊自研芯片与继续加码英伟达GPU并存"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "tier": "worth-knowing",
+      "published": "2027-01-01",
+      "headline": "芯片出口管制新规预计今日不经总统签字自动生效，波及英伟达、AMD、博通",
+      "sectors": [
+        "科技",
+        "半导体",
+        "监管"
+      ],
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "body": "国会12月下旬（参院12月20日一致同意、众院12月21日以331-0通过）通过《出口管制现代化法案》（S.6088），禁止向中国等受关注国家出口最先进的AI芯片，并加强对出口规则修改的国会审查。法案通过当天，半导体板块应声下挫：据StockAnalysis报道，英伟达盘前跌4.7%，AMD跌4.8%；另据IBTimes Australia报道，AMD盘中一度重挫近8%，追踪芯片板块的指数整体跌约5.6%。据特朗普12月27日表态，他不会签署该法案，但也不会否决，会让其按宪法默认规则不经签字自动成为法律——按十日计算规则推算，生效时点预计落在今天（1月1日）前后，但截至发稿未见到确认法案已正式生效的报道。据AJOT报道，分析师认为影响不止于英伟达，也会波及AMD、博通和ASML；据CBS News，对英伟达财报影响有限，因其业绩指引已经剔除了中国数据中心相关收入。",
+      "why": "这是今年最重要的半导体出口政策变化之一，法案通过当天市场已经用实际跌幅为影响定价，一旦正式生效，相关公司需要在实际合规层面落地执行。",
+      "impact": "半导体出口合规 · 对华收入敞口",
+      "sources": [
+        {
+          "name": "WTOC（转载美联社）",
+          "url": "https://www.wtoc.com/2026/12/27/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/",
+          "angle": "特朗普12月27日表态：不会签署，但会让法案不经签字自动成法"
+        },
+        {
+          "name": "NPR（经KUOW转载）",
+          "url": "https://www.kuow.org/npr-news/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
+          "angle": "立法内容概述：禁止最先进AI芯片出口，部分低端处理器仍可售"
+        },
+        {
+          "name": "AJOT",
+          "url": "https://ajot.com/news/explainer-heres-whats-in-the-china-chip-curbs-bill-trump-will-let-become-law",
+          "angle": "分析师认为影响波及AMD、博通、ASML，含芯片追踪与盟友设备限制条款"
+        },
+        {
+          "name": "StockAnalysis.com",
+          "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/",
+          "angle": "法案通过当天市场反应：英伟达盘前跌4.7%，AMD跌4.8%"
+        },
+        {
+          "name": "IBTimes Australia",
+          "url": "https://www.ibtimes.com.au/amd-shares-fall-us-chip-export-control-bill-1881550",
+          "angle": "AMD盘中跌幅扩大至近8%，为当日半导体板块跌幅最大的个股"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "tier": "worth-knowing",
+      "published": "2026-12-31",
+      "headline": "工业股领跌，波音继续承压",
+      "sectors": [
+        "工业",
+        "板块轮动"
+      ],
+      "tickers": [],
+      "body": "据多家年度复盘报道，12月31日工业板块在标普500十一个板块中跌幅最深；波音12月29日收跌0.54%至160.87美元，盘后进一步走低，此前FAA于12月28日因裂纹问题发布新的适航指令。",
+      "why": "工业板块年末走弱，叠加波音自身的监管压力，是年末大盘连跌中权重不容忽视的一环。",
+      "impact": "工业板块",
+      "sources": [
+        {
+          "name": "Journal ARTA",
+          "url": "https://journalarta.com/en/2026/12/30/boeing-shares-fall-0-54-as-defense-gains-leave-profit-recovery-unfinished/",
+          "angle": "波音12/29收盘价与跌幅"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "tier": "worth-knowing",
+      "published": "2026-12-30",
+      "headline": "美元指数逼近一年多高点，CME数据显示1月加息概率超过80%",
+      "sectors": [
+        "宏观",
+        "外汇"
+      ],
+      "tickers": [],
+      "body": "12月30日，美元指数逼近一年半左右的高点（不同信源口径不一，分别称其为'21个月'或'22个月'新高，具体点位从约106.2到107不等），即将录得十多年来最大的单年涨幅之一，市场正等待当天稍晚公布的联储会议纪要。据CME FedWatch数据，市场对2027年1月加息25个基点的概率定价超过80%，不同信源给出的具体数字从约80%到85.8%不等。",
+      "why": "80%以上的加息概率定价说明，市场对联储鹰派路径的预期已经相当充分，这也解释了美元为何能在年末维持强势。",
+      "impact": "外汇与跨资产流动性",
+      "sources": [
+        {
+          "name": "Euronext",
+          "url": "https://live.euronext.com/en/financial-news/dollar-reaches-22-month-high-fed-minutes-loom",
+          "angle": "美元逼近22个月高点，等待联储会议纪要"
+        },
+        {
+          "name": "Business Day",
+          "url": "https://businessday.co.za/markets/2026-12-30-dollar-near-22-month-high-before-fed-minutes",
+          "angle": "同一事件的转载角度"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://kalkine.com.au/news/economic-news/what-is-driving-the-us-dollar-to-a-22-month-high-near-107-on-the-index-tracked-by-invesco-db-us-dollar-index-bullish-fund-nysearcauup",
+          "angle": "给出CME FedWatch 1月加息概率数据"
+        },
+        {
+          "name": "Coinpaper",
+          "url": "https://coinpaper.com/40397/us-dollar-index-hits-21-month-high-as-january-fed-rate-hike-odds-surge-above-80",
+          "angle": "同期另有报道称美元指数为'21个月'新高，加息概率口径为'超过80%'"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "tier": "worth-knowing",
+      "published": "2027-01-01",
+      "headline": "安达保险与Corebridge Financial约合并交易预计今日完成交割",
+      "sectors": [
+        "金融",
+        "并购"
+      ],
+      "tickers": [],
+      "body": "Equitable Holdings与Corebridge Financial已于12月21日宣布获得全部所需监管批准与同意，双方全股票合并交易预计于今天（1月1日）完成交割：Corebridge股东每股换取新控股公司1股，Equitable股东每股换取1.55516股；合并后的新控股公司计划于1月4日起在纽约证券交易所以新股票代码挂牌交易。两家公司股东已于7月30日分别投票通过该交易。",
+      "why": "这是一笔约200亿美元规模的保险与资产管理行业合并，交割完成后将诞生一家资产规模更大的综合性保险集团，值得自选股与板块配置关注金融板块的读者留意。",
+      "impact": "保险与资产管理板块",
+      "sources": [
+        {
+          "name": "Morningstar（转载Business Wire公告）",
+          "url": "https://www.morningstar.com/news/business-wire/20261221004962/corebridge-financial-and-equitable-holdings-receive-all-required-approvals-and-consents-merger-transaction-expected-to-close-on-january-1-2027",
+          "angle": "12月21日公告：已获全部监管批准，预计1月1日完成交割，1月4日开始交易"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "tier": "noise",
+      "published": "2026-12-30",
+      "headline": "日经指数年末收官首次站上6万点，全年涨21.3%",
+      "sectors": [
+        "海外股市"
+      ],
+      "body": "日本日经225指数12月30日（2026年最后一个交易日）收涨0.5%至61,060.46点，为历史上首次年末收盘站上6万点，全年上涨21.3%。这与同期美股的年末连跌形成鲜明对比。",
+      "why": "",
+      "impact": "海外股市情绪对比",
+      "sources": [
+        {
+          "name": "The Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40075252",
+          "angle": "日经指数年末收官站上6万点，全年涨21.3%"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "tier": "noise",
+      "published": "2026-12-30",
+      "headline": "比特币逼近连续两年下跌，年末价格承压",
+      "sectors": [
+        "加密资产"
+      ],
+      "tickers": [
+        "COIN"
+      ],
+      "body": "据Journal ARTA（聚合站，数字待核）报道，比特币12月30日午盘报约48,264美元，较1月14日的全年高点96,929美元下跌逾50%，若年末收跌，将是比特币自有记录以来首次出现连续两个日历年下跌。",
+      "why": "",
+      "impact": "加密资产板块情绪",
+      "sources": [
+        {
+          "name": "Journal ARTA",
+          "url": "https://journalarta.com/en/2026/12/31/bitcoin-heads-for-first-consecutive-annual-losses-after-a-failed-recovery/",
+          "angle": "比特币年末价格与逼近连续两年下跌的表述"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "tier": "noise",
+      "published": "2026-12-30",
+      "headline": "Burry重提对Palantir估值的质疑，但PLTR股价仍小幅上涨",
+      "sectors": [
+        "科技"
+      ],
+      "tickers": [
+        "PLTR"
+      ],
+      "body": "这是一个延续数月的旧故事：Michael Burry自2025年9月起通过长期看跌期权持续做空Palantir，今年8月被曝加仓。今天唯一的新进展是股价本身的小幅波动——据Journal ARTA 12月30日报道，Burry再次公开质疑Palantir 5000亿美元估值，但PLTR当日仍上涨，不同报道给出的涨幅（0.83%或2.42%）与收盘价（208.53美元或213.58美元）互相矛盾，成交量据称低于20日均量，没有发现新的持仓更新消息。",
+      "why": "",
+      "impact": "个股情绪",
+      "sources": [
+        {
+          "name": "Journal ARTA",
+          "url": "https://journalarta.com/en/2026/12/30/palantir-stock-gains-0-83-despite-michael-burrys-renewed-500-billion-valuation-challenge/",
+          "angle": "Burry再次质疑估值，股价仍涨；价格来源为聚合站，待核"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "tier": "noise",
+      "published": "2026-12-29",
+      "headline": "BGC Group重申第四季度业绩展望",
+      "sectors": [
+        "金融"
+      ],
+      "tickers": [],
+      "body": "BGC Group 12月29日发布公告，重申了11月5日财报电话会上给出的2026年第四季度营收与税前调整后盈利区间指引，未作调整。",
+      "why": "",
+      "impact": "个股",
+      "sources": [
+        {
+          "name": "Morningstar（转载Business Wire公告）",
+          "url": "https://www.morningstar.com/news/business-wire/20261229355828/bgc-group-updates-its-outlook-for-the-fourth-quarter-of-2026",
+          "angle": "12月29日公告：重申此前给出的第四季度指引区间"
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "when": "1/6 - 1/9",
+      "time": "",
+      "event": "CES 2027消费电子展（拉斯维加斯）",
+      "weight": "mid",
+      "date": "2027-01-06",
+      "sources": [
+        {
+          "name": "CES.tech（官方）",
+          "url": "https://www.ces.tech/About-CES/Dates-and-Hours.aspx"
+        },
+        {
+          "name": "AudioXpress",
+          "url": "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
+        }
+      ]
+    },
+    {
+      "when": "1月2日前后",
+      "time": "",
+      "event": "特斯拉公布2026年第四季度交付数据（分析师预期约48-49万辆，公司尚未公布官方日期）",
+      "weight": "mid",
+      "sources": [
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+        },
+        {
+          "name": "Borsatek",
+          "url": "https://www.borsatek.com/en/tesla-teslimat-beklentisi-2026/"
+        }
+      ]
+    },
+    {
+      "when": "周五 1/8",
+      "time": "08:30 ET",
+      "event": "12月非农就业数据（因1月第一个周五临近假期，顺延至第二个周五公布）",
+      "weight": "high",
+      "date": "2027-01-08",
+      "sources": [
+        {
+          "name": "美国劳工统计局（BLS）",
+          "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+        },
+        {
+          "name": "Regards of Wall Street",
+          "url": "https://www.regardsofwallstreet.com/news/december-jobs-report-2026-january-8-date-forecast"
+        }
+      ]
+    },
+    {
+      "when": "周三 1/13",
+      "time": "08:30 ET",
+      "event": "12月CPI数据",
+      "weight": "high",
+      "date": "2027-01-13",
+      "sources": [
+        {
+          "name": "美国劳工统计局（BLS）",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "when": "1/19",
+      "time": "",
+      "event": "波音Starliner-1飞船计划发射（NASA与波音团队已开始燃料加注）",
+      "weight": "low",
+      "date": "2027-01-19",
+      "sources": [
+        {
+          "name": "Borsatek",
+          "url": "https://www.borsatek.com/en/boeing-starliner-1-yakit-dolumu/"
+        }
+      ]
+    },
+    {
+      "when": "1/26 - 1/27",
+      "time": "",
+      "event": "2027年首次FOMC利率决议",
+      "weight": "high",
+      "date": "2027-01-26",
+      "sources": [
+        {
+          "name": "Federal Reserve（会议日程）",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        },
+        {
+          "name": "MNI Markets",
+          "url": "https://www.mnimarkets.com/articles/mni-federal-reserve-sets-2027-fomc-meeting-schedule-1757093400287"
+        }
+      ]
+    }
+  ]
+}
